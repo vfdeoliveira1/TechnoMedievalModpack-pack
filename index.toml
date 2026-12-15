@@ -296,6 +296,11 @@ hash = "5b92406160d9ea8a61ddf111caaecb7f6283678e2c40b08b72dce3eeaf20dc96"
 metafile = true
 
 [[files]]
+file = "mods/simple-backups.pw.toml"
+hash = "3543f749de0ee25c381abe2ad5b6f23fe7e3c72f1375907a2927214670244795"
+metafile = true
+
+[[files]]
 file = "mods/skills.pw.toml"
 hash = "c9c57efc2352dbd7ecc135eadbece7d413334633a9ad048656003f4be628fd40"
 metafile = true
