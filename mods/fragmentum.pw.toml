@@ -1,0 +1,13 @@
+name = "Fragmentum"
+filename = "fragmentum-5.6.0+1.20.1-forge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/49C5QgTK/versions/J9xiBCRi/fragmentum-5.6.0%2B1.20.1-forge.jar"
+hash-format = "sha512"
+hash = "a1ba2643648e5ca7db725cddeaf26f3b947a3c0afd95ca610bc9c337bfadf896eb962c45d3fa9f18d128b0a90a2fbe1b1a221a3abccf3308d39aba1fe7aa9a04"
+
+[update]
+[update.modrinth]
+mod-id = "49C5QgTK"
+version = "J9xiBCRi"

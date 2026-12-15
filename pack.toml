@@ -1,0 +1,13 @@
+name = "TechnoMedieval"
+author = "vfdeoliveira1"
+version = "0.1.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "bf8aea07836e9f597ee0fc686ca53dc7598e6c9eba88ebea4b957bb02e45bc58"
+
+[versions]
+forge = "47.4.29"
+minecraft = "1.20.1"
