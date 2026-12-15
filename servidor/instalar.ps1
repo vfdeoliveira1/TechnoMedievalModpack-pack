@@ -86,7 +86,8 @@ online-mode=true
 }
 
 # 6. EULA do Minecraft
-if (-not (Select-String -Path "eula.txt" -Pattern "eula=true" -Quiet -ErrorAction SilentlyContinue)) {
+$EulaAceita = (Test-Path "eula.txt") -and (Select-String -Path "eula.txt" -Pattern "eula=true" -Quiet)
+if (-not $EulaAceita) {
     Write-Host ""
     Write-Host "Para rodar o servidor e preciso aceitar a EULA do Minecraft: https://aka.ms/MinecraftEULA"
     $r = Read-Host "Voce aceita a EULA? (s/n)"
