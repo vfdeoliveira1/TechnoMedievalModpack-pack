@@ -65,7 +65,6 @@ Invoke-WebRequest "$Base/servidor/configurar-energia.ps1" -OutFile "configurar-e
 -XX:G1MixedGCCountTarget=4
 -XX:InitiatingHeapOccupancyPercent=15
 -XX:G1MixedGCLiveThresholdPercent=90
--XX:G1RSetUpdatingPauseIntervalMillis=5000
 -XX:SurvivorRatio=32
 -XX:+PerfDisableSharedMem
 -XX:MaxTenuringThreshold=1

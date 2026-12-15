@@ -1,6 +1,10 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/simplebackups-common.toml"
+hash = "667fa4c26c68e9b6dc945d1701f4ffeceb9e908ab933871b5433ce22e11ae491"
+
+[[files]]
 file = "mods/ae2.pw.toml"
 hash = "327ae6465d0d39a9286dbc4cd267ccdf9c761290dca4f19d16b1e48b32dfa175"
 metafile = true
