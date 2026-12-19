@@ -1,0 +1,13 @@
+name = "Epic Fight"
+filename = "epic-fight-20.15.4-mc1.20.1-forge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/vu3NZ5Ma/versions/Q1oFhTCF/epic-fight-20.15.4-mc1.20.1-forge.jar"
+hash-format = "sha512"
+hash = "2302de96f9349007e420d0ce8b84a4bb848e36f85a694472ff5dbd6fcb21861f6acd8408d17c4b83c78904e06a8b7f20d46232c3a1b34289b9b2e21752543963"
+
+[update]
+[update.modrinth]
+mod-id = "vu3NZ5Ma"
+version = "Q1oFhTCF"

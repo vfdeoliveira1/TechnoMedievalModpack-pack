@@ -1,0 +1,13 @@
+name = "Epic Fight - Mod Compat"
+filename = "epicfightcompat-1.1.0+1.20.1-mc1.20.1-forge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/hjgBurqe/versions/jz20JOJO/epicfightcompat-1.1.0%2B1.20.1-mc1.20.1-forge.jar"
+hash-format = "sha512"
+hash = "a1aad833f11bac5a9fcba9db07d033c7e3f189820b8ec56e2f5ae7d4951d49a3ef0ce979be42e8efeab4cea81f555f6cab0b5f03e75a4fb8605679d0ba8d6199"
+
+[update]
+[update.modrinth]
+mod-id = "hjgBurqe"
+version = "jz20JOJO"
