@@ -50,11 +50,6 @@ hash = "92eef137f9ea740673053ec3604ddf3ed197f22fdf5e5da35c8364f88ad31650"
 metafile = true
 
 [[files]]
-file = "mods/battle-arts.pw.toml"
-hash = "c94cdfda875dc86effaaec5750de1e6fc54884b25c32551fe2616e136f713340"
-metafile = true
-
-[[files]]
 file = "mods/bosses-of-mass-destruction-forge.pw.toml"
 hash = "a748351943c09e8cb6e90e56b7419c9420d76072c822a2c8c7b0f7f6f636648c"
 metafile = true
@@ -137,11 +132,6 @@ metafile = true
 [[files]]
 file = "mods/easy-npc.pw.toml"
 hash = "0c5cc95212f9ec9a9155854af00a6e37a4fe01064d588491e3a087ab16f1f616"
-metafile = true
-
-[[files]]
-file = "mods/efmcompat.pw.toml"
-hash = "f097c3ab0f651fef79d04a17d6b6fa7a227e990592b47da90120d13069fb7b38"
 metafile = true
 
 [[files]]
