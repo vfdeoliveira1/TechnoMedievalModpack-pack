@@ -423,6 +423,11 @@ hash = "3e8cbae6a944592a6485b8c5e62b0794fe950ba8a6b155302d08f4205b9ad9b3"
 metafile = true
 
 [[files]]
+file = "mods/immersivecinematics.pw.toml"
+hash = "9098c3dea86eb027045f191d859bd8d594e06914ba096ea5974c829b79c0aa57"
+metafile = true
+
+[[files]]
 file = "mods/iron-jetpacks.pw.toml"
 hash = "a6e57d848829a48d55ba2bea4d1029266df5db13c524f03b3e95fe90feff4aae"
 metafile = true

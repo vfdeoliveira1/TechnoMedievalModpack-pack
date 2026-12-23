@@ -1,0 +1,13 @@
+name = "ImmersiveCinematics"
+filename = "ImmersiveCinematics-forge-1.20.1-0.4.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/9374fX7L/versions/FyCdnqLE/ImmersiveCinematics-forge-1.20.1-0.4.0.jar"
+hash-format = "sha512"
+hash = "83d98b7eb54869cae2a3227adf8317baab3c682092952c205c195de00d3023d9f1fbce2639f6b1136468fa196f4d261e96cbe48d5e59a758a493e16d9f0ad642"
+
+[update]
+[update.modrinth]
+mod-id = "9374fX7L"
+version = "FyCdnqLE"
