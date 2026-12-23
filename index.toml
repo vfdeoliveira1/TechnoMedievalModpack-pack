@@ -37,6 +37,14 @@ file = "config/simplebackups-common.toml"
 hash = "667fa4c26c68e9b6dc945d1701f4ffeceb9e908ab933871b5433ce22e11ae491"
 
 [[files]]
+file = "defaultconfigs/ftbchunks/ftbchunks-world.snbt"
+hash = "da9cefbb050e16ae2b1e8db10cc4da013f57af37c8c2eca4ee87291a5c9a3059"
+
+[[files]]
+file = "journeymap/server/6.0/journeymap.server.global.config"
+hash = "33706032a1dc3a86e7296e131604ad2fd58fda8d6975ec41702681bfe5e4a4f1"
+
+[[files]]
 file = "kubejs/server_scripts/campanha_placar.js"
 hash = "05f5f07939700f942151897c1262d1dbe46085b576271aba070094285398ced9"
 
@@ -293,6 +301,16 @@ metafile = true
 [[files]]
 file = "mods/jei.pw.toml"
 hash = "3800e75f8e663c44bb5714d3400d0edfb751163494eaf1db05b57ebd7af46e93"
+metafile = true
+
+[[files]]
+file = "mods/journeymap-integration.pw.toml"
+hash = "bcadb2b328a40f662615deb17ce40cc09fbc9cd8254a3d9bbf16c109899bd214"
+metafile = true
+
+[[files]]
+file = "mods/journeymap.pw.toml"
+hash = "29860c9809056341541ffc66312ba00e6ac21e4a67510bbf54a4a0c7a8eb0a27"
 metafile = true
 
 [[files]]
