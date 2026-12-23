@@ -24,7 +24,7 @@
 					type: "custom"
 					title: "Siga a história"
 					max_progress: 1L
-					id: "C8C1F6AC37714AC2"
+					id: "48C1F6AC37714AC2"
 				}
 			]
 			rewards: [
@@ -45,7 +45,7 @@
 			]
 		}
 		{
-			id: "BA1BBDCB51751E00"
+			id: "3A1BBDCB51751E00"
 			title: "A casa sem dono"
 			subtitle: "5.2"
 			x: 1.75d
@@ -59,7 +59,7 @@
 					type: "custom"
 					title: "Siga a história"
 					max_progress: 1L
-					id: "B3313923362DA803"
+					id: "33313923362DA803"
 				}
 			]
 			rewards: [
@@ -80,13 +80,13 @@
 			]
 		}
 		{
-			id: "8A86B9CE6F0076F9"
+			id: "1A86B9CE6F0076F9"
 			title: "A voz"
 			subtitle: "5.3"
 			x: 3.5d
 			y: 0.0d
 			description: ["&7[FALTA FALA: descrição da missão 5.3]"]
-			dependencies: ["BA1BBDCB51751E00"]
+			dependencies: ["3A1BBDCB51751E00"]
 			hide_details_until_startable: true
 			hide_until_deps_visible: true
 			tasks: [
@@ -110,7 +110,7 @@
 					command: "/scoreboard players add {p} aureos 50"
 					elevate_perms: true
 					silent: true
-					id: "94AD2061C26E6A82"
+					id: "14AD2061C26E6A82"
 				}
 				{
 					type: "command"
@@ -119,18 +119,18 @@
 					command: "/scoreboard players add {p} pontos_hab 1"
 					elevate_perms: true
 					silent: true
-					id: "A620E4E7C1E9ABCD"
+					id: "2620E4E7C1E9ABCD"
 				}
 			]
 		}
 		{
-			id: "9F60E6E8D2454F3D"
+			id: "1F60E6E8D2454F3D"
 			title: "A recarga"
 			subtitle: "5.4"
 			x: 5.25d
 			y: 0.0d
 			description: ["&7[FALTA FALA: descrição da missão 5.4]"]
-			dependencies: ["8A86B9CE6F0076F9"]
+			dependencies: ["1A86B9CE6F0076F9"]
 			hide_details_until_startable: true
 			hide_until_deps_visible: true
 			tasks: [
@@ -165,7 +165,7 @@
 			x: 7.0d
 			y: 0.0d
 			description: ["&7[FALTA FALA: descrição da missão 5.5]"]
-			dependencies: ["9F60E6E8D2454F3D"]
+			dependencies: ["1F60E6E8D2454F3D"]
 			hide_details_until_startable: true
 			hide_until_deps_visible: true
 			tasks: [
@@ -180,7 +180,7 @@
 				{
 					type: "xp"
 					xp: 500
-					id: "DBF2FD186EB3510D"
+					id: "5BF2FD186EB3510D"
 				}
 				{
 					type: "command"
@@ -189,12 +189,12 @@
 					command: "/scoreboard players add {p} aureos 50"
 					elevate_perms: true
 					silent: true
-					id: "D1E9341FAB893465"
+					id: "51E9341FAB893465"
 				}
 			]
 		}
 		{
-			id: "959DB29995CA8034"
+			id: "159DB29995CA8034"
 			title: "A pedra esquecida"
 			subtitle: "5.6"
 			x: 8.75d
@@ -208,7 +208,7 @@
 					type: "custom"
 					title: "Siga a história"
 					max_progress: 1L
-					id: "A6FA1E55E148C174"
+					id: "26FA1E55E148C174"
 				}
 			]
 			rewards: [
@@ -224,7 +224,7 @@
 					command: "/scoreboard players add {p} aureos 50"
 					elevate_perms: true
 					silent: true
-					id: "CCEA77A794CAACD1"
+					id: "4CEA77A794CAACD1"
 				}
 			]
 		}
@@ -235,7 +235,7 @@
 			x: 10.5d
 			y: 0.0d
 			description: ["&7[FALTA FALA: descrição da missão 5.7]"]
-			dependencies: ["959DB29995CA8034"]
+			dependencies: ["159DB29995CA8034"]
 			hide_details_until_startable: true
 			hide_until_deps_visible: true
 			tasks: [
@@ -243,7 +243,7 @@
 					type: "custom"
 					title: "Siga a história"
 					max_progress: 1L
-					id: "8D24AB34FC899E8A"
+					id: "1D24AB34FC899E8A"
 				}
 			]
 			rewards: [
@@ -303,7 +303,7 @@
 					command: "/scoreboard players add {p} aureos 50"
 					elevate_perms: true
 					silent: true
-					id: "917C15F2A80C8416"
+					id: "117C15F2A80C8416"
 				}
 			]
 		}
@@ -329,7 +329,7 @@
 				{
 					type: "xp"
 					xp: 500
-					id: "E57BBBD1DCAFA598"
+					id: "657BBBD1DCAFA598"
 				}
 				{
 					type: "command"
@@ -338,7 +338,7 @@
 					command: "/scoreboard players add {p} aureos 50"
 					elevate_perms: true
 					silent: true
-					id: "A5C33A08B2C92D6E"
+					id: "25C33A08B2C92D6E"
 				}
 			]
 		}
@@ -364,7 +364,7 @@
 				{
 					type: "xp"
 					xp: 500
-					id: "D645CE5428FD8C83"
+					id: "5645CE5428FD8C83"
 				}
 				{
 					type: "command"
@@ -436,14 +436,14 @@
 					type: "custom"
 					title: "Siga a história"
 					max_progress: 1L
-					id: "81634A0262B78833"
+					id: "11634A0262B78833"
 				}
 			]
 			rewards: [
 				{
 					type: "xp"
 					xp: 500
-					id: "B1EC507E41CCF177"
+					id: "31EC507E41CCF177"
 				}
 				{
 					type: "command"
@@ -452,12 +452,12 @@
 					command: "/scoreboard players add {p} aureos 50"
 					elevate_perms: true
 					silent: true
-					id: "8D75A48EB77F7396"
+					id: "1D75A48EB77F7396"
 				}
 			]
 		}
 		{
-			id: "D4C43F1E36211905"
+			id: "54C43F1E36211905"
 			title: "O reino depois"
 			subtitle: "5.13"
 			x: 8.75d
@@ -480,7 +480,7 @@
 				{
 					type: "xp"
 					xp: 1000
-					id: "80440DDFC6B644F2"
+					id: "10440DDFC6B644F2"
 				}
 				{
 					type: "command"

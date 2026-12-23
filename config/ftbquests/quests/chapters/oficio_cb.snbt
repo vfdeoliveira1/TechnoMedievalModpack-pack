@@ -1,0 +1,402 @@
+{
+	id: "65132B21F45DF8F0"
+	group: "7F32AF048D19B0E3"
+	order_index: 11
+	filename: "oficio_cb"
+	title: "Chefes do mundo"
+	icon: "minecraft:wither_skeleton_skull"
+	subtitle: ["Chefes de vários mods, em ordem de dificuldade. Nenhum deles é obrigatório para a história."]
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			id: "37266BDC20658407"
+			title: "Ferrous Wroughtnaut"
+			x: 0.0d
+			y: 0.0d
+			description: ["A armadura só abre depois do golpe do machado. Ataque pelas costas nesse instante."]
+			tasks: [
+				{
+					type: "kill"
+					entity: "mowziesmobs:ferrous_wroughtnaut"
+					value: 1L
+					id: "74C373A3CF28CED9"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 100
+					id: "4A5D001920667455"
+				}
+				{
+					type: "command"
+					title: "2 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 2"
+					elevate_perms: true
+					silent: true
+					id: "7F5740A793323C95"
+				}
+			]
+		}
+		{
+			id: "537BAB827ABFC139"
+			title: "Frostmaw"
+			x: 1.75d
+			y: 0.0d
+			description: ["Dorme na neve. Dá para pegar o cristal sem lutar, se você for rápido."]
+			dependencies: ["37266BDC20658407"]
+			tasks: [
+				{
+					type: "kill"
+					entity: "mowziesmobs:frostmaw"
+					value: 1L
+					id: "4DDC8A05B2CEA5FA"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 200
+					id: "143AD22D379662DD"
+				}
+				{
+					type: "command"
+					title: "5 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 5"
+					elevate_perms: true
+					silent: true
+					id: "397B1C733857CA14"
+				}
+			]
+		}
+		{
+			id: "56D4056196EB609B"
+			title: "Umvuthi"
+			x: 1.75d
+			y: 1.5d
+			description: ["O chefe do sol, na savana. Derrube primeiro os que o curam."]
+			dependencies: ["37266BDC20658407"]
+			tasks: [
+				{
+					type: "kill"
+					entity: "mowziesmobs:umvuthi"
+					value: 1L
+					id: "245F0DD38E10987D"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 200
+					id: "1FCFC473C02EC3A4"
+				}
+				{
+					type: "command"
+					title: "5 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 5"
+					elevate_perms: true
+					silent: true
+					id: "2F0ED481CE8E1C78"
+				}
+			]
+		}
+		{
+			id: "3F5F27FF2DE37CD8"
+			title: "O Lich da torre gelada"
+			x: 3.5d
+			y: 0.0d
+			description: ["Está em biomas frios. Mata depressa quem fica parado."]
+			dependencies: ["537BAB827ABFC139"]
+			tasks: [
+				{
+					type: "kill"
+					entity: "bosses_of_mass_destruction:lich"
+					value: 1L
+					id: "369D6993E567DC88"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 200
+					id: "3ED60F227E4E176A"
+				}
+				{
+					type: "command"
+					title: "5 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 5"
+					elevate_perms: true
+					silent: true
+					id: "191547559F9132B6"
+				}
+			]
+		}
+		{
+			id: "7CA194F898A7CE33"
+			title: "A Flor do Vazio"
+			x: 5.25d
+			y: 0.0d
+			description: ["Dentro de uma caverna funda."]
+			dependencies: ["3F5F27FF2DE37CD8"]
+			tasks: [
+				{
+					type: "kill"
+					entity: "bosses_of_mass_destruction:void_blossom"
+					value: 1L
+					id: "136C960F3448F228"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 200
+					id: "3477419A22260D96"
+				}
+				{
+					type: "command"
+					title: "5 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 5"
+					elevate_perms: true
+					silent: true
+					id: "62A9F989F19D572D"
+				}
+			]
+		}
+		{
+			id: "3A9D8C725FAC7DA8"
+			title: "A Manopla"
+			x: 5.25d
+			y: 1.5d
+			description: ["Numa arena do Nether. O olho é o ponto fraco."]
+			dependencies: ["3F5F27FF2DE37CD8"]
+			tasks: [
+				{
+					type: "kill"
+					entity: "bosses_of_mass_destruction:gauntlet"
+					value: 1L
+					id: "1E8B3A21B11FA32B"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 300
+					id: "72B03DB6D72DC477"
+				}
+				{
+					type: "command"
+					title: "10 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 10"
+					elevate_perms: true
+					silent: true
+					id: "256438B991718CB0"
+				}
+			]
+		}
+		{
+			id: "7CE967858AD2FCC3"
+			title: "Obsidilito"
+			x: 7.0d
+			y: 1.5d
+			description: ["Nas ilhas do End. Quebre os pilares que o protegem."]
+			dependencies: ["3A9D8C725FAC7DA8"]
+			tasks: [
+				{
+					type: "kill"
+					entity: "bosses_of_mass_destruction:obsidilith"
+					value: 1L
+					id: "7D3954806DB0C663"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 300
+					id: "1B6F590B6514193B"
+				}
+				{
+					type: "command"
+					title: "10 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 10"
+					elevate_perms: true
+					silent: true
+					id: "74F62DEDA29D2F91"
+				}
+			]
+		}
+		{
+			id: "61763C7E803355DA"
+			title: "Wither"
+			x: 3.5d
+			y: 1.5d
+			description: ["Prepare a arena antes de montar o corpo."]
+			dependencies: ["56D4056196EB609B"]
+			tasks: [
+				{
+					type: "kill"
+					entity: "minecraft:wither"
+					value: 1L
+					id: "5048095007BC4F10"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 200
+					id: "34EB872B5C945BF4"
+				}
+				{
+					type: "command"
+					title: "5 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 5"
+					elevate_perms: true
+					silent: true
+					id: "5FEDA0BA7723F3C8"
+				}
+			]
+		}
+		{
+			id: "1DFF16F0C4DF62DE"
+			title: "O Dragão do Fim"
+			x: 5.25d
+			y: 3.0d
+			description: ["Destrua os cristais primeiro."]
+			dependencies: ["61763C7E803355DA"]
+			tasks: [
+				{
+					type: "kill"
+					entity: "minecraft:ender_dragon"
+					value: 1L
+					id: "57162FC3878A824F"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 200
+					id: "7776BF72AAC12679"
+				}
+				{
+					type: "command"
+					title: "5 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 5"
+					elevate_perms: true
+					silent: true
+					id: "19287CE39BCD4EE1"
+				}
+			]
+		}
+		{
+			id: "6C5BE49311029063"
+			title: "Guardião do Ender"
+			x: 7.0d
+			y: 3.0d
+			description: ["Nas ruínas do End."]
+			dependencies: ["1DFF16F0C4DF62DE"]
+			tasks: [
+				{
+					type: "kill"
+					entity: "cataclysm:ender_guardian"
+					value: 1L
+					id: "2FC21BCCA69CEAB7"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 300
+					id: "50DF9C0C02C8A026"
+				}
+				{
+					type: "command"
+					title: "10 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 10"
+					elevate_perms: true
+					silent: true
+					id: "340A1E9619344F4B"
+				}
+			]
+		}
+		{
+			id: "10E2629B2B137FD1"
+			title: "Ignis"
+			x: 5.25d
+			y: 4.5d
+			shape: "gear"
+			size: 1.5d
+			description: ["Na arena em chamas do Nether."]
+			dependencies: ["61763C7E803355DA"]
+			tasks: [
+				{
+					type: "kill"
+					entity: "cataclysm:ignis"
+					value: 1L
+					id: "6237148DEB461222"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 500
+					id: "171A56052CD90662"
+				}
+				{
+					type: "command"
+					title: "25 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 25"
+					elevate_perms: true
+					silent: true
+					id: "6FD5327176FEBBCD"
+				}
+			]
+		}
+		{
+			id: "14ACB7E13986D8B0"
+			title: "Remanescente Ancião"
+			x: 8.75d
+			y: 3.0d
+			shape: "gear"
+			size: 1.5d
+			description: ["Sob a pirâmide do deserto."]
+			dependencies: ["6C5BE49311029063"]
+			tasks: [
+				{
+					type: "kill"
+					entity: "cataclysm:ancient_remnant"
+					value: 1L
+					id: "44FFB9662195E67B"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 500
+					id: "524ECF80C8AEE47D"
+				}
+				{
+					type: "command"
+					title: "25 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 25"
+					elevate_perms: true
+					silent: true
+					id: "5D1BBA7B12851A2A"
+				}
+			]
+		}
+	]
+	images: [ ]
+	quest_links: [ ]
+}

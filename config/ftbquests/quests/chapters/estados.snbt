@@ -1,5 +1,5 @@
 {
-	id: "E1B235FF66F6B153"
+	id: "61B235FF66F6B153"
 	group: "637F8652266BB467"
 	order_index: 99
 	filename: "estados"
@@ -9,7 +9,7 @@
 	default_hide_dependency_lines: false
 	quests: [
 		{
-			id: "93F51CE14B80CC2A"
+			id: "13F51CE14B80CC2A"
 			title: "Joren foi salvo (S2.3)"
 			x: 0.0d
 			y: 0.0d
@@ -19,7 +19,7 @@
 					type: "custom"
 					title: "Definido por script"
 					max_progress: 1L
-					id: "FAB4CD799A712574"
+					id: "7AB4CD799A712574"
 				}
 			]
 		}
@@ -34,12 +34,12 @@
 					type: "custom"
 					title: "Definido por script"
 					max_progress: 1L
-					id: "BA7071253DDAE743"
+					id: "3A7071253DDAE743"
 				}
 			]
 		}
 		{
-			id: "D3432D532DD35D7B"
+			id: "53432D532DD35D7B"
 			title: "Pip está vivo (S2.6)"
 			x: 3.0d
 			y: 0.0d
@@ -64,12 +64,12 @@
 					type: "custom"
 					title: "Definido por script"
 					max_progress: 1L
-					id: "FD6AF4C3C6CB3011"
+					id: "7D6AF4C3C6CB3011"
 				}
 			]
 		}
 		{
-			id: "ED59A5650856ECC6"
+			id: "6D59A5650856ECC6"
 			title: "Vó Brenna sobreviveu (2.13)"
 			x: 6.0d
 			y: 0.0d
@@ -79,7 +79,7 @@
 					type: "custom"
 					title: "Definido por script"
 					max_progress: 1L
-					id: "C5E5398ADFDA466D"
+					id: "45E5398ADFDA466D"
 				}
 			]
 		}
@@ -94,7 +94,7 @@
 					type: "custom"
 					title: "Definido por script"
 					max_progress: 1L
-					id: "D314C6627F9613FB"
+					id: "5314C6627F9613FB"
 				}
 			]
 		}
@@ -109,7 +109,7 @@
 					type: "custom"
 					title: "Definido por script"
 					max_progress: 1L
-					id: "997CDF1FA5356CCD"
+					id: "197CDF1FA5356CCD"
 				}
 			]
 		}

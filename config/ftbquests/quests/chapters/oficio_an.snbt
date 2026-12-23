@@ -1,0 +1,571 @@
+{
+	id: "5BD3E0890DED21F7"
+	group: "7F32AF048D19B0E3"
+	order_index: 5
+	filename: "oficio_an"
+	title: "Ars Nouveau"
+	icon: "ars_nouveau:novice_spell_book"
+	subtitle: ["Você monta os próprios feitiços, juntando forma, efeito e reforço."]
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			id: "580F6E48B1676786"
+			title: "O caderno gasto"
+			x: 0.0d
+			y: 0.0d
+			description: ["Ele reúne tudo o que o mod ensina."]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:worn_notebook"
+					}
+					id: "5553C095365FE09A"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 50
+					id: "7554A9214332D6B3"
+				}
+			]
+		}
+		{
+			id: "55944D573AC439D8"
+			title: "Grimório de novato"
+			x: 1.75d
+			y: 0.0d
+			description: ["Um livro e ferramentas de ferro. Abra e monte o primeiro feitiço: projétil e quebrar."]
+			dependencies: ["580F6E48B1676786"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:novice_spell_book"
+					}
+					id: "510C8659E6CDEF75"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 50
+					id: "1EE46252BCA565AF"
+				}
+			]
+		}
+		{
+			id: "5A4266802CC0D569"
+			title: "Source"
+			x: 3.5d
+			y: 0.0d
+			description: ["É a energia deste mod. Os elos a tiram de plantações, lava, poções ou criaturas e guardam no jarro."]
+			dependencies: ["55944D573AC439D8"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:source_jar"
+					}
+					id: "7539BB19468013E7"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "ars_nouveau:agronomic_sourcelink"
+								}
+								{
+									Count: 1b
+									id: "ars_nouveau:volcanic_sourcelink"
+								}
+							]
+						}
+					}
+					title: "Um elo de source"
+					id: "17379641BB4B569B"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 100
+					id: "2C44ED9FCBB40EA1"
+				}
+				{
+					type: "command"
+					title: "2 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 2"
+					elevate_perms: true
+					silent: true
+					id: "62AA3B94954EEE54"
+				}
+			]
+		}
+		{
+			id: "1A3FBFB9842BB358"
+			title: "Câmara de imbuição"
+			x: 3.5d
+			y: 1.5d
+			description: ["Transforma ametista em gema de source e faz as essências dos elementos."]
+			dependencies: ["55944D573AC439D8"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:imbuement_chamber"
+					}
+					id: "60CE4B1523B5A61D"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:source_gem"
+					}
+					count: 8L
+					id: "1BAB425F104E8273"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 100
+					id: "1FD471C8567B96B7"
+				}
+				{
+					type: "command"
+					title: "2 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 2"
+					elevate_perms: true
+					silent: true
+					id: "64EED05BA814F7B9"
+				}
+			]
+		}
+		{
+			id: "181A509BD178A952"
+			title: "Mesa do escriba"
+			x: 3.5d
+			y: -1.5d
+			description: ["Nela você aprende novos glifos."]
+			dependencies: ["55944D573AC439D8"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:scribes_table"
+					}
+					id: "1AD8FF43A885FD64"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 50
+					id: "230CC46291BEF3F5"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:blank_parchment"
+					}
+					count: 4
+					id: "6EE5074C5B85D9B2"
+				}
+			]
+		}
+		{
+			id: "7E8386D10F890988"
+			title: "Aparato de encantamento"
+			x: 5.25d
+			y: 0.0d
+			description: ["Fica sobre o núcleo arcano, com pedestais em volta. Faz os itens mais fortes do mod."]
+			dependencies: [
+				"5A4266802CC0D569"
+				"1A3FBFB9842BB358"
+			]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:enchanting_apparatus"
+					}
+					id: "161CF497C1F6EE91"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:arcane_core"
+					}
+					id: "38DB7C716B7104CA"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:arcane_pedestal"
+					}
+					count: 4L
+					id: "435945C322FC1D63"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 200
+					id: "1E03C0DA222A1BE3"
+				}
+				{
+					type: "command"
+					title: "5 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 5"
+					elevate_perms: true
+					silent: true
+					id: "1F5834D0EAC8238A"
+				}
+			]
+		}
+		{
+			id: "610D1F0696DBE5F1"
+			title: "Grimório de aprendiz"
+			x: 7.0d
+			y: 0.0d
+			description: ["Libera os glifos do segundo nível. Pede diamante, obsidiana e varas de Blaze."]
+			dependencies: ["7E8386D10F890988"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:apprentice_spell_book"
+					}
+					id: "44E12786B37483ED"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 200
+					id: "684FF3EBF90A8393"
+				}
+				{
+					type: "command"
+					title: "5 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 5"
+					elevate_perms: true
+					silent: true
+					id: "130FF7780DFA567D"
+				}
+			]
+		}
+		{
+			id: "52BA9DA9DAD592C6"
+			title: "Ajudantes"
+			x: 7.0d
+			y: 1.5d
+			description: ["O starbuncle carrega itens de um baú para outro. Dê ouro a um selvagem para receber os cacos."]
+			dependencies: ["7E8386D10F890988"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:starbuncle_charm"
+					}
+					id: "403FB08C083C82D4"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 100
+					id: "134616D9B8B2F0A9"
+				}
+				{
+					type: "command"
+					title: "2 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 2"
+					elevate_perms: true
+					silent: true
+					id: "7AD817F00EDEEBA5"
+				}
+			]
+		}
+		{
+			id: "16BD48C72D64FB19"
+			title: "Vestes"
+			x: 7.0d
+			y: -1.5d
+			description: ["Aumentam a mana. Na mesa de alteração, os fios dão bônus à roupa."]
+			dependencies: [
+				"181A509BD178A952"
+				"7E8386D10F890988"
+			]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:alteration_table"
+					}
+					id: "6CAFD4F070508CCD"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "ars_nouveau:arcanist_robes"
+								}
+								{
+									Count: 1b
+									id: "ars_nouveau:sorcerer_robes"
+								}
+								{
+									Count: 1b
+									id: "ars_nouveau:battlemage_robes"
+								}
+							]
+						}
+					}
+					title: "Uma peça de veste"
+					id: "48A9AB5449A9662A"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 100
+					id: "2BFFABCFECF691EA"
+				}
+				{
+					type: "command"
+					title: "2 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 2"
+					elevate_perms: true
+					silent: true
+					id: "54647758A22528AC"
+				}
+			]
+		}
+		{
+			id: "49FBD37B55DF1877"
+			title: "Pergaminho de teleporte"
+			x: 7.0d
+			y: 3.0d
+			description: ["Marca um lugar e leva você de volta."]
+			dependencies: ["7E8386D10F890988"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:warp_scroll"
+					}
+					id: "7BAE3C3B966494C0"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 100
+					id: "47FD9C5B9F5E0EE4"
+				}
+				{
+					type: "command"
+					title: "2 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 2"
+					elevate_perms: true
+					silent: true
+					id: "6A36F211DED64DFA"
+				}
+			]
+		}
+		{
+			id: "134C459989CFE58C"
+			title: "Rituais"
+			x: 7.0d
+			y: -3.0d
+			description: ["O braseiro consome uma tábua e muda o clima, a hora ou o terreno."]
+			dependencies: ["7E8386D10F890988"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:ritual_brazier"
+					}
+					id: "38E38EAC009A2929"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 200
+					id: "7F4BCD26306A3FCC"
+				}
+				{
+					type: "command"
+					title: "5 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 5"
+					elevate_perms: true
+					silent: true
+					id: "4FB12089AB6B10E7"
+				}
+			]
+		}
+		{
+			id: "59B50BD2804E5FA2"
+			title: "Caça aos Wilden"
+			x: 8.75d
+			y: 0.0d
+			description: ["São as criaturas de magia selvagem que andam à noite."]
+			dependencies: ["610D1F0696DBE5F1"]
+			tasks: [
+				{
+					type: "kill"
+					entity: "ars_nouveau:wilden_hunter"
+					value: 1L
+					id: "2525911CFBDEA65C"
+				}
+				{
+					type: "kill"
+					entity: "ars_nouveau:wilden_stalker"
+					value: 1L
+					id: "791D1E8822E359E7"
+				}
+				{
+					type: "kill"
+					entity: "ars_nouveau:wilden_guardian"
+					value: 1L
+					id: "1343A667C18B29D4"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 200
+					id: "1BBB272E4BCFEF99"
+				}
+				{
+					type: "command"
+					title: "5 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 5"
+					elevate_perms: true
+					silent: true
+					id: "1D186D18B16362A5"
+				}
+			]
+		}
+		{
+			id: "6493BD7872E231E2"
+			title: "A Quimera"
+			x: 10.5d
+			y: -1.5d
+			description: ["A tábua de invocação chama a chefe dos Wilden."]
+			dependencies: [
+				"134C459989CFE58C"
+				"59B50BD2804E5FA2"
+			]
+			tasks: [
+				{
+					type: "kill"
+					entity: "ars_nouveau:wilden_boss"
+					value: 1L
+					id: "6D65D3952B07A21C"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:wilden_tribute"
+					}
+					id: "1A4D40E0356E7951"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 300
+					id: "239FDA5DF6BB1D68"
+				}
+				{
+					type: "command"
+					title: "10 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 10"
+					elevate_perms: true
+					silent: true
+					id: "58841939B71B783C"
+				}
+			]
+		}
+		{
+			id: "1FAAE44651315C64"
+			title: "Grimório de arquimago"
+			x: 12.25d
+			y: -1.5d
+			shape: "gear"
+			size: 1.5d
+			description: ["O último nível de glifos. Além do tributo Wilden, pede uma estrela do Nether e um totem da imortalidade."]
+			dependencies: ["6493BD7872E231E2"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:archmage_spell_book"
+					}
+					id: "2CA6CD5E6B0C2229"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 500
+					id: "6B299E10C465FB56"
+				}
+				{
+					type: "command"
+					title: "25 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 25"
+					elevate_perms: true
+					silent: true
+					id: "459971A8677AA48F"
+				}
+			]
+		}
+	]
+	images: [ ]
+	quest_links: [ ]
+}

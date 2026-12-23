@@ -1,0 +1,431 @@
+{
+	id: "60567AC5E4C9D2CF"
+	group: "7F32AF048D19B0E3"
+	order_index: 10
+	filename: "oficio_ap"
+	title: "Apotheosis"
+	icon: "apotheosis:gem"
+	subtitle: ["Afixos, gemas e encantamentos acima do limite normal. É a preparação para os chefes finais."]
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			id: "3896246021473080"
+			title: "Afixos e gemas"
+			x: 0.0d
+			y: 0.0d
+			description: ["Equipamento com nome colorido tem bônus próprios, e as gemas encaixam nele. Os dois aparecem em baús e com os chefes que andam pelo mundo."]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "apotheosis:gem"
+					}
+					id: "60A5AEC44194913D"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 50
+					id: "32A60511BD0EE8CF"
+				}
+			]
+		}
+		{
+			id: "53FC387434E5D584"
+			title: "Desmanchar"
+			x: 1.75d
+			y: 0.0d
+			description: ["Esmague gemas embaixo de uma bigorna para ter pó de gema, usado nas mesas do mod. A mesa de recuperação transforma equipamento que sobra em material de raridade."]
+			dependencies: ["3896246021473080"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "apotheosis:salvaging_table"
+					}
+					id: "26AB81E416DD3FEF"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 50
+					id: "1E5B929BE1F31185"
+				}
+			]
+		}
+		{
+			id: "48CD3DB6EC684100"
+			title: "Reforjar"
+			x: 3.5d
+			y: 0.0d
+			description: ["Escolha a raridade e sorteie os bônus. A mesa simples vai até a raridade rara."]
+			dependencies: ["53FC387434E5D584"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "apotheosis:simple_reforging_table"
+					}
+					id: "5AA40D7C995083F2"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 100
+					id: "56EECB73E417EDC9"
+				}
+				{
+					type: "command"
+					title: "2 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 2"
+					elevate_perms: true
+					silent: true
+					id: "3BA96DB92A96AE67"
+				}
+			]
+		}
+		{
+			id: "4AEB1A672C58A87C"
+			title: "Lapidar"
+			x: 3.5d
+			y: 1.5d
+			description: ["A mesa de lapidação junta gemas iguais numa melhor."]
+			dependencies: ["53FC387434E5D584"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "apotheosis:gem_cutting_table"
+					}
+					id: "5C43EC6A9F8A3EF6"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 100
+					id: "7B370ED5C24148F7"
+				}
+				{
+					type: "command"
+					title: "2 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 2"
+					elevate_perms: true
+					silent: true
+					id: "33E66FB90A44E46A"
+				}
+			]
+		}
+		{
+			id: "3B2647151986757A"
+			title: "Estantes novas"
+			x: 1.75d
+			y: 1.5d
+			description: ["Cada tipo de estante muda os números da mesa. Ponha estantes do Nether e do oceano."]
+			dependencies: ["3896246021473080"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "apotheosis:hellshelf"
+					}
+					count: 4L
+					id: "40FAFA5A5D682193"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "apotheosis:seashelf"
+					}
+					count: 4L
+					id: "16D0B2C609E7303B"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 100
+					id: "4174E58CEAAE8D2F"
+				}
+				{
+					type: "command"
+					title: "2 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 2"
+					elevate_perms: true
+					silent: true
+					id: "14BDC578B565953A"
+				}
+			]
+		}
+		{
+			id: "6ACC404ACB0FB753"
+			title: "Infusão"
+			x: 3.5d
+			y: 3.0d
+			description: ["Com os números certos, a mesa transforma as estantes em versões mais fortes."]
+			dependencies: ["3B2647151986757A"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "apotheosis:infused_hellshelf"
+								}
+								{
+									Count: 1b
+									id: "apotheosis:infused_seashelf"
+								}
+							]
+						}
+					}
+					title: "Ter uma estante infernal ou marinha infundida"
+					id: "4548640E548DC95A"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 200
+					id: "1B98C57569795D1D"
+				}
+				{
+					type: "command"
+					title: "5 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 5"
+					elevate_perms: true
+					silent: true
+					id: "2E88EA43978CBC4A"
+				}
+			]
+		}
+		{
+			id: "4856003808E8458F"
+			title: "Biblioteca de encantamentos"
+			x: 5.25d
+			y: 3.0d
+			description: ["Guarda os livros e permite tirar só o nível que você quer."]
+			dependencies: ["6ACC404ACB0FB753"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "apotheosis:library"
+					}
+					id: "7C9D9A9CDBA2CDF3"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 200
+					id: "1CDD65C51173492E"
+				}
+				{
+					type: "command"
+					title: "5 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 5"
+					elevate_perms: true
+					silent: true
+					id: "6FA3D18B09BA09F9"
+				}
+			]
+		}
+		{
+			id: "11544FEF76C37446"
+			title: "Reforja completa"
+			x: 5.25d
+			y: 0.0d
+			description: ["Pede netherite e material épico. Libera as raridades épica e mítica."]
+			dependencies: ["48CD3DB6EC684100"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "apotheosis:reforging_table"
+					}
+					id: "347D2EB1141897D0"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 200
+					id: "7CC4361DF5FAB428"
+				}
+				{
+					type: "command"
+					title: "5 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 5"
+					elevate_perms: true
+					silent: true
+					id: "5DE642C4EAAD248C"
+				}
+			]
+		}
+		{
+			id: "16E29CCB6EFDDB35"
+			title: "Aumentar"
+			x: 7.0d
+			y: 0.0d
+			description: ["A mesa de aumento melhora ou troca um único bônus, sem perder o resto. Pede uma estrela do Nether e material mítico."]
+			dependencies: ["11544FEF76C37446"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "apotheosis:augmenting_table"
+					}
+					id: "1B0ED242AE6A189D"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 300
+					id: "67FF419F839AD522"
+				}
+				{
+					type: "command"
+					title: "10 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 10"
+					elevate_perms: true
+					silent: true
+					id: "1D36D558144C4158"
+				}
+			]
+		}
+		{
+			id: "4C8A7FB2B2B36105"
+			title: "Estante do fim"
+			x: 5.25d
+			y: 4.5d
+			description: ["Pede materiais do End e leva os encantamentos ao nível máximo."]
+			dependencies: ["6ACC404ACB0FB753"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "apotheosis:endshelf"
+					}
+					id: "5AB1EE06DF390FC3"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 300
+					id: "711BE070057B4466"
+				}
+				{
+					type: "command"
+					title: "10 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 10"
+					elevate_perms: true
+					silent: true
+					id: "773861093FE6F02B"
+				}
+			]
+		}
+		{
+			id: "5A85D7A9F1037655"
+			title: "Equipamento épico"
+			x: 7.0d
+			y: 1.5d
+			description: ["A partir daqui, vale trocar todas as peças. Procure no Nether e na Twilight Forest."]
+			dependencies: ["11544FEF76C37446"]
+			tasks: [
+				{
+					type: "advancement"
+					advancement: "apotheosis:affix/epic"
+					criterion: ""
+					title: "Ter um item épico"
+					id: "1441E639EC95430D"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 300
+					id: "7E8475B1772661AB"
+				}
+				{
+					type: "command"
+					title: "10 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 10"
+					elevate_perms: true
+					silent: true
+					id: "169C64342E7ECE27"
+				}
+			]
+		}
+		{
+			id: "182E8B111A99F358"
+			title: "Equipamento mítico"
+			x: 8.75d
+			y: 1.5d
+			shape: "gear"
+			size: 1.5d
+			description: ["O melhor que o mod oferece. O End é o melhor lugar para procurar."]
+			dependencies: [
+				"16E29CCB6EFDDB35"
+				"4C8A7FB2B2B36105"
+				"5A85D7A9F1037655"
+			]
+			tasks: [
+				{
+					type: "advancement"
+					advancement: "apotheosis:affix/mythic"
+					criterion: ""
+					title: "Ter um item mítico"
+					id: "37FD8C5A44ED893E"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 500
+					id: "24C5534C5EA9B8DA"
+				}
+				{
+					type: "command"
+					title: "25 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 25"
+					elevate_perms: true
+					silent: true
+					id: "53C048B4CB44F98E"
+				}
+			]
+		}
+	]
+	images: [ ]
+	quest_links: [ ]
+}

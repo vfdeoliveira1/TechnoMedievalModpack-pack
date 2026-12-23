@@ -1,0 +1,552 @@
+{
+	id: "46A82F903FA6366F"
+	group: "7F32AF048D19B0E3"
+	order_index: 6
+	filename: "oficio_is"
+	title: "Iron's Spells 'n Spellbooks"
+	icon: "irons_spellbooks:inscription_table"
+	subtitle: ["Magia de combate: pergaminhos, escolas e chefes."]
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			id: "1426D991CA218DBD"
+			title: "Mesa de inscrição"
+			x: 0.0d
+			y: 0.0d
+			description: ["Ela passa o feitiço do pergaminho para o livro."]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "irons_spellbooks:inscription_table"
+					}
+					id: "1DD6C5CB06B7E68A"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "irons_spellbooks:iron_spell_book"
+					}
+					id: "7A143A816ABC1933"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 50
+					id: "6A0AD321AC1558CE"
+				}
+			]
+		}
+		{
+			id: "4BBFB000DB7F36C2"
+			title: "Essência arcana"
+			x: 1.75d
+			y: 0.0d
+			description: ["Aparece em ruínas e com os magos inimigos. É a base de quase tudo."]
+			dependencies: ["1426D991CA218DBD"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "irons_spellbooks:arcane_essence"
+					}
+					count: 8L
+					id: "50060DDAC33A7D1D"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 50
+					id: "73B999A1D1FBF021"
+				}
+			]
+		}
+		{
+			id: "20D873FF57CBFF67"
+			title: "Tinta"
+			x: 3.5d
+			y: 0.0d
+			description: ["A qualidade da tinta decide a raridade do pergaminho."]
+			dependencies: ["4BBFB000DB7F36C2"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "irons_spellbooks:common_ink"
+					}
+					id: "478FF383D2272C13"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "irons_spellbooks:uncommon_ink"
+					}
+					id: "5EF4617EB1596FA8"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 100
+					id: "1A201A68AB939DB8"
+				}
+				{
+					type: "command"
+					title: "2 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 2"
+					elevate_perms: true
+					silent: true
+					id: "5F8FFA36EEA2D7B0"
+				}
+			]
+		}
+		{
+			id: "76E189F3F9EB3A99"
+			title: "Forja de pergaminhos"
+			x: 5.25d
+			y: 0.0d
+			description: ["Papel, tinta e um material da escola escolhida resultam num feitiço novo."]
+			dependencies: ["20D873FF57CBFF67"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "irons_spellbooks:scroll_forge"
+					}
+					id: "3DE66521F38E7AFD"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 100
+					id: "41BAC453B464EDA4"
+				}
+				{
+					type: "command"
+					title: "2 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 2"
+					elevate_perms: true
+					silent: true
+					id: "7AFF46DF988734AE"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "irons_spellbooks:arcane_essence"
+					}
+					count: 4
+					id: "3CCA3E02C93B5CE8"
+				}
+			]
+		}
+		{
+			id: "3DD36E2A8165F2D5"
+			title: "Pano mágico"
+			x: 3.5d
+			y: 1.5d
+			description: ["Essência e lã. Serve para as vestes e os livros melhores."]
+			dependencies: ["4BBFB000DB7F36C2"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "irons_spellbooks:magic_cloth"
+					}
+					count: 8L
+					id: "64240E9AFA350B5F"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 100
+					id: "6EDD8B3233396C87"
+				}
+				{
+					type: "command"
+					title: "2 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 2"
+					elevate_perms: true
+					silent: true
+					id: "245D54126B89185A"
+				}
+			]
+		}
+		{
+			id: "360802E9DCDDAE9D"
+			title: "Livro de ouro"
+			x: 7.0d
+			y: 0.0d
+			description: ["Tem mais espaço para feitiços."]
+			dependencies: ["76E189F3F9EB3A99"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "irons_spellbooks:gold_spell_book"
+					}
+					id: "5F1858C984D11970"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 100
+					id: "5C059664641FACE9"
+				}
+				{
+					type: "command"
+					title: "2 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 2"
+					elevate_perms: true
+					silent: true
+					id: "14CCCA500EC67C4D"
+				}
+			]
+		}
+		{
+			id: "1CAA7729ABAC33E6"
+			title: "Bigorna arcana"
+			x: 7.0d
+			y: 1.5d
+			description: ["Junta dois pergaminhos iguais num feitiço mais forte e aplica melhorias."]
+			dependencies: ["76E189F3F9EB3A99"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "irons_spellbooks:arcane_anvil"
+					}
+					id: "2F0D21A1A90A0B3A"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 200
+					id: "75E273A6987FE316"
+				}
+				{
+					type: "command"
+					title: "5 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 5"
+					elevate_perms: true
+					silent: true
+					id: "707800A069CE5B2B"
+				}
+			]
+		}
+		{
+			id: "6448351B0F39762F"
+			title: "Caldeirão do alquimista"
+			x: 7.0d
+			y: -1.5d
+			description: ["Recicla pergaminhos em tinta e prepara elixires."]
+			dependencies: ["76E189F3F9EB3A99"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "irons_spellbooks:alchemist_cauldron"
+					}
+					id: "3F5F129EFFAA6DAE"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 100
+					id: "4E37498EFED2302D"
+				}
+				{
+					type: "command"
+					title: "2 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 2"
+					elevate_perms: true
+					silent: true
+					id: "150CC8DA07866FAF"
+				}
+			]
+		}
+		{
+			id: "39BFCF0B5C3E7C0A"
+			title: "Escolha a sua escola"
+			x: 5.25d
+			y: 1.5d
+			description: ["Cada veste fortalece uma escola. Escolha uma e siga com ela."]
+			dependencies: ["3DD36E2A8165F2D5"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "irons_spellbooks:pyromancer_chestplate"
+								}
+								{
+									Count: 1b
+									id: "irons_spellbooks:cryomancer_chestplate"
+								}
+								{
+									Count: 1b
+									id: "irons_spellbooks:electromancer_chestplate"
+								}
+								{
+									Count: 1b
+									id: "irons_spellbooks:priest_chestplate"
+								}
+								{
+									Count: 1b
+									id: "irons_spellbooks:archevoker_chestplate"
+								}
+								{
+									Count: 1b
+									id: "irons_spellbooks:cultist_chestplate"
+								}
+								{
+									Count: 1b
+									id: "irons_spellbooks:shadowwalker_chestplate"
+								}
+								{
+									Count: 1b
+									id: "irons_spellbooks:plagued_chestplate"
+								}
+							]
+						}
+					}
+					title: "Ter o peitoral de uma escola"
+					id: "7CDD4EA74E7EEF2C"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 200
+					id: "17FE39E1408935DC"
+				}
+				{
+					type: "command"
+					title: "5 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 5"
+					elevate_perms: true
+					silent: true
+					id: "56F394D69E18E3F6"
+				}
+			]
+		}
+		{
+			id: "58237DCCBF75F66A"
+			title: "Lingote arcano"
+			x: 8.75d
+			y: 1.5d
+			description: ["Usado nos anéis e nas melhorias."]
+			dependencies: ["1CAA7729ABAC33E6"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "irons_spellbooks:arcane_ingot"
+					}
+					count: 2L
+					id: "73FD863002908F68"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "irons_spellbooks:mana_ring"
+					}
+					id: "64C610E8ED6AF315"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 200
+					id: "2859B8FF3E14AB3A"
+				}
+				{
+					type: "command"
+					title: "5 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 5"
+					elevate_perms: true
+					silent: true
+					id: "1E3C68755209F776"
+				}
+			]
+		}
+		{
+			id: "6EFE9F0BAC2AB08B"
+			title: "Orbe de melhoria"
+			x: 10.5d
+			y: 1.5d
+			description: ["Junte a runa de uma escola e aplique na bigorna arcana: a peça passa a fortalecer aquela escola."]
+			dependencies: ["58237DCCBF75F66A"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "irons_spellbooks:upgrade_orb"
+					}
+					id: "2E43972BED7729C2"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 200
+					id: "12D47A65DAE00F09"
+				}
+				{
+					type: "command"
+					title: "5 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 5"
+					elevate_perms: true
+					silent: true
+					id: "436C0342F8027593"
+				}
+			]
+		}
+		{
+			id: "32C5505A9446F393"
+			title: "Livro de diamante"
+			x: 8.75d
+			y: 3.0d
+			description: ["Pede um livro encantado e pano mágico."]
+			dependencies: [
+				"3DD36E2A8165F2D5"
+				"360802E9DCDDAE9D"
+				"1CAA7729ABAC33E6"
+			]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "irons_spellbooks:diamond_spell_book"
+					}
+					id: "500DC8F08055A9A8"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 200
+					id: "2193E10130205F05"
+				}
+				{
+					type: "command"
+					title: "5 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 5"
+					elevate_perms: true
+					silent: true
+					id: "7CC3CEAA4182A2DE"
+				}
+			]
+		}
+		{
+			id: "702FC31319CDF543"
+			title: "O Rei Morto"
+			x: 7.0d
+			y: 3.0d
+			description: ["Ele descansa nas catacumbas. Leve cura e um companheiro."]
+			dependencies: ["39BFCF0B5C3E7C0A"]
+			tasks: [
+				{
+					type: "kill"
+					entity: "irons_spellbooks:dead_king"
+					value: 1L
+					id: "722AEE5D0B40DE44"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 300
+					id: "18D6F95FB98EAB5B"
+				}
+				{
+					type: "command"
+					title: "10 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 10"
+					elevate_perms: true
+					silent: true
+					id: "650D1D12DD64006E"
+				}
+			]
+		}
+		{
+			id: "4E7292B297BE711A"
+			title: "Livro de netherite"
+			x: 10.5d
+			y: 3.0d
+			shape: "gear"
+			size: 1.5d
+			description: ["O livro que se faz com o que sobrou das ruínas."]
+			dependencies: [
+				"32C5505A9446F393"
+				"702FC31319CDF543"
+			]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "irons_spellbooks:netherite_spell_book"
+					}
+					id: "143B061CC650F051"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 500
+					id: "668B29BE148DAE0A"
+				}
+				{
+					type: "command"
+					title: "25 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 25"
+					elevate_perms: true
+					silent: true
+					id: "5AB33F052C0BC63B"
+				}
+			]
+		}
+	]
+	images: [ ]
+	quest_links: [ ]
+}

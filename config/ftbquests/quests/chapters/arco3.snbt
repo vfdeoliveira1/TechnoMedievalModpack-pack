@@ -1,5 +1,5 @@
 {
-	id: "8C8294D175830A1C"
+	id: "1C8294D175830A1C"
 	group: "55C82B9A3EDB4B2D"
 	order_index: 2
 	filename: "arco3"
@@ -9,13 +9,13 @@
 	default_hide_dependency_lines: false
 	quests: [
 		{
-			id: "81D7DF4F41F8D514"
+			id: "11D7DF4F41F8D514"
 			title: "O livro na parede"
 			subtitle: "3.1"
 			x: 0.0d
 			y: 0.0d
 			description: ["&7[FALTA FALA: descrição da missão 3.1]"]
-			dependencies: ["B043B127ABB267ED"]
+			dependencies: ["3043B127ABB267ED"]
 			hide_details_until_startable: true
 			hide_until_deps_visible: true
 			hide_until_deps_complete: true
@@ -24,7 +24,7 @@
 					type: "custom"
 					title: "Siga a história"
 					max_progress: 1L
-					id: "D07E0D99C753A78B"
+					id: "507E0D99C753A78B"
 				}
 			]
 			rewards: [
@@ -40,18 +40,18 @@
 					command: "/scoreboard players add {p} aureos 40"
 					elevate_perms: true
 					silent: true
-					id: "EE912909970F93D6"
+					id: "6E912909970F93D6"
 				}
 			]
 		}
 		{
-			id: "A970A0BDC2B0739A"
+			id: "2970A0BDC2B0739A"
 			title: "Tinta e símbolos"
 			subtitle: "3.2"
 			x: 1.75d
 			y: 0.0d
 			description: ["&7[FALTA FALA: descrição da missão 3.2]"]
-			dependencies: ["81D7DF4F41F8D514"]
+			dependencies: ["11D7DF4F41F8D514"]
 			hide_details_until_startable: true
 			hide_until_deps_visible: true
 			tasks: [
@@ -59,7 +59,7 @@
 					type: "custom"
 					title: "Siga a história"
 					max_progress: 1L
-					id: "93452F048D6F4F2A"
+					id: "13452F048D6F4F2A"
 				}
 			]
 			rewards: [
@@ -75,18 +75,18 @@
 					command: "/scoreboard players add {p} aureos 40"
 					elevate_perms: true
 					silent: true
-					id: "CF75158CC8980B8C"
+					id: "4F75158CC8980B8C"
 				}
 			]
 		}
 		{
-			id: "D4F446F03198321F"
+			id: "54F446F03198321F"
 			title: "O diário de Harrow"
 			subtitle: "3.3"
 			x: 3.5d
 			y: 0.0d
 			description: ["&7[FALTA FALA: descrição da missão 3.3]"]
-			dependencies: ["A970A0BDC2B0739A"]
+			dependencies: ["2970A0BDC2B0739A"]
 			hide_details_until_startable: true
 			hide_until_deps_visible: true
 			tasks: [
@@ -110,7 +110,7 @@
 					command: "/scoreboard players add {p} aureos 40"
 					elevate_perms: true
 					silent: true
-					id: "89E0B29BDBB8F684"
+					id: "19E0B29BDBB8F684"
 				}
 			]
 		}
@@ -121,7 +121,7 @@
 			x: 5.25d
 			y: 0.0d
 			description: ["&7[FALTA FALA: descrição da missão 3.4]"]
-			dependencies: ["D4F446F03198321F"]
+			dependencies: ["54F446F03198321F"]
 			hide_details_until_startable: true
 			hide_until_deps_visible: true
 			tasks: [
@@ -129,14 +129,14 @@
 					type: "custom"
 					title: "Siga a história"
 					max_progress: 1L
-					id: "C26B9B0C9641F3AD"
+					id: "426B9B0C9641F3AD"
 				}
 			]
 			rewards: [
 				{
 					type: "xp"
 					xp: 500
-					id: "B15621AEC60B781A"
+					id: "315621AEC60B781A"
 				}
 				{
 					type: "command"
@@ -145,7 +145,7 @@
 					command: "/scoreboard players add {p} aureos 40"
 					elevate_perms: true
 					silent: true
-					id: "9B1EC166CA468A37"
+					id: "1B1EC166CA468A37"
 				}
 				{
 					type: "command"
@@ -159,7 +159,7 @@
 			]
 		}
 		{
-			id: "F5DECBABC9C987BE"
+			id: "75DECBABC9C987BE"
 			title: "Mereford, a cidade inundada"
 			subtitle: "3.5A"
 			x: 7.5d
@@ -189,7 +189,7 @@
 					command: "/scoreboard players add {p} aureos 40"
 					elevate_perms: true
 					silent: true
-					id: "ACDBF5A12F629568"
+					id: "2CDBF5A12F629568"
 				}
 			]
 		}
@@ -224,12 +224,12 @@
 					command: "/scoreboard players add {p} aureos 40"
 					elevate_perms: true
 					silent: true
-					id: "E88EEF38BCE87B8C"
+					id: "688EEF38BCE87B8C"
 				}
 			]
 		}
 		{
-			id: "89CA703F92FE51BC"
+			id: "19CA703F92FE51BC"
 			title: "As quatro provas"
 			subtitle: "3.5C"
 			x: 7.5d
@@ -250,7 +250,7 @@
 				{
 					type: "xp"
 					xp: 500
-					id: "8D8458046D2B9E3A"
+					id: "1D8458046D2B9E3A"
 				}
 				{
 					type: "command"
@@ -264,7 +264,7 @@
 			]
 		}
 		{
-			id: "959FF3E89C1BE04A"
+			id: "159FF3E89C1BE04A"
 			title: "A festa no solar"
 			subtitle: "3.5D"
 			x: 7.5d
@@ -285,7 +285,7 @@
 				{
 					type: "xp"
 					xp: 500
-					id: "893836C718157DF0"
+					id: "193836C718157DF0"
 				}
 				{
 					type: "command"
@@ -306,10 +306,10 @@
 			y: -2.25d
 			description: ["&7[FALTA FALA: descrição da missão 3.6]"]
 			dependencies: [
-				"F5DECBABC9C987BE"
+				"75DECBABC9C987BE"
 				"25B2C57D1C0A1654"
-				"89CA703F92FE51BC"
-				"959FF3E89C1BE04A"
+				"19CA703F92FE51BC"
+				"159FF3E89C1BE04A"
 			]
 			min_required_dependencies: 1
 			hide_details_until_startable: true
@@ -319,7 +319,7 @@
 					type: "custom"
 					title: "Siga a história"
 					max_progress: 1L
-					id: "95333AD28EAF5CEF"
+					id: "15333AD28EAF5CEF"
 				}
 			]
 			rewards: [
@@ -335,7 +335,7 @@
 					command: "/scoreboard players add {p} aureos 40"
 					elevate_perms: true
 					silent: true
-					id: "B7BF17AF431CBB00"
+					id: "37BF17AF431CBB00"
 				}
 			]
 		}
@@ -347,10 +347,10 @@
 			y: -0.75d
 			description: ["&7[FALTA FALA: descrição da missão 3.7]"]
 			dependencies: [
-				"F5DECBABC9C987BE"
+				"75DECBABC9C987BE"
 				"25B2C57D1C0A1654"
-				"89CA703F92FE51BC"
-				"959FF3E89C1BE04A"
+				"19CA703F92FE51BC"
+				"159FF3E89C1BE04A"
 			]
 			min_required_dependencies: 2
 			hide_details_until_startable: true
@@ -360,7 +360,7 @@
 					type: "custom"
 					title: "Siga a história"
 					max_progress: 1L
-					id: "9DF944B210007253"
+					id: "1DF944B210007253"
 				}
 			]
 			rewards: [
@@ -376,22 +376,22 @@
 					command: "/scoreboard players add {p} aureos 40"
 					elevate_perms: true
 					silent: true
-					id: "F90E4D0122C0C6C6"
+					id: "790E4D0122C0C6C6"
 				}
 			]
 		}
 		{
-			id: "9C039057CDA9A5CA"
+			id: "1C039057CDA9A5CA"
 			title: "O ladrão"
 			subtitle: "3.8"
 			x: 9.75d
 			y: 0.75d
 			description: ["&7[FALTA FALA: descrição da missão 3.8]"]
 			dependencies: [
-				"F5DECBABC9C987BE"
+				"75DECBABC9C987BE"
 				"25B2C57D1C0A1654"
-				"89CA703F92FE51BC"
-				"959FF3E89C1BE04A"
+				"19CA703F92FE51BC"
+				"159FF3E89C1BE04A"
 			]
 			min_required_dependencies: 3
 			hide_details_until_startable: true
@@ -408,7 +408,7 @@
 				{
 					type: "xp"
 					xp: 500
-					id: "AB4807821DBC9C08"
+					id: "2B4807821DBC9C08"
 				}
 				{
 					type: "command"
@@ -417,7 +417,7 @@
 					command: "/scoreboard players add {p} aureos 40"
 					elevate_perms: true
 					silent: true
-					id: "9D405054C8E15326"
+					id: "1D405054C8E15326"
 				}
 			]
 		}
@@ -428,7 +428,7 @@
 			x: 9.75d
 			y: 3.0d
 			description: ["&7[FALTA FALA: descrição da missão 3.9]"]
-			dependencies: ["959FF3E89C1BE04A"]
+			dependencies: ["159FF3E89C1BE04A"]
 			hide_details_until_startable: true
 			hide_until_deps_visible: true
 			tasks: [
@@ -443,7 +443,7 @@
 				{
 					type: "xp"
 					xp: 500
-					id: "904C59DD6602D7FC"
+					id: "104C59DD6602D7FC"
 				}
 				{
 					type: "command"
@@ -452,7 +452,7 @@
 					command: "/scoreboard players add {p} aureos 40"
 					elevate_perms: true
 					silent: true
-					id: "D728489CB668CCBF"
+					id: "5728489CB668CCBF"
 				}
 			]
 		}
@@ -464,11 +464,11 @@
 			y: 0.0d
 			description: ["&7[FALTA FALA: descrição da missão 3.10]"]
 			dependencies: [
-				"F5DECBABC9C987BE"
+				"75DECBABC9C987BE"
 				"25B2C57D1C0A1654"
-				"89CA703F92FE51BC"
-				"959FF3E89C1BE04A"
-				"9C039057CDA9A5CA"
+				"19CA703F92FE51BC"
+				"159FF3E89C1BE04A"
+				"1C039057CDA9A5CA"
 				"19F8E03E02FE1303"
 			]
 			hide_details_until_startable: true
@@ -494,7 +494,7 @@
 					command: "/scoreboard players add {p} aureos 40"
 					elevate_perms: true
 					silent: true
-					id: "F8C809E44BDC4F9B"
+					id: "78C809E44BDC4F9B"
 				}
 				{
 					type: "command"
@@ -503,12 +503,12 @@
 					command: "/scoreboard players add {p} pontos_hab 1"
 					elevate_perms: true
 					silent: true
-					id: "95B4EBE066DD3A88"
+					id: "15B4EBE066DD3A88"
 				}
 			]
 		}
 		{
-			id: "96F903B256C5C29C"
+			id: "16F903B256C5C29C"
 			title: "As quatro provações"
 			subtitle: "3.11"
 			x: 13.75d
@@ -522,7 +522,7 @@
 					type: "custom"
 					title: "Siga a história"
 					max_progress: 1L
-					id: "8BD84EC892378474"
+					id: "1BD84EC892378474"
 				}
 			]
 			rewards: [
@@ -543,13 +543,13 @@
 			]
 		}
 		{
-			id: "F18DCF8397C950B0"
+			id: "718DCF8397C950B0"
 			title: "A Chave da Convergência"
 			subtitle: "3.12"
 			x: 15.5d
 			y: 0.0d
 			description: ["&7[FALTA FALA: descrição da missão 3.12]"]
-			dependencies: ["96F903B256C5C29C"]
+			dependencies: ["16F903B256C5C29C"]
 			hide_details_until_startable: true
 			hide_until_deps_visible: true
 			tasks: [
@@ -557,7 +557,7 @@
 					type: "custom"
 					title: "Siga a história"
 					max_progress: 1L
-					id: "EBF773637A7B5358"
+					id: "6BF773637A7B5358"
 				}
 			]
 			rewards: [
@@ -573,18 +573,18 @@
 					command: "/scoreboard players add {p} aureos 40"
 					elevate_perms: true
 					silent: true
-					id: "EE3347E16F5F364D"
+					id: "6E3347E16F5F364D"
 				}
 			]
 		}
 		{
-			id: "A472FA945EC1AE3E"
+			id: "2472FA945EC1AE3E"
 			title: "A porta e a masmorra"
 			subtitle: "3.13"
 			x: 17.25d
 			y: 0.0d
 			description: ["&7[FALTA FALA: descrição da missão 3.13]"]
-			dependencies: ["F18DCF8397C950B0"]
+			dependencies: ["718DCF8397C950B0"]
 			hide_details_until_startable: true
 			hide_until_deps_visible: true
 			tasks: [
@@ -592,14 +592,14 @@
 					type: "custom"
 					title: "Siga a história"
 					max_progress: 1L
-					id: "B47B0CFF43984AB8"
+					id: "347B0CFF43984AB8"
 				}
 			]
 			rewards: [
 				{
 					type: "xp"
 					xp: 500
-					id: "BAC92BA670383718"
+					id: "3AC92BA670383718"
 				}
 				{
 					type: "command"
@@ -608,7 +608,7 @@
 					command: "/scoreboard players add {p} aureos 40"
 					elevate_perms: true
 					silent: true
-					id: "D1E79ECE78873F76"
+					id: "51E79ECE78873F76"
 				}
 				{
 					type: "command"
@@ -622,7 +622,7 @@
 			]
 		}
 		{
-			id: "EB118589E9C8EE21"
+			id: "6B118589E9C8EE21"
 			title: "Café e bolo"
 			subtitle: "3.14"
 			x: 19.0d
@@ -630,7 +630,7 @@
 			shape: "gear"
 			size: 1.5d
 			description: ["&7[FALTA FALA: descrição da missão 3.14]"]
-			dependencies: ["A472FA945EC1AE3E"]
+			dependencies: ["2472FA945EC1AE3E"]
 			hide_details_until_startable: true
 			hide_until_deps_visible: true
 			tasks: [
@@ -638,7 +638,7 @@
 					type: "custom"
 					title: "Siga a história"
 					max_progress: 1L
-					id: "BFC0033CE4BCD8EF"
+					id: "3FC0033CE4BCD8EF"
 				}
 			]
 			rewards: [
@@ -654,7 +654,7 @@
 					command: "/scoreboard players add {p} aureos 140"
 					elevate_perms: true
 					silent: true
-					id: "A4AA2A2F03B16E54"
+					id: "24AA2A2F03B16E54"
 				}
 				{
 					type: "command"
@@ -668,7 +668,7 @@
 			]
 		}
 		{
-			id: "E30C4224FD90A411"
+			id: "630C4224FD90A411"
 			title: "A vingança de Hilda"
 			subtitle: "S3.1"
 			x: 0.0d
@@ -679,7 +679,7 @@
 				"&7[FALTA FALA: descrição da secundária S3.1]"
 			]
 			dependencies: [
-				"D5FB3AF451AA546C"
+				"703A9A644475B39E"
 				"56F8A04BA3560BBA"
 			]
 			hide_until_deps_complete: true
@@ -688,14 +688,14 @@
 					type: "custom"
 					title: "Conclua a missão"
 					max_progress: 1L
-					id: "DA5F1C75BE39574D"
+					id: "5A5F1C75BE39574D"
 				}
 			]
 			rewards: [
 				{
 					type: "xp"
 					xp: 200
-					id: "E4030456DA217199"
+					id: "64030456DA217199"
 				}
 				{
 					type: "command"
@@ -719,21 +719,21 @@
 				"&7Linha: Mereford"
 				"&7[FALTA FALA: descrição da secundária S3.2]"
 			]
-			dependencies: ["F5DECBABC9C987BE"]
+			dependencies: ["75DECBABC9C987BE"]
 			hide_until_deps_complete: true
 			tasks: [
 				{
 					type: "custom"
 					title: "Conclua a missão"
 					max_progress: 1L
-					id: "EFA6F63E28846C50"
+					id: "6FA6F63E28846C50"
 				}
 			]
 			rewards: [
 				{
 					type: "xp"
 					xp: 200
-					id: "C2D3A4C653CC78CB"
+					id: "42D3A4C653CC78CB"
 				}
 				{
 					type: "command"
@@ -742,12 +742,12 @@
 					command: "/scoreboard players add {p} aureos 15"
 					elevate_perms: true
 					silent: true
-					id: "EC4468A1D66DA9A4"
+					id: "6C4468A1D66DA9A4"
 				}
 			]
 		}
 		{
-			id: "E906D87F281589AD"
+			id: "6906D87F281589AD"
 			title: "O homem que avisou"
 			subtitle: "S3.3"
 			x: 1.75d
@@ -767,14 +767,14 @@
 					type: "custom"
 					title: "Conclua a missão"
 					max_progress: 1L
-					id: "DAA4906C52770187"
+					id: "5AA4906C52770187"
 				}
 			]
 			rewards: [
 				{
 					type: "xp"
 					xp: 200
-					id: "A92FC74918745DFB"
+					id: "292FC74918745DFB"
 				}
 				{
 					type: "command"
@@ -788,7 +788,7 @@
 			]
 		}
 		{
-			id: "B08B014FF08A42BC"
+			id: "308B014FF08A42BC"
 			title: "O recruta do castelo"
 			subtitle: "S3.4"
 			x: 0.0d
@@ -800,7 +800,7 @@
 			]
 			dependencies: [
 				"7E59E8EA7D38EAF7"
-				"D3432D532DD35D7B"
+				"53432D532DD35D7B"
 			]
 			hide_until_deps_complete: true
 			tasks: [
@@ -829,7 +829,7 @@
 			]
 		}
 		{
-			id: "9666C3B8AD03BFF5"
+			id: "1666C3B8AD03BFF5"
 			title: "Ouvidos na guarda"
 			subtitle: "S3.5"
 			x: 1.75d
@@ -840,14 +840,14 @@
 				"&7[FALTA FALA: descrição da secundária S3.5]"
 				"&6Tem prazo: some se você avançar demais na história principal."
 			]
-			dependencies: ["B08B014FF08A42BC"]
+			dependencies: ["308B014FF08A42BC"]
 			hide_until_deps_complete: true
 			tasks: [
 				{
 					type: "custom"
 					title: "Conclua a missão"
 					max_progress: 1L
-					id: "9E20A2470FA439C7"
+					id: "1E20A2470FA439C7"
 				}
 			]
 			rewards: [
@@ -863,12 +863,12 @@
 					command: "/scoreboard players add {p} aureos 15"
 					elevate_perms: true
 					silent: true
-					id: "DCBFAC38D1EF7173"
+					id: "5CBFAC38D1EF7173"
 				}
 			]
 		}
 		{
-			id: "F4555D21C9A42D7D"
+			id: "74555D21C9A42D7D"
 			title: "O juramento"
 			subtitle: "S3.6"
 			x: 3.5d
@@ -880,7 +880,7 @@
 				"&6Tem prazo: some se você avançar demais na história principal."
 			]
 			dependencies: [
-				"9666C3B8AD03BFF5"
+				"1666C3B8AD03BFF5"
 				"19F8E03E02FE1303"
 			]
 			hide_until_deps_complete: true
@@ -889,7 +889,7 @@
 					type: "custom"
 					title: "Conclua a missão"
 					max_progress: 1L
-					id: "F829DC19EB3ED277"
+					id: "7829DC19EB3ED277"
 				}
 			]
 			rewards: [
@@ -905,7 +905,7 @@
 					command: "/scoreboard players add {p} aureos 15"
 					elevate_perms: true
 					silent: true
-					id: "A846A193D51C76FD"
+					id: "2846A193D51C76FD"
 				}
 			]
 		}
@@ -937,7 +937,7 @@
 				{
 					type: "xp"
 					xp: 200
-					id: "CD497B71C1810315"
+					id: "4D497B71C1810315"
 				}
 				{
 					type: "command"
@@ -951,7 +951,7 @@
 			]
 		}
 		{
-			id: "D790D779916C9EA2"
+			id: "5790D779916C9EA2"
 			title: "Mãos ocupadas"
 			subtitle: "S3.8"
 			x: 0.0d
@@ -963,7 +963,7 @@
 			]
 			dependencies: [
 				"7E59E8EA7D38EAF7"
-				"93F51CE14B80CC2A"
+				"13F51CE14B80CC2A"
 			]
 			hide_until_deps_complete: true
 			tasks: [
@@ -1004,7 +1004,7 @@
 				"&6Tem prazo: some se você avançar demais na história principal."
 			]
 			dependencies: [
-				"95160E327F0FC447"
+				"15160E327F0FC447"
 				"7E59E8EA7D38EAF7"
 			]
 			hide_until_deps_complete: true
@@ -1020,7 +1020,7 @@
 				{
 					type: "xp"
 					xp: 200
-					id: "925F6924F84C6B78"
+					id: "125F6924F84C6B78"
 				}
 				{
 					type: "command"
@@ -1051,7 +1051,7 @@
 					type: "custom"
 					title: "Conclua a missão"
 					max_progress: 1L
-					id: "DB0E7F7A01A7EC07"
+					id: "5B0E7F7A01A7EC07"
 				}
 			]
 			rewards: [
@@ -1082,7 +1082,7 @@
 				"&7Linha: Seraphine"
 				"&7[FALTA FALA: descrição da secundária S3.11]"
 			]
-			dependencies: ["EB118589E9C8EE21"]
+			dependencies: ["6B118589E9C8EE21"]
 			hide_until_deps_complete: true
 			tasks: [
 				{
@@ -1120,21 +1120,21 @@
 				"&7Linha: Avulsas"
 				"&7[FALTA FALA: descrição da secundária S3.12]"
 			]
-			dependencies: ["D4F446F03198321F"]
+			dependencies: ["54F446F03198321F"]
 			hide_until_deps_complete: true
 			tasks: [
 				{
 					type: "custom"
 					title: "Conclua a missão"
 					max_progress: 1L
-					id: "A37E1EE3D01F01AD"
+					id: "237E1EE3D01F01AD"
 				}
 			]
 			rewards: [
 				{
 					type: "xp"
 					xp: 200
-					id: "F8A0304C4D920736"
+					id: "78A0304C4D920736"
 				}
 				{
 					type: "command"
@@ -1165,14 +1165,14 @@
 					type: "custom"
 					title: "Conclua a missão"
 					max_progress: 1L
-					id: "FD4A63B1DE7DBAFF"
+					id: "7D4A63B1DE7DBAFF"
 				}
 			]
 			rewards: [
 				{
 					type: "xp"
 					xp: 200
-					id: "E81DE4BE35BEB348"
+					id: "681DE4BE35BEB348"
 				}
 				{
 					type: "command"
@@ -1186,7 +1186,7 @@
 			]
 		}
 		{
-			id: "955DDF64D7A89F3C"
+			id: "155DDF64D7A89F3C"
 			title: "O ourives da montanha"
 			subtitle: "S3.14"
 			x: 3.5d
@@ -1235,7 +1235,7 @@
 				"&7[FALTA FALA: descrição da secundária S3.15]"
 				"&6Tem prazo: some se você avançar demais na história principal."
 			]
-			dependencies: ["9C039057CDA9A5CA"]
+			dependencies: ["1C039057CDA9A5CA"]
 			hide_until_deps_complete: true
 			tasks: [
 				{
@@ -1258,7 +1258,7 @@
 					command: "/scoreboard players add {p} aureos 15"
 					elevate_perms: true
 					silent: true
-					id: "B184B54FB0F931F5"
+					id: "3184B54FB0F931F5"
 				}
 			]
 		}
@@ -1274,7 +1274,7 @@
 				"&7[FALTA FALA: descrição da secundária S3.16]"
 				"&6Tem prazo: some se você avançar demais na história principal."
 			]
-			dependencies: ["9C039057CDA9A5CA"]
+			dependencies: ["1C039057CDA9A5CA"]
 			hide_until_deps_complete: true
 			tasks: [
 				{
@@ -1320,14 +1320,14 @@
 					type: "custom"
 					title: "Conclua a missão"
 					max_progress: 1L
-					id: "DB626992BE4FCA4F"
+					id: "5B626992BE4FCA4F"
 				}
 			]
 			rewards: [
 				{
 					type: "xp"
 					xp: 200
-					id: "954B25DDE2BC5899"
+					id: "154B25DDE2BC5899"
 				}
 				{
 					type: "command"
@@ -1351,21 +1351,21 @@
 				"&7Linha: Avulsas"
 				"&7[FALTA FALA: descrição da secundária S3.18]"
 			]
-			dependencies: ["89CA703F92FE51BC"]
+			dependencies: ["19CA703F92FE51BC"]
 			hide_until_deps_complete: true
 			tasks: [
 				{
 					type: "custom"
 					title: "Conclua a missão"
 					max_progress: 1L
-					id: "CB2EDE919BB88685"
+					id: "4B2EDE919BB88685"
 				}
 			]
 			rewards: [
 				{
 					type: "xp"
 					xp: 200
-					id: "A66B06FE65C068D8"
+					id: "266B06FE65C068D8"
 				}
 				{
 					type: "command"
@@ -1374,12 +1374,12 @@
 					command: "/scoreboard players add {p} aureos 15"
 					elevate_perms: true
 					silent: true
-					id: "DDEE8AAA9F6DC4FD"
+					id: "5DEE8AAA9F6DC4FD"
 				}
 			]
 		}
 		{
-			id: "BE9021F91DFD2E09"
+			id: "3E9021F91DFD2E09"
 			title: "Os últimos barris"
 			subtitle: "S3.19"
 			x: 12.25d
@@ -1403,7 +1403,7 @@
 				{
 					type: "xp"
 					xp: 200
-					id: "FCB1608589D5498C"
+					id: "7CB1608589D5498C"
 				}
 				{
 					type: "command"
@@ -1417,7 +1417,7 @@
 			]
 		}
 		{
-			id: "EA7174709294E6BD"
+			id: "6A7174709294E6BD"
 			title: "O cavaleiro na geada"
 			subtitle: "S3.20"
 			x: 14.0d
@@ -1434,7 +1434,7 @@
 					type: "custom"
 					title: "Conclua a missão"
 					max_progress: 1L
-					id: "DCB72D2D9E93A65D"
+					id: "5CB72D2D9E93A65D"
 				}
 			]
 			rewards: [
@@ -1450,7 +1450,7 @@
 					command: "/scoreboard players add {p} aureos 15"
 					elevate_perms: true
 					silent: true
-					id: "F843B37E009B459C"
+					id: "7843B37E009B459C"
 				}
 			]
 		}
@@ -1466,7 +1466,7 @@
 				"&7[FALTA FALA: descrição da secundária S3.21]"
 				"&bRepetível."
 			]
-			dependencies: ["81D7DF4F41F8D514"]
+			dependencies: ["11D7DF4F41F8D514"]
 			hide_until_deps_complete: true
 			can_repeat: true
 			tasks: [
@@ -1481,7 +1481,7 @@
 				{
 					type: "xp"
 					xp: 200
-					id: "A614284DB9721EDC"
+					id: "2614284DB9721EDC"
 				}
 				{
 					type: "command"
@@ -1493,21 +1493,6 @@
 					id: "189840A73CC4CFE0"
 				}
 			]
-		}
-		{
-			id: "D5FB3AF451AA546C"
-			title: "Ponte: primeira relíquia"
-			x: -3.0d
-			y: 4.5d
-			dependencies: [
-				"F5DECBABC9C987BE"
-				"25B2C57D1C0A1654"
-				"89CA703F92FE51BC"
-				"959FF3E89C1BE04A"
-			]
-			min_required_dependencies: 1
-			invisible: true
-			tasks: [ ]
 		}
 	]
 	images: [

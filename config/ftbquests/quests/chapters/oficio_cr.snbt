@@ -1,0 +1,807 @@
+{
+	id: "6C9FAF527FFA714D"
+	group: "7F32AF048D19B0E3"
+	order_index: 1
+	filename: "oficio_cr"
+	title: "Create"
+	icon: "create:cogwheel"
+	subtitle: ["Engrenagens, linhas de montagem, trens e canhões. Inclui Crafts \\& Additions, Steam 'n' Rails e Big Cannons."]
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			id: "7CAFBA13D0E4C8D2"
+			title: "Liga de andesito"
+			x: 0.0d
+			y: 0.0d
+			description: ["Andesito com pepitas de ferro. É o material de quase todas as peças do Create."]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "create:andesite_alloy"
+					}
+					count: 16L
+					id: "1025F7FC893B7545"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 50
+					id: "1497B068ED7B8467"
+				}
+			]
+		}
+		{
+			id: "4C07193EB4A15C46"
+			title: "Rotação"
+			x: 1.75d
+			y: 0.0d
+			description: ["Tudo no Create gira. Coloque uma roda d'água na correnteza e leve o movimento com eixos e engrenagens."]
+			dependencies: ["7CAFBA13D0E4C8D2"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "create:water_wheel"
+					}
+					id: "70196355F3C71B6F"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "create:shaft"
+					}
+					id: "241188BB34B1F1B0"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "create:cogwheel"
+					}
+					id: "60A889018A4C7454"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 50
+					id: "2364B985E936D336"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "create:wrench"
+					}
+					id: "24A1BD45D51E7F09"
+				}
+			]
+		}
+		{
+			id: "341BB2F0EE7C18C6"
+			title: "Óculos de engenheiro"
+			x: 3.5d
+			y: 0.0d
+			description: ["Com eles no rosto, você vê a velocidade e o esforço das máquinas. Uma máquina parada quase sempre é falta de esforço."]
+			dependencies: ["4C07193EB4A15C46"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "create:goggles"
+					}
+					id: "7C3D4FBF0A0E04ED"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 50
+					id: "4B391FE21665AA83"
+				}
+			]
+		}
+		{
+			id: "1D51982F1C8571BF"
+			title: "Prensa"
+			x: 3.5d
+			y: 1.5d
+			description: ["A prensa mecânica transforma lingotes em chapas."]
+			dependencies: ["4C07193EB4A15C46"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "create:mechanical_press"
+					}
+					id: "50618DAD10B6EBA1"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "create:iron_sheet"
+					}
+					count: 8L
+					id: "3DF111FEC48CBEDB"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 100
+					id: "36BFA33D6762F8DE"
+				}
+				{
+					type: "command"
+					title: "2 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 2"
+					elevate_perms: true
+					silent: true
+					id: "4E914CC8726C4C2C"
+				}
+			]
+		}
+		{
+			id: "6666CC845B450B95"
+			title: "Misturador"
+			x: 5.25d
+			y: 1.5d
+			description: ["O misturador trabalha sobre uma bacia. Ele faz ligas e rende mais na liga de andesito."]
+			dependencies: ["1D51982F1C8571BF"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "create:mechanical_mixer"
+					}
+					id: "10B49226F51C6F71"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "create:basin"
+					}
+					id: "1D2E93F8983C66EA"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 100
+					id: "7711DEE6D7AD68C9"
+				}
+				{
+					type: "command"
+					title: "2 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 2"
+					elevate_perms: true
+					silent: true
+					id: "69DE42A81682BB2E"
+				}
+			]
+		}
+		{
+			id: "689E0AC2A9DD3C31"
+			title: "Fogo de Blaze"
+			x: 7.0d
+			y: 1.5d
+			description: ["Capture um Blaze com o queimador vazio. Ele esquenta a bacia para as ligas que precisam de calor."]
+			dependencies: ["6666CC845B450B95"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "create:blaze_burner"
+					}
+					id: "7506E1996430DB3F"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 100
+					id: "5C3070DAD7A80D29"
+				}
+				{
+					type: "command"
+					title: "2 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 2"
+					elevate_perms: true
+					silent: true
+					id: "2AD8B0A13B2B409F"
+				}
+			]
+		}
+		{
+			id: "2CFDBBD023165489"
+			title: "Latão"
+			x: 8.75d
+			y: 1.5d
+			description: ["Cobre e zinco misturados com calor. O latão abre a segunda metade do mod."]
+			dependencies: ["689E0AC2A9DD3C31"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "create:brass_ingot"
+					}
+					count: 16L
+					id: "1CEA65949446C62F"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 100
+					id: "71130990DE84DB2B"
+				}
+				{
+					type: "command"
+					title: "2 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 2"
+					elevate_perms: true
+					silent: true
+					id: "25F5BC8FCB2DC2BD"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "create:brass_casing"
+					}
+					count: 2
+					id: "3E062FC4AFB3B0E4"
+				}
+			]
+		}
+		{
+			id: "5F9BBC9019F4E22F"
+			title: "Moinho e ventilador"
+			x: 7.0d
+			y: 3.0d
+			description: ["O moinho e as rodas de trituração quebram o minério. O ventilador sobre água lava o resultado e tira material extra."]
+			dependencies: ["6666CC845B450B95"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "create:encased_fan"
+					}
+					id: "18714611CBABE58F"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "create:crushing_wheel"
+					}
+					count: 2L
+					id: "792565E1D9A17B10"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 100
+					id: "3D8A7B6BE5C4DD24"
+				}
+				{
+					type: "command"
+					title: "2 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 2"
+					elevate_perms: true
+					silent: true
+					id: "681C77A23606632C"
+				}
+			]
+		}
+		{
+			id: "2197C8DC26771B6F"
+			title: "Válvula eletrônica"
+			x: 10.5d
+			y: 1.5d
+			description: ["Lixe quartzo rosa e junte com chapa de ferro. É a peça das máquinas inteligentes."]
+			dependencies: ["2CFDBBD023165489"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "create:electron_tube"
+					}
+					count: 8L
+					id: "7338A2609B058704"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 100
+					id: "1B15FE01145544BD"
+				}
+				{
+					type: "command"
+					title: "2 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 2"
+					elevate_perms: true
+					silent: true
+					id: "5C71B5FBB36EC27E"
+				}
+			]
+		}
+		{
+			id: "7417C21A7272B3ED"
+			title: "Mecanismo de precisão"
+			x: 12.25d
+			y: 1.5d
+			description: ["É a primeira linha de montagem: a peça passa várias vezes pelos aplicadores até ficar pronta. Algumas saem com defeito."]
+			dependencies: ["2197C8DC26771B6F"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "create:deployer"
+					}
+					id: "33DE68A39B304B5B"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "create:precision_mechanism"
+					}
+					count: 4L
+					id: "5C5A5F323AEEE823"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 200
+					id: "59E6A33E27BCEB5F"
+				}
+				{
+					type: "command"
+					title: "5 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 5"
+					elevate_perms: true
+					silent: true
+					id: "7271C4DBF83F0B8B"
+				}
+			]
+		}
+		{
+			id: "486E1B8D79CBA1C4"
+			title: "Braço mecânico"
+			x: 14.0d
+			y: 1.5d
+			description: ["Ele pega e entrega itens entre os pontos que você marcar."]
+			dependencies: ["7417C21A7272B3ED"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "create:mechanical_arm"
+					}
+					id: "6E14DF809EBE7811"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 200
+					id: "32B96100A119F256"
+				}
+				{
+					type: "command"
+					title: "5 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 5"
+					elevate_perms: true
+					silent: true
+					id: "11175155E8AA1CDA"
+				}
+			]
+		}
+		{
+			id: "291C8F9901F832CE"
+			title: "Fazenda que anda"
+			x: 10.5d
+			y: 3.0d
+			description: ["Um rolamento ou pistão move uma estrutura inteira. Com colheitadeiras, ela colhe sozinha."]
+			dependencies: ["2CFDBBD023165489"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "create:mechanical_bearing"
+					}
+					id: "677B257994A628C4"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "create:mechanical_harvester"
+					}
+					id: "281D74B35D9EB278"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "create:linear_chassis"
+					}
+					id: "3B34ECD6D1AE7B21"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 100
+					id: "72EE60F4E8EE81C2"
+				}
+				{
+					type: "command"
+					title: "2 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 2"
+					elevate_perms: true
+					silent: true
+					id: "3695641B630CA1AF"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "create:super_glue"
+					}
+					id: "26F56A6887768A6F"
+				}
+			]
+		}
+		{
+			id: "34B03C4E685E96F0"
+			title: "Vapor"
+			x: 10.5d
+			y: 0.0d
+			description: ["Uma caldeira feita de tanques, com água e calor por baixo, rende muito mais que a roda d'água."]
+			dependencies: ["2CFDBBD023165489"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "create:steam_engine"
+					}
+					id: "1B768D62072A68DC"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "create:fluid_tank"
+					}
+					count: 4L
+					id: "766A7DD7C96E489B"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 200
+					id: "2CB5B5CFE97530BA"
+				}
+				{
+					type: "command"
+					title: "5 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 5"
+					elevate_perms: true
+					silent: true
+					id: "708EA401D4F2B31F"
+				}
+			]
+		}
+		{
+			id: "466EAAAEE90F9D6F"
+			title: "Eletricidade"
+			x: 14.0d
+			y: 3.0d
+			description: ["O alternador troca rotação por energia elétrica, e o motor faz o contrário. É a ponte entre o Create e os outros mods de tecnologia."]
+			dependencies: ["7417C21A7272B3ED"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "createaddition:alternator"
+					}
+					id: "3E131C45CD331536"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "createaddition:electric_motor"
+					}
+					id: "1079F656D7E98657"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 200
+					id: "5246D67A49C845F9"
+				}
+				{
+					type: "command"
+					title: "5 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 5"
+					elevate_perms: true
+					silent: true
+					id: "34E40FA68DB79137"
+				}
+			]
+		}
+		{
+			id: "4D74B859F9B1649E"
+			title: "Encomendas"
+			x: 15.75d
+			y: 1.5d
+			description: ["Os ganchos de corrente levam pacotes pela base, e o balcão de estoque entrega o que você pedir."]
+			dependencies: ["486E1B8D79CBA1C4"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "create:chain_conveyor"
+					}
+					id: "674339C6B0058EFA"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "create:stock_link"
+					}
+					id: "754148B1FCEA27D0"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "create:stock_ticker"
+					}
+					id: "7EBB23F418DF74F1"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 200
+					id: "158657FE3109DE84"
+				}
+				{
+					type: "command"
+					title: "5 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 5"
+					elevate_perms: true
+					silent: true
+					id: "24BC8D43B1280D9F"
+				}
+			]
+		}
+		{
+			id: "16D24140B5A7A6C7"
+			title: "Chapa reforçada"
+			x: 14.0d
+			y: 0.0d
+			description: ["Pó de obsidiana, lava e prensa. É a base das estradas de ferro."]
+			dependencies: ["7417C21A7272B3ED"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "create:sturdy_sheet"
+					}
+					count: 4L
+					id: "58A1C801F89F5F36"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 200
+					id: "21295E4E032AB35F"
+				}
+				{
+					type: "command"
+					title: "5 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 5"
+					elevate_perms: true
+					silent: true
+					id: "341A00E46111FADD"
+				}
+			]
+		}
+		{
+			id: "2FECF61BBBD6FD0A"
+			title: "Estrada de ferro"
+			x: 15.75d
+			y: 0.0d
+			description: ["Assente trilhos, monte a estação e dê a partida. Combine com o grupo por onde a linha passa."]
+			dependencies: ["16D24140B5A7A6C7"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "create:track"
+					}
+					count: 32L
+					id: "363468C57F52B88E"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "create:track_station"
+					}
+					id: "16AD61169DBC788C"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "create:controls"
+					}
+					id: "3766FA48E04F856C"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 300
+					id: "6CC82FD92A450C19"
+				}
+				{
+					type: "command"
+					title: "10 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 10"
+					elevate_perms: true
+					silent: true
+					id: "185A3B0C0755F9F3"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "create:track"
+					}
+					count: 32
+					id: "5BB58E65E3558616"
+				}
+			]
+		}
+		{
+			id: "5A11920D124C6CC7"
+			title: "Artilharia"
+			x: 12.25d
+			y: 0.0d
+			description: ["Um suporte, um cano e carga de pólvora. Aponte para longe das casas."]
+			dependencies: ["34B03C4E685E96F0"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "createbigcannons:cannon_mount"
+					}
+					id: "122D5B838A1DBBE3"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "createbigcannons:cast_iron_cannon_chamber"
+					}
+					id: "68D4218EFBBE57C7"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "createbigcannons:powder_charge"
+					}
+					id: "1575ED310801656C"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 300
+					id: "10530A1CF788A4C5"
+				}
+				{
+					type: "command"
+					title: "10 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 10"
+					elevate_perms: true
+					silent: true
+					id: "5BC4E1424D5D6FB5"
+				}
+			]
+		}
+		{
+			id: "2C7AF36667A6E588"
+			title: "Mestre de obras"
+			x: 17.5d
+			y: 0.0d
+			shape: "gear"
+			size: 1.5d
+			description: ["Uma fábrica completa: braço, montagem em sequência, vapor e trem na mesma base."]
+			dependencies: [
+				"486E1B8D79CBA1C4"
+				"34B03C4E685E96F0"
+				"2FECF61BBBD6FD0A"
+			]
+			tasks: [
+				{
+					type: "checkmark"
+					title: "Minha fábrica está completa"
+					id: "1A7AD2EFCD6211AD"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 500
+					id: "3AE8B961470480C5"
+				}
+				{
+					type: "command"
+					title: "25 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 25"
+					elevate_perms: true
+					silent: true
+					id: "18AB21AC16724536"
+				}
+			]
+		}
+	]
+	images: [ ]
+	quest_links: [ ]
+}

@@ -1,5 +1,5 @@
 {
-	id: "D9540772A7BEE5B7"
+	id: "59540772A7BEE5B7"
 	group: "55C82B9A3EDB4B2D"
 	order_index: 1
 	filename: "arco2"
@@ -9,13 +9,13 @@
 	default_hide_dependency_lines: false
 	quests: [
 		{
-			id: "D6166AE20864B30F"
+			id: "56166AE20864B30F"
 			title: "O convite"
 			subtitle: "2.0"
 			x: 0.0d
 			y: 0.0d
 			description: ["&7[FALTA FALA: descrição da missão 2.0]"]
-			dependencies: ["DB524B2D077A5B08"]
+			dependencies: ["5B524B2D077A5B08"]
 			hide_details_until_startable: true
 			hide_until_deps_visible: true
 			hide_until_deps_complete: true
@@ -24,7 +24,7 @@
 					type: "custom"
 					title: "Siga a história"
 					max_progress: 1L
-					id: "CE103427AACE6117"
+					id: "4E103427AACE6117"
 				}
 			]
 			rewards: [
@@ -54,13 +54,13 @@
 			]
 		}
 		{
-			id: "8758A31A3AD7C0D8"
+			id: "1758A31A3AD7C0D8"
 			title: "Feras enlouquecidas"
 			subtitle: "2.1"
 			x: 1.75d
 			y: 0.0d
 			description: ["&7[FALTA FALA: descrição da missão 2.1]"]
-			dependencies: ["D6166AE20864B30F"]
+			dependencies: ["56166AE20864B30F"]
 			hide_details_until_startable: true
 			hide_until_deps_visible: true
 			tasks: [
@@ -75,7 +75,7 @@
 				{
 					type: "xp"
 					xp: 500
-					id: "F5B4E1F704681CF8"
+					id: "75B4E1F704681CF8"
 				}
 				{
 					type: "command"
@@ -89,13 +89,13 @@
 			]
 		}
 		{
-			id: "BC36683002E1D004"
+			id: "3C36683002E1D004"
 			title: "A doença dos olhos brilhantes"
 			subtitle: "2.2"
 			x: 3.5d
 			y: 0.0d
 			description: ["&7[FALTA FALA: descrição da missão 2.2]"]
-			dependencies: ["8758A31A3AD7C0D8"]
+			dependencies: ["1758A31A3AD7C0D8"]
 			hide_details_until_startable: true
 			hide_until_deps_visible: true
 			tasks: [
@@ -103,7 +103,7 @@
 					type: "custom"
 					title: "Siga a história"
 					max_progress: 1L
-					id: "DDA70BD667F6BE89"
+					id: "5DA70BD667F6BE89"
 				}
 			]
 			rewards: [
@@ -130,7 +130,7 @@
 			x: 5.25d
 			y: 0.0d
 			description: ["&7[FALTA FALA: descrição da missão 2.3]"]
-			dependencies: ["BC36683002E1D004"]
+			dependencies: ["3C36683002E1D004"]
 			hide_details_until_startable: true
 			hide_until_deps_visible: true
 			tasks: [
@@ -145,7 +145,7 @@
 				{
 					type: "xp"
 					xp: 500
-					id: "87AFA11DAF5C07F4"
+					id: "17AFA11DAF5C07F4"
 				}
 				{
 					type: "command"
@@ -159,7 +159,7 @@
 			]
 		}
 		{
-			id: "CF92AA0169226C2A"
+			id: "4F92AA0169226C2A"
 			title: "O esconderijo no porto"
 			subtitle: "2.4"
 			x: 7.0d
@@ -173,7 +173,7 @@
 					type: "custom"
 					title: "Siga a história"
 					max_progress: 1L
-					id: "F75D517B46657F52"
+					id: "775D517B46657F52"
 				}
 			]
 			rewards: [
@@ -194,13 +194,13 @@
 			]
 		}
 		{
-			id: "D979CC2EE09CF863"
+			id: "5979CC2EE09CF863"
 			title: "O forte da fronteira"
 			subtitle: "2.5"
 			x: 8.75d
 			y: 0.0d
 			description: ["&7[FALTA FALA: descrição da missão 2.5]"]
-			dependencies: ["CF92AA0169226C2A"]
+			dependencies: ["4F92AA0169226C2A"]
 			hide_details_until_startable: true
 			hide_until_deps_visible: true
 			tasks: [
@@ -208,7 +208,7 @@
 					type: "custom"
 					title: "Siga a história"
 					max_progress: 1L
-					id: "BBB4BCEDF75E169E"
+					id: "3BB4BCEDF75E169E"
 				}
 			]
 			rewards: [
@@ -224,7 +224,7 @@
 					command: "/scoreboard players add {p} aureos 40"
 					elevate_perms: true
 					silent: true
-					id: "F811AC2EBBF30790"
+					id: "7811AC2EBBF30790"
 				}
 				{
 					type: "command"
@@ -233,7 +233,7 @@
 					command: "/scoreboard players add {p} pontos_hab 1"
 					elevate_perms: true
 					silent: true
-					id: "BE08378A88F955C9"
+					id: "3E08378A88F955C9"
 				}
 			]
 		}
@@ -244,7 +244,7 @@
 			x: 10.5d
 			y: 0.0d
 			description: ["&7[FALTA FALA: descrição da missão 2.6]"]
-			dependencies: ["D979CC2EE09CF863"]
+			dependencies: ["5979CC2EE09CF863"]
 			hide_details_until_startable: true
 			hide_until_deps_visible: true
 			tasks: [
@@ -252,7 +252,7 @@
 					type: "custom"
 					title: "Siga a história"
 					max_progress: 1L
-					id: "9EF40C478299AB9B"
+					id: "1EF40C478299AB9B"
 				}
 			]
 			rewards: [
@@ -268,7 +268,7 @@
 					command: "/scoreboard players add {p} aureos 40"
 					elevate_perms: true
 					silent: true
-					id: "BF3AB6BABA92B271"
+					id: "3F3AB6BABA92B271"
 				}
 			]
 		}
@@ -287,14 +287,14 @@
 					type: "custom"
 					title: "Siga a história"
 					max_progress: 1L
-					id: "ABDC4CD9DBD0E7CE"
+					id: "2BDC4CD9DBD0E7CE"
 				}
 			]
 			rewards: [
 				{
 					type: "xp"
 					xp: 500
-					id: "C10F93739253FDB4"
+					id: "410F93739253FDB4"
 				}
 				{
 					type: "command"
@@ -308,7 +308,7 @@
 			]
 		}
 		{
-			id: "FF06C296FB7E4CB7"
+			id: "7F06C296FB7E4CB7"
 			title: "A vila queimada"
 			subtitle: "2.8"
 			x: 1.75d
@@ -338,7 +338,7 @@
 					command: "/scoreboard players add {p} aureos 40"
 					elevate_perms: true
 					silent: true
-					id: "EBC63A94238D269F"
+					id: "6BC63A94238D269F"
 				}
 			]
 		}
@@ -349,7 +349,7 @@
 			x: 3.5d
 			y: 2.5d
 			description: ["&7[FALTA FALA: descrição da missão 2.9]"]
-			dependencies: ["FF06C296FB7E4CB7"]
+			dependencies: ["7F06C296FB7E4CB7"]
 			hide_details_until_startable: true
 			hide_until_deps_visible: true
 			tasks: [
@@ -357,14 +357,14 @@
 					type: "custom"
 					title: "Siga a história"
 					max_progress: 1L
-					id: "F5653A05720315DC"
+					id: "75653A05720315DC"
 				}
 			]
 			rewards: [
 				{
 					type: "xp"
 					xp: 500
-					id: "8FD5DD22164E17BC"
+					id: "1FD5DD22164E17BC"
 				}
 				{
 					type: "command"
@@ -373,7 +373,7 @@
 					command: "/scoreboard players add {p} aureos 40"
 					elevate_perms: true
 					silent: true
-					id: "C0A7D3465EB52537"
+					id: "40A7D3465EB52537"
 				}
 				{
 					type: "command"
@@ -401,7 +401,7 @@
 					type: "custom"
 					title: "Siga a história"
 					max_progress: 1L
-					id: "A6650D4FD3BFC555"
+					id: "26650D4FD3BFC555"
 				}
 			]
 			rewards: [
@@ -417,7 +417,7 @@
 					command: "/scoreboard players add {p} aureos 40"
 					elevate_perms: true
 					silent: true
-					id: "F6E9C2C9FB6B7BFE"
+					id: "76E9C2C9FB6B7BFE"
 				}
 			]
 		}
@@ -471,7 +471,7 @@
 					type: "custom"
 					title: "Siga a história"
 					max_progress: 1L
-					id: "B711AFEB47FEBC41"
+					id: "3711AFEB47FEBC41"
 				}
 			]
 			rewards: [
@@ -492,7 +492,7 @@
 			]
 		}
 		{
-			id: "B043B127ABB267ED"
+			id: "3043B127ABB267ED"
 			title: "A floresta corrompida"
 			subtitle: "2.13"
 			x: 10.5d
@@ -524,7 +524,7 @@
 					command: "/scoreboard players add {p} aureos 140"
 					elevate_perms: true
 					silent: true
-					id: "B57446E41D0DD3D4"
+					id: "357446E41D0DD3D4"
 				}
 				{
 					type: "command"
@@ -533,12 +533,12 @@
 					command: "/scoreboard players add {p} pontos_hab 2"
 					elevate_perms: true
 					silent: true
-					id: "DDDF73C2C8E6B112"
+					id: "5DDF73C2C8E6B112"
 				}
 			]
 		}
 		{
-			id: "FF85DE554B3A9CC3"
+			id: "7F85DE554B3A9CC3"
 			title: "Noites sem dormir"
 			subtitle: "S2.1"
 			x: 0.0d
@@ -548,14 +548,14 @@
 				"&7Linha: Hilda e Joren"
 				"&7[FALTA FALA: descrição da secundária S2.1]"
 			]
-			dependencies: ["BC36683002E1D004"]
+			dependencies: ["3C36683002E1D004"]
 			hide_until_deps_complete: true
 			tasks: [
 				{
 					type: "custom"
 					title: "Conclua a missão"
 					max_progress: 1L
-					id: "FFA9FF97641FF374"
+					id: "7FA9FF97641FF374"
 				}
 			]
 			rewards: [
@@ -571,12 +571,12 @@
 					command: "/scoreboard players add {p} aureos 15"
 					elevate_perms: true
 					silent: true
-					id: "C0CA6F35C4AB1F7B"
+					id: "40CA6F35C4AB1F7B"
 				}
 			]
 		}
 		{
-			id: "F7206BF232CA71CE"
+			id: "77206BF232CA71CE"
 			title: "O remédio da Vó Brenna"
 			subtitle: "S2.2"
 			x: 1.75d
@@ -587,14 +587,14 @@
 				"&7[FALTA FALA: descrição da secundária S2.2]"
 				"&6Tem prazo: some se você avançar demais na história principal."
 			]
-			dependencies: ["FF85DE554B3A9CC3"]
+			dependencies: ["7F85DE554B3A9CC3"]
 			hide_until_deps_complete: true
 			tasks: [
 				{
 					type: "custom"
 					title: "Conclua a missão"
 					max_progress: 1L
-					id: "D7E2F6485007C29B"
+					id: "57E2F6485007C29B"
 				}
 			]
 			rewards: [
@@ -626,7 +626,7 @@
 				"&7[FALTA FALA: descrição da secundária S2.3]"
 				"&6Tem prazo: some se você avançar demais na história principal."
 			]
-			dependencies: ["F7206BF232CA71CE"]
+			dependencies: ["77206BF232CA71CE"]
 			hide_until_deps_complete: true
 			tasks: [
 				{
@@ -664,14 +664,14 @@
 				"&7Linha: Pip"
 				"&7[FALTA FALA: descrição da secundária S2.4]"
 			]
-			dependencies: ["D979CC2EE09CF863"]
+			dependencies: ["5979CC2EE09CF863"]
 			hide_until_deps_complete: true
 			tasks: [
 				{
 					type: "custom"
 					title: "Conclua a missão"
 					max_progress: 1L
-					id: "A4A414DBE82F9019"
+					id: "24A414DBE82F9019"
 				}
 			]
 			rewards: [
@@ -687,7 +687,7 @@
 					command: "/scoreboard players add {p} aureos 15"
 					elevate_perms: true
 					silent: true
-					id: "B13AB550884DA235"
+					id: "313AB550884DA235"
 				}
 			]
 		}
@@ -755,7 +755,7 @@
 				{
 					type: "xp"
 					xp: 200
-					id: "82B72A477EAE6E19"
+					id: "12B72A477EAE6E19"
 				}
 				{
 					type: "command"
@@ -769,7 +769,7 @@
 			]
 		}
 		{
-			id: "A7049C9F77FD86D9"
+			id: "27049C9F77FD86D9"
 			title: "Sementes escondidas"
 			subtitle: "S2.7"
 			x: 0.0d
@@ -786,7 +786,7 @@
 					type: "custom"
 					title: "Conclua a missão"
 					max_progress: 1L
-					id: "BD383570C337B87D"
+					id: "3D383570C337B87D"
 				}
 			]
 			rewards: [
@@ -802,7 +802,7 @@
 					command: "/scoreboard players add {p} aureos 15"
 					elevate_perms: true
 					silent: true
-					id: "F02FAB1177CF20CA"
+					id: "702FAB1177CF20CA"
 				}
 			]
 		}
@@ -817,7 +817,7 @@
 				"&7Linha: Herbalistas"
 				"&7[FALTA FALA: descrição da secundária S2.8]"
 			]
-			dependencies: ["A7049C9F77FD86D9"]
+			dependencies: ["27049C9F77FD86D9"]
 			hide_until_deps_complete: true
 			tasks: [
 				{
@@ -831,7 +831,7 @@
 				{
 					type: "xp"
 					xp: 200
-					id: "F46904E9D87CEF8E"
+					id: "746904E9D87CEF8E"
 				}
 				{
 					type: "command"
@@ -840,7 +840,7 @@
 					command: "/scoreboard players add {p} aureos 15"
 					elevate_perms: true
 					silent: true
-					id: "F0900BD37E59E64B"
+					id: "70900BD37E59E64B"
 				}
 			]
 		}
@@ -870,7 +870,7 @@
 				{
 					type: "xp"
 					xp: 200
-					id: "E20F95E314BD679E"
+					id: "620F95E314BD679E"
 				}
 				{
 					type: "command"
@@ -879,12 +879,12 @@
 					command: "/scoreboard players add {p} aureos 15"
 					elevate_perms: true
 					silent: true
-					id: "B40D3E3C3C51ACA3"
+					id: "340D3E3C3C51ACA3"
 				}
 			]
 		}
 		{
-			id: "E49EB22124044481"
+			id: "649EB22124044481"
 			title: "A oficina vazia"
 			subtitle: "S2.10"
 			x: 0.0d
@@ -917,12 +917,12 @@
 					command: "/scoreboard players add {p} aureos 15"
 					elevate_perms: true
 					silent: true
-					id: "FAB7CFE1152CCC18"
+					id: "7AB7CFE1152CCC18"
 				}
 			]
 		}
 		{
-			id: "95160E327F0FC447"
+			id: "15160E327F0FC447"
 			title: "O último projeto"
 			subtitle: "S2.11"
 			x: 1.75d
@@ -932,14 +932,14 @@
 				"&7Linha: Ezra"
 				"&7[FALTA FALA: descrição da secundária S2.11]"
 			]
-			dependencies: ["E49EB22124044481"]
+			dependencies: ["649EB22124044481"]
 			hide_until_deps_complete: true
 			tasks: [
 				{
 					type: "custom"
 					title: "Conclua a missão"
 					max_progress: 1L
-					id: "8F7030AB026C3081"
+					id: "1F7030AB026C3081"
 				}
 			]
 			rewards: [
@@ -955,12 +955,12 @@
 					command: "/scoreboard players add {p} aureos 15"
 					elevate_perms: true
 					silent: true
-					id: "AB287B4E12505F32"
+					id: "2B287B4E12505F32"
 				}
 			]
 		}
 		{
-			id: "D482E40603192DAF"
+			id: "5482E40603192DAF"
 			title: "O arquivo da inspetora"
 			subtitle: "S2.12"
 			x: 0.0d
@@ -970,7 +970,7 @@
 				"&7Linha: Seraphine"
 				"&7[FALTA FALA: descrição da secundária S2.12]"
 			]
-			dependencies: ["CF92AA0169226C2A"]
+			dependencies: ["4F92AA0169226C2A"]
 			hide_until_deps_complete: true
 			tasks: [
 				{
@@ -984,7 +984,7 @@
 				{
 					type: "xp"
 					xp: 200
-					id: "A67E915ED24C8570"
+					id: "267E915ED24C8570"
 				}
 				{
 					type: "command"
@@ -993,12 +993,12 @@
 					command: "/scoreboard players add {p} aureos 15"
 					elevate_perms: true
 					silent: true
-					id: "A5DD5B35E31AC37D"
+					id: "25DD5B35E31AC37D"
 				}
 			]
 		}
 		{
-			id: "B54AE6F438DEBBD1"
+			id: "354AE6F438DEBBD1"
 			title: "Quem paga a ronda"
 			subtitle: "S2.13"
 			x: 1.75d
@@ -1009,8 +1009,8 @@
 				"&7[FALTA FALA: descrição da secundária S2.13]"
 			]
 			dependencies: [
-				"D482E40603192DAF"
-				"FF06C296FB7E4CB7"
+				"5482E40603192DAF"
+				"7F06C296FB7E4CB7"
 			]
 			hide_until_deps_complete: true
 			tasks: [
@@ -1018,7 +1018,7 @@
 					type: "custom"
 					title: "Conclua a missão"
 					max_progress: 1L
-					id: "9C4700EDC2A523FB"
+					id: "1C4700EDC2A523FB"
 				}
 			]
 			rewards: [
@@ -1039,7 +1039,7 @@
 			]
 		}
 		{
-			id: "E95857254CC71510"
+			id: "695857254CC71510"
 			title: "Amostras para o mestre"
 			subtitle: "S2.14"
 			x: 0.0d
@@ -1057,7 +1057,7 @@
 					type: "custom"
 					title: "Conclua a missão"
 					max_progress: 1L
-					id: "EB3E4CF30727E393"
+					id: "6B3E4CF30727E393"
 				}
 			]
 			rewards: [
@@ -1078,7 +1078,7 @@
 			]
 		}
 		{
-			id: "8B0F9585163B8889"
+			id: "1B0F9585163B8889"
 			title: "O antídoto"
 			subtitle: "S2.15"
 			x: 1.75d
@@ -1103,7 +1103,7 @@
 				{
 					type: "xp"
 					xp: 200
-					id: "A600CC0DBB9C5AF1"
+					id: "2600CC0DBB9C5AF1"
 				}
 				{
 					type: "command"
@@ -1112,12 +1112,12 @@
 					command: "/scoreboard players add {p} aureos 15"
 					elevate_perms: true
 					silent: true
-					id: "985B0316F49978D0"
+					id: "185B0316F49978D0"
 				}
 			]
 		}
 		{
-			id: "D0C5A049419A572D"
+			id: "50C5A049419A572D"
 			title: "Os outros cozinheiros"
 			subtitle: "S2.16"
 			x: 3.5d
@@ -1135,7 +1135,7 @@
 					type: "custom"
 					title: "Conclua a missão"
 					max_progress: 1L
-					id: "B1FFDD166BF22F4D"
+					id: "31FFDD166BF22F4D"
 				}
 			]
 			rewards: [
@@ -1151,12 +1151,12 @@
 					command: "/scoreboard players add {p} aureos 15"
 					elevate_perms: true
 					silent: true
-					id: "E851A2AE5BD78C9B"
+					id: "6851A2AE5BD78C9B"
 				}
 			]
 		}
 		{
-			id: "8487B3A95200F6D9"
+			id: "1487B3A95200F6D9"
 			title: "Guerra de gangues"
 			subtitle: "S2.17"
 			x: 0.0d
@@ -1166,7 +1166,7 @@
 				"&7Linha: Avulsas"
 				"&7[FALTA FALA: descrição da secundária S2.17]"
 			]
-			dependencies: ["CF92AA0169226C2A"]
+			dependencies: ["4F92AA0169226C2A"]
 			hide_until_deps_complete: true
 			tasks: [
 				{
@@ -1189,12 +1189,12 @@
 					command: "/scoreboard players add {p} aureos 15"
 					elevate_perms: true
 					silent: true
-					id: "8D6A3D1BC2D02BD0"
+					id: "1D6A3D1BC2D02BD0"
 				}
 			]
 		}
 		{
-			id: "BFAA2B8496861331"
+			id: "3FAA2B8496861331"
 			title: "O fantasma da mina"
 			subtitle: "S2.19"
 			x: 1.75d
@@ -1211,14 +1211,14 @@
 					type: "custom"
 					title: "Conclua a missão"
 					max_progress: 1L
-					id: "B4A0D7B29361A51D"
+					id: "34A0D7B29361A51D"
 				}
 			]
 			rewards: [
 				{
 					type: "xp"
 					xp: 200
-					id: "D93BD62DA2AA3325"
+					id: "593BD62DA2AA3325"
 				}
 				{
 					type: "command"
@@ -1249,7 +1249,7 @@
 					type: "custom"
 					title: "Conclua a missão"
 					max_progress: 1L
-					id: "DA773CF751AE5920"
+					id: "5A773CF751AE5920"
 				}
 			]
 			rewards: [
@@ -1265,12 +1265,12 @@
 					command: "/scoreboard players add {p} aureos 15"
 					elevate_perms: true
 					silent: true
-					id: "ED37A642CAB9B4E3"
+					id: "6D37A642CAB9B4E3"
 				}
 			]
 		}
 		{
-			id: "B384EEFA4DFCFA70"
+			id: "3384EEFA4DFCFA70"
 			title: "A torre do lich"
 			subtitle: "S2.21"
 			x: 5.25d
@@ -1280,7 +1280,7 @@
 				"&7Linha: Avulsas"
 				"&7[FALTA FALA: descrição da secundária S2.21]"
 			]
-			dependencies: ["D979CC2EE09CF863"]
+			dependencies: ["5979CC2EE09CF863"]
 			hide_until_deps_complete: true
 			tasks: [
 				{
@@ -1294,7 +1294,7 @@
 				{
 					type: "xp"
 					xp: 200
-					id: "D775F4F7BFEBF17F"
+					id: "5775F4F7BFEBF17F"
 				}
 				{
 					type: "command"
@@ -1308,7 +1308,7 @@
 			]
 		}
 		{
-			id: "C862CC1F6F5BD153"
+			id: "4862CC1F6F5BD153"
 			title: "Cartas do capitão"
 			subtitle: "S2.23"
 			x: 7.0d
@@ -1318,21 +1318,21 @@
 				"&7Linha: Avulsas"
 				"&7[FALTA FALA: descrição da secundária S2.23]"
 			]
-			dependencies: ["B043B127ABB267ED"]
+			dependencies: ["3043B127ABB267ED"]
 			hide_until_deps_complete: true
 			tasks: [
 				{
 					type: "custom"
 					title: "Conclua a missão"
 					max_progress: 1L
-					id: "E3D5F47E197DB900"
+					id: "63D5F47E197DB900"
 				}
 			]
 			rewards: [
 				{
 					type: "xp"
 					xp: 200
-					id: "FA1B31E6FBA2F60D"
+					id: "7A1B31E6FBA2F60D"
 				}
 				{
 					type: "command"
@@ -1341,12 +1341,12 @@
 					command: "/scoreboard players add {p} aureos 15"
 					elevate_perms: true
 					silent: true
-					id: "AC68019B7B2988E2"
+					id: "2C68019B7B2988E2"
 				}
 			]
 		}
 		{
-			id: "9512576EAC576AE1"
+			id: "1512576EAC576AE1"
 			title: "Caravanas sem ouro"
 			subtitle: "S2.18"
 			x: 0.0d
@@ -1357,7 +1357,7 @@
 				"&7[FALTA FALA: descrição da secundária S2.18]"
 				"&bRepetível."
 			]
-			dependencies: ["D979CC2EE09CF863"]
+			dependencies: ["5979CC2EE09CF863"]
 			hide_until_deps_complete: true
 			can_repeat: true
 			tasks: [
@@ -1365,7 +1365,7 @@
 					type: "custom"
 					title: "Conclua a missão"
 					max_progress: 1L
-					id: "D205DAAAEDF3BC1C"
+					id: "5205DAAAEDF3BC1C"
 				}
 			]
 			rewards: [
@@ -1381,7 +1381,7 @@
 					command: "/scoreboard players add {p} aureos 5"
 					elevate_perms: true
 					silent: true
-					id: "8441857DC223341B"
+					id: "1441857DC223341B"
 				}
 			]
 		}
@@ -1397,7 +1397,7 @@
 				"&7[FALTA FALA: descrição da secundária S2.22]"
 				"&bRepetível."
 			]
-			dependencies: ["8758A31A3AD7C0D8"]
+			dependencies: ["1758A31A3AD7C0D8"]
 			hide_until_deps_complete: true
 			can_repeat: true
 			tasks: [
@@ -1405,14 +1405,14 @@
 					type: "custom"
 					title: "Conclua a missão"
 					max_progress: 1L
-					id: "93890312FA83B7E1"
+					id: "13890312FA83B7E1"
 				}
 			]
 			rewards: [
 				{
 					type: "xp"
 					xp: 200
-					id: "CAFFFE88A3A3E62F"
+					id: "4AFFFE88A3A3E62F"
 				}
 				{
 					type: "command"

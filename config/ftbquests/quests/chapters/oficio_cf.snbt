@@ -1,0 +1,311 @@
+{
+	id: "7292CD9BB148AE2D"
+	group: "7F32AF048D19B0E3"
+	order_index: 13
+	filename: "oficio_cf"
+	title: "Vida na base"
+	icon: "sophisticatedbackpacks:backpack"
+	subtitle: ["Mochilas, cozinha e jetpacks: o que facilita o dia a dia de qualquer caminho."]
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			id: "14515E39AA4CCD16"
+			title: "Mochila"
+			x: 0.0d
+			y: 0.0d
+			description: ["Pode ser usada nas costas e aberta com uma tecla."]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "sophisticatedbackpacks:backpack"
+					}
+					id: "369C7CFB87E7B074"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 50
+					id: "12F94C17F49DB1FD"
+				}
+			]
+		}
+		{
+			id: "34967253F27CD644"
+			title: "Melhorias"
+			x: 1.75d
+			y: 0.0d
+			description: ["O ímã puxa os itens do chão, e o de coleta guarda direto na mochila."]
+			dependencies: ["14515E39AA4CCD16"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "sophisticatedbackpacks:magnet_upgrade"
+					}
+					id: "2A4109780B994677"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "sophisticatedbackpacks:pickup_upgrade"
+					}
+					id: "114AB93166C6F7A6"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 50
+					id: "248804AEC7438D23"
+				}
+			]
+		}
+		{
+			id: "5C00C2AC7C49A82A"
+			title: "Mochila de ouro"
+			x: 3.5d
+			y: 0.0d
+			description: ["Mais espaço e mais lugar para melhorias. Tudo o que está dentro é mantido."]
+			dependencies: ["34967253F27CD644"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "sophisticatedbackpacks:gold_backpack"
+					}
+					id: "7965C25527D5F6E6"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 100
+					id: "226F46800D9D8682"
+				}
+				{
+					type: "command"
+					title: "2 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 2"
+					elevate_perms: true
+					silent: true
+					id: "113268D93321FC2F"
+				}
+			]
+		}
+		{
+			id: "21DB408EF2D61384"
+			title: "Pilhas maiores"
+			x: 5.25d
+			y: 0.0d
+			description: ["A melhoria de pilha multiplica o que cabe em cada espaço."]
+			dependencies: ["5C00C2AC7C49A82A"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "sophisticatedbackpacks:stack_upgrade_tier_1"
+					}
+					id: "26139E5AA3BD7E43"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 100
+					id: "40C0DE65EA813434"
+				}
+				{
+					type: "command"
+					title: "2 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 2"
+					elevate_perms: true
+					silent: true
+					id: "40D2D968682B0027"
+				}
+			]
+		}
+		{
+			id: "500737D1976CEEBC"
+			title: "Mochila de diamante"
+			x: 7.0d
+			y: 0.0d
+			description: ["Espaço para uma expedição inteira."]
+			dependencies: ["21DB408EF2D61384"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "sophisticatedbackpacks:diamond_backpack"
+					}
+					id: "4B1994BE413461A4"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 200
+					id: "2939AEA0C85141A3"
+				}
+				{
+					type: "command"
+					title: "5 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 5"
+					elevate_perms: true
+					silent: true
+					id: "181A153CECFD8992"
+				}
+			]
+		}
+		{
+			id: "5D81B28D28DCFB3D"
+			title: "Cozinha"
+			x: 0.0d
+			y: 1.5d
+			description: ["A panela sobre o fogo faz pratos que alimentam por muito mais tempo."]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "farmersdelight:cooking_pot"
+					}
+					id: "5F4D10114D1D7ED0"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "farmersdelight:cutting_board"
+					}
+					id: "6B9997EAADA21110"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 50
+					id: "64688E199DBB4DEA"
+				}
+			]
+		}
+		{
+			id: "1B1BF14490876886"
+			title: "Comer sozinho"
+			x: 3.5d
+			y: 1.5d
+			description: ["Com a melhoria de alimentação, a mochila dá comida a você."]
+			dependencies: [
+				"34967253F27CD644"
+				"5D81B28D28DCFB3D"
+			]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "sophisticatedbackpacks:feeding_upgrade"
+					}
+					id: "6CFE39AFB60B7914"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 100
+					id: "14C68722823A9390"
+				}
+				{
+					type: "command"
+					title: "2 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 2"
+					elevate_perms: true
+					silent: true
+					id: "133B7A22CF527480"
+				}
+			]
+		}
+		{
+			id: "26D6F0EDA11FD0E1"
+			title: "Jetpack"
+			x: 3.5d
+			y: -1.5d
+			description: ["Uma correia, uma célula, um propulsor e energia. O voo é proibido em algumas missões e áreas fechadas."]
+			dependencies: ["34967253F27CD644"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ironjetpacks:jetpack"
+					}
+					id: "472B9CE6FB30BB7E"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 200
+					id: "6E7D77D6DF829F13"
+				}
+				{
+					type: "command"
+					title: "5 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 5"
+					elevate_perms: true
+					silent: true
+					id: "7265CE675AD89B90"
+				}
+			]
+		}
+		{
+			id: "60E2A644C01171FF"
+			title: "Mochila de netherite"
+			x: 8.75d
+			y: 0.0d
+			description: ["O último nível, e não queima na lava."]
+			dependencies: ["500737D1976CEEBC"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "sophisticatedbackpacks:netherite_backpack"
+					}
+					id: "49A11607657FDBE1"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 300
+					id: "2AA32B75E9D06804"
+				}
+				{
+					type: "command"
+					title: "10 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 10"
+					elevate_perms: true
+					silent: true
+					id: "53471AA864B82C93"
+				}
+			]
+		}
+	]
+	images: [ ]
+	quest_links: [ ]
+}

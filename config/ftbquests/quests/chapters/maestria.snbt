@@ -1,0 +1,464 @@
+{
+	id: "5D1040416A157BF3"
+	group: "7F32AF048D19B0E3"
+	order_index: 14
+	filename: "maestria"
+	title: "Maestria"
+	icon: "minecraft:nether_star"
+	subtitle: ["Quantos ofícios você já terminou."]
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			id: "10A2CA0E8CF837DC"
+			title: "Mekanism"
+			icon: "mekanism:digital_miner"
+			x: 0.0d
+			y: 0.0d
+			description: ["Conclua a última etapa deste ofício para marcar a medalha."]
+			dependencies: [
+				"1F8114A278FB7206"
+				"1EAC6417AFD674A0"
+			]
+			dependency_requirement: "one_completed"
+			tasks: [
+				{
+					type: "checkmark"
+					title: "Ofício terminado"
+					id: "73557BB92B56E46A"
+				}
+			]
+		}
+		{
+			id: "3D752683718829B5"
+			title: "Create"
+			icon: "create:cogwheel"
+			x: 1.75d
+			y: 0.0d
+			description: ["Conclua a última etapa deste ofício para marcar a medalha."]
+			dependencies: ["2C7AF36667A6E588"]
+			dependency_requirement: "one_completed"
+			tasks: [
+				{
+					type: "checkmark"
+					title: "Ofício terminado"
+					id: "14AF87725490B88C"
+				}
+			]
+		}
+		{
+			id: "43D06DC38FB86D02"
+			title: "Applied Energistics 2"
+			icon: "ae2:controller"
+			x: 3.5d
+			y: 0.0d
+			description: ["Conclua a última etapa deste ofício para marcar a medalha."]
+			dependencies: ["218A3A053C030A2F"]
+			dependency_requirement: "one_completed"
+			tasks: [
+				{
+					type: "checkmark"
+					title: "Ofício terminado"
+					id: "1353D046ABA3F17A"
+				}
+			]
+		}
+		{
+			id: "5C09884698671EA9"
+			title: "Powah"
+			icon: "powah:energizing_orb"
+			x: 5.25d
+			y: 0.0d
+			description: ["Conclua a última etapa deste ofício para marcar a medalha."]
+			dependencies: ["5612FE15EA48FD85"]
+			dependency_requirement: "one_completed"
+			tasks: [
+				{
+					type: "checkmark"
+					title: "Ofício terminado"
+					id: "6D066D26E4B8F267"
+				}
+			]
+		}
+		{
+			id: "5842A7CEC48F618D"
+			title: "Botania"
+			icon: "botania:lexicon"
+			x: 7.0d
+			y: 0.0d
+			description: ["Conclua a última etapa deste ofício para marcar a medalha."]
+			dependencies: [
+				"613324CCBE5B321D"
+				"7E1AD7C45B45876B"
+			]
+			dependency_requirement: "one_completed"
+			tasks: [
+				{
+					type: "checkmark"
+					title: "Ofício terminado"
+					id: "1CB2BF913A73C081"
+				}
+			]
+		}
+		{
+			id: "5DB7FF40381DF959"
+			title: "Ars Nouveau"
+			icon: "ars_nouveau:novice_spell_book"
+			x: 8.75d
+			y: 0.0d
+			description: ["Conclua a última etapa deste ofício para marcar a medalha."]
+			dependencies: ["1FAAE44651315C64"]
+			dependency_requirement: "one_completed"
+			tasks: [
+				{
+					type: "checkmark"
+					title: "Ofício terminado"
+					id: "3583AA8D2393A711"
+				}
+			]
+		}
+		{
+			id: "60EB28F843B269A9"
+			title: "Iron's Spells 'n Spellbooks"
+			icon: "irons_spellbooks:inscription_table"
+			x: 10.5d
+			y: 0.0d
+			description: ["Conclua a última etapa deste ofício para marcar a medalha."]
+			dependencies: ["4E7292B297BE711A"]
+			dependency_requirement: "one_completed"
+			tasks: [
+				{
+					type: "checkmark"
+					title: "Ofício terminado"
+					id: "708ED04E3241C263"
+				}
+			]
+		}
+		{
+			id: "35AF8172D82A2B8E"
+			title: "Mystical Agriculture"
+			icon: "mysticalagriculture:infusion_altar"
+			x: 0.0d
+			y: 1.75d
+			description: ["Conclua a última etapa deste ofício para marcar a medalha."]
+			dependencies: [
+				"1FDC8CBC457D4ECE"
+				"1A6A37FE02941C03"
+			]
+			dependency_requirement: "one_completed"
+			tasks: [
+				{
+					type: "checkmark"
+					title: "Ofício terminado"
+					id: "5E619E5E986DE2BA"
+				}
+			]
+		}
+		{
+			id: "31E3129902AA4507"
+			title: "Ice and Fire"
+			icon: "iceandfire:dragonegg_red"
+			x: 1.75d
+			y: 1.75d
+			description: ["Conclua a última etapa deste ofício para marcar a medalha."]
+			dependencies: ["20EA716AFDF1B6DC"]
+			dependency_requirement: "one_completed"
+			tasks: [
+				{
+					type: "checkmark"
+					title: "Ofício terminado"
+					id: "753073091E10BFB7"
+				}
+			]
+		}
+		{
+			id: "2B30BCC25944BA53"
+			title: "Twilight Forest"
+			icon: "twilightforest:naga_trophy"
+			x: 3.5d
+			y: 1.75d
+			description: ["Conclua a última etapa deste ofício para marcar a medalha."]
+			dependencies: ["285FE32743F5DB59"]
+			dependency_requirement: "one_completed"
+			tasks: [
+				{
+					type: "checkmark"
+					title: "Ofício terminado"
+					id: "7306242FE67B7132"
+				}
+			]
+		}
+		{
+			id: "3DEFD4AD88E65407"
+			title: "Apotheosis"
+			icon: "apotheosis:gem"
+			x: 5.25d
+			y: 1.75d
+			description: ["Conclua a última etapa deste ofício para marcar a medalha."]
+			dependencies: ["182E8B111A99F358"]
+			dependency_requirement: "one_completed"
+			tasks: [
+				{
+					type: "checkmark"
+					title: "Ofício terminado"
+					id: "60D19F2B2976B6CE"
+				}
+			]
+		}
+		{
+			id: "5557B70AEE5E2F37"
+			title: "Chefes do mundo"
+			icon: "minecraft:wither_skeleton_skull"
+			x: 7.0d
+			y: 1.75d
+			description: ["Conclua a última etapa deste ofício para marcar a medalha."]
+			dependencies: [
+				"10E2629B2B137FD1"
+				"14ACB7E13986D8B0"
+			]
+			dependency_requirement: "one_completed"
+			tasks: [
+				{
+					type: "checkmark"
+					title: "Ofício terminado"
+					id: "498E020D2DFD044C"
+				}
+			]
+		}
+		{
+			id: "799EE25600382A51"
+			title: "Lugares profundos"
+			icon: "alexscaves:cave_codex"
+			x: 8.75d
+			y: 1.75d
+			description: ["Conclua a última etapa deste ofício para marcar a medalha."]
+			dependencies: ["100D47131D2C2538"]
+			dependency_requirement: "one_completed"
+			tasks: [
+				{
+					type: "checkmark"
+					title: "Ofício terminado"
+					id: "55F813A00F428E0D"
+				}
+			]
+		}
+		{
+			id: "6AC46B320E3B401B"
+			title: "Vida na base"
+			icon: "sophisticatedbackpacks:backpack"
+			x: 10.5d
+			y: 1.75d
+			description: ["Conclua a última etapa deste ofício para marcar a medalha."]
+			dependencies: ["60E2A644C01171FF"]
+			dependency_requirement: "one_completed"
+			tasks: [
+				{
+					type: "checkmark"
+					title: "Ofício terminado"
+					id: "42163C690B5D2107"
+				}
+			]
+		}
+		{
+			id: "477BBBC944EBBC62"
+			title: "Aprendiz de Auren"
+			icon: "minecraft:name_tag"
+			x: 0.75d
+			y: 4.5d
+			shape: "hexagon"
+			size: 1.5d
+			description: [
+				"Termine 1 ofício."
+				"O título aparece antes do seu nome no chat."
+			]
+			dependencies: [
+				"10A2CA0E8CF837DC"
+				"3D752683718829B5"
+				"43D06DC38FB86D02"
+				"5C09884698671EA9"
+				"5842A7CEC48F618D"
+				"5DB7FF40381DF959"
+				"60EB28F843B269A9"
+				"35AF8172D82A2B8E"
+				"31E3129902AA4507"
+				"2B30BCC25944BA53"
+				"3DEFD4AD88E65407"
+				"5557B70AEE5E2F37"
+				"799EE25600382A51"
+				"6AC46B320E3B401B"
+			]
+			min_required_dependencies: 1
+			hide_dependency_lines: true
+			tasks: [
+				{
+					type: "checkmark"
+					title: "Receber o título"
+					id: "17D0AA44EC16307B"
+				}
+			]
+			rewards: [
+				{
+					type: "command"
+					title: "Título: Aprendiz de Auren"
+					icon: "minecraft:name_tag"
+					command: "/tag {p} add titulo_aprendiz"
+					elevate_perms: true
+					silent: true
+					exclude_from_claim_all: false
+					id: "1DD700B10AEC54C6"
+				}
+			]
+		}
+		{
+			id: "3AEBAB13F6498F89"
+			title: "Artífice de Auren"
+			icon: "minecraft:name_tag"
+			x: 3.75d
+			y: 4.5d
+			shape: "hexagon"
+			size: 1.5d
+			description: [
+				"Termine 4 ofícios."
+				"O título aparece antes do seu nome no chat."
+			]
+			dependencies: [
+				"10A2CA0E8CF837DC"
+				"3D752683718829B5"
+				"43D06DC38FB86D02"
+				"5C09884698671EA9"
+				"5842A7CEC48F618D"
+				"5DB7FF40381DF959"
+				"60EB28F843B269A9"
+				"35AF8172D82A2B8E"
+				"31E3129902AA4507"
+				"2B30BCC25944BA53"
+				"3DEFD4AD88E65407"
+				"5557B70AEE5E2F37"
+				"799EE25600382A51"
+				"6AC46B320E3B401B"
+			]
+			min_required_dependencies: 4
+			hide_dependency_lines: true
+			tasks: [
+				{
+					type: "checkmark"
+					title: "Receber o título"
+					id: "74B09CC5AC5BF2E3"
+				}
+			]
+			rewards: [
+				{
+					type: "command"
+					title: "Título: Artífice de Auren"
+					icon: "minecraft:name_tag"
+					command: "/tag {p} add titulo_artifice"
+					elevate_perms: true
+					silent: true
+					exclude_from_claim_all: false
+					id: "7F16E0E47F85AFB7"
+				}
+			]
+		}
+		{
+			id: "7CDCDE95304BAB40"
+			title: "Especialista de Auren"
+			icon: "minecraft:name_tag"
+			x: 6.75d
+			y: 4.5d
+			shape: "hexagon"
+			size: 1.5d
+			description: [
+				"Termine 8 ofícios."
+				"O título aparece antes do seu nome no chat."
+			]
+			dependencies: [
+				"10A2CA0E8CF837DC"
+				"3D752683718829B5"
+				"43D06DC38FB86D02"
+				"5C09884698671EA9"
+				"5842A7CEC48F618D"
+				"5DB7FF40381DF959"
+				"60EB28F843B269A9"
+				"35AF8172D82A2B8E"
+				"31E3129902AA4507"
+				"2B30BCC25944BA53"
+				"3DEFD4AD88E65407"
+				"5557B70AEE5E2F37"
+				"799EE25600382A51"
+				"6AC46B320E3B401B"
+			]
+			min_required_dependencies: 8
+			hide_dependency_lines: true
+			tasks: [
+				{
+					type: "checkmark"
+					title: "Receber o título"
+					id: "135FBDF619A2A076"
+				}
+			]
+			rewards: [
+				{
+					type: "command"
+					title: "Título: Especialista de Auren"
+					icon: "minecraft:name_tag"
+					command: "/tag {p} add titulo_especialista"
+					elevate_perms: true
+					silent: true
+					exclude_from_claim_all: false
+					id: "7CC4520F5EED5E23"
+				}
+			]
+		}
+		{
+			id: "7832D880DC87A1A2"
+			title: "Lenda de Auren"
+			icon: "minecraft:name_tag"
+			x: 9.75d
+			y: 4.5d
+			shape: "hexagon"
+			size: 1.5d
+			description: [
+				"Termine 14 ofícios."
+				"O título aparece antes do seu nome no chat."
+			]
+			dependencies: [
+				"10A2CA0E8CF837DC"
+				"3D752683718829B5"
+				"43D06DC38FB86D02"
+				"5C09884698671EA9"
+				"5842A7CEC48F618D"
+				"5DB7FF40381DF959"
+				"60EB28F843B269A9"
+				"35AF8172D82A2B8E"
+				"31E3129902AA4507"
+				"2B30BCC25944BA53"
+				"3DEFD4AD88E65407"
+				"5557B70AEE5E2F37"
+				"799EE25600382A51"
+				"6AC46B320E3B401B"
+			]
+			hide_dependency_lines: true
+			tasks: [
+				{
+					type: "checkmark"
+					title: "Receber o título"
+					id: "6631EED82B125D58"
+				}
+			]
+			rewards: [
+				{
+					type: "command"
+					title: "Título: Lenda de Auren"
+					icon: "minecraft:name_tag"
+					command: "/tag {p} add titulo_lenda"
+					elevate_perms: true
+					silent: true
+					exclude_from_claim_all: false
+					id: "362FF82A2492141C"
+				}
+			]
+		}
+	]
+	images: [ ]
+	quest_links: [ ]
+}

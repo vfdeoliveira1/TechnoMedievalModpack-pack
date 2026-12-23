@@ -1,0 +1,669 @@
+{
+	id: "7FB9A369041F3A93"
+	group: "7F32AF048D19B0E3"
+	order_index: 8
+	filename: "oficio_if"
+	title: "Ice and Fire"
+	icon: "iceandfire:dragonegg_red"
+	subtitle: ["Do bestiário ao dragão montado e ao aço de dragão."]
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			id: "2C9FB43D07A18F0D"
+			title: "Bestiário"
+			x: 0.0d
+			y: 0.0d
+			description: ["Os manuscritos estão nos baús das ruínas. Com eles você faz o bestiário e o atril, que revela as páginas."]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "iceandfire:bestiary"
+					}
+					id: "3A4D4D152850C6C8"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "iceandfire:lectern"
+					}
+					id: "25D40FB58414F85F"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 50
+					id: "6700867DD5779A6B"
+				}
+			]
+		}
+		{
+			id: "5BE48022506033A0"
+			title: "Prata"
+			x: 1.75d
+			y: 0.0d
+			description: ["Fere mais os mortos-vivos."]
+			dependencies: ["2C9FB43D07A18F0D"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "iceandfire:silver_sword"
+					}
+					id: "1CF1F6F0BBAC79F2"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "iceandfire:armor_silver_metal_chestplate"
+					}
+					id: "2CA2FD313ACE5F3C"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 50
+					id: "17DB706E4F21F8E3"
+				}
+			]
+		}
+		{
+			id: "1436765D2BAA4420"
+			title: "Caçada menor"
+			x: 3.5d
+			y: 0.0d
+			description: ["Trolls e ciclopes guardam cavernas e ilhas. Estude o alvo no bestiário antes."]
+			dependencies: ["5BE48022506033A0"]
+			tasks: [
+				{
+					type: "advancement"
+					advancement: "technomedieval:troll_ou_ciclope"
+					criterion: ""
+					title: "Vencer um troll ou um ciclope"
+					id: "3172C9E1C4AFE193"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 100
+					id: "3E029473D070CFA0"
+				}
+				{
+					type: "command"
+					title: "2 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 2"
+					elevate_perms: true
+					silent: true
+					id: "65C10D3D8BCE7E6B"
+				}
+			]
+		}
+		{
+			id: "5DF0D4A06B39D29D"
+			title: "Não olhe nos olhos"
+			x: 5.25d
+			y: 0.0d
+			description: ["A górgona transforma em pedra quem a encara. Use a venda."]
+			dependencies: ["1436765D2BAA4420"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "iceandfire:blindfold"
+					}
+					id: "12B706745A2FC980"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "iceandfire:gorgon_head"
+					}
+					id: "2C6D76C7018108FD"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 200
+					id: "674C4F998AA6FF9B"
+				}
+				{
+					type: "command"
+					title: "5 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 5"
+					elevate_perms: true
+					silent: true
+					id: "1858D96DD17A4064"
+				}
+			]
+		}
+		{
+			id: "3AE1F7F155AB450E"
+			title: "Hipogrifo"
+			x: 3.5d
+			y: 1.5d
+			description: ["Pode ser domado com pé de coelho e serve de montaria."]
+			dependencies: ["5BE48022506033A0"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "iceandfire:hippogryph_egg"
+					}
+					id: "1E0E97EDF3B9E7F6"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 100
+					id: "32481B0C36F27C09"
+				}
+				{
+					type: "command"
+					title: "2 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 2"
+					elevate_perms: true
+					silent: true
+					id: "6B26E3F2764A117D"
+				}
+			]
+		}
+		{
+			id: "22A4C1BC96EE62BF"
+			title: "O primeiro dragão"
+			x: 5.25d
+			y: 1.5d
+			description: ["Os mais novos dormem em ninhos na superfície, e os mais velhos em cavernas cheias de tesouro. O tamanho mostra a idade: comece pequeno."]
+			dependencies: ["1436765D2BAA4420"]
+			tasks: [
+				{
+					type: "advancement"
+					advancement: "technomedieval:qualquer_dragao"
+					criterion: ""
+					title: "Vencer um dragão de qualquer tipo"
+					id: "304EFCA1AE820EC9"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 200
+					id: "672AB4648BC83B02"
+				}
+				{
+					type: "command"
+					title: "5 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 5"
+					elevate_perms: true
+					silent: true
+					id: "34695A02942C98F3"
+				}
+			]
+		}
+		{
+			id: "182F857648C545BE"
+			title: "Osso de dragão"
+			x: 7.0d
+			y: 1.5d
+			description: ["O osso faz armas que passam do diamante. Banhada em sangue, a espada ganha o elemento do dragão."]
+			dependencies: ["22A4C1BC96EE62BF"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "iceandfire:dragonbone_sword"
+					}
+					id: "56251D0EEE05D896"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 200
+					id: "251A364E661CEC9D"
+				}
+				{
+					type: "command"
+					title: "5 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 5"
+					elevate_perms: true
+					silent: true
+					id: "594D664934394B69"
+				}
+			]
+		}
+		{
+			id: "12990B56F4F917CC"
+			title: "Escamas"
+			x: 7.0d
+			y: 3.0d
+			description: ["Cada cor de escama faz uma armadura. Ela protege do sopro."]
+			dependencies: ["22A4C1BC96EE62BF"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "iceandfire:dragonscales_red"
+								}
+								{
+									Count: 1b
+									id: "iceandfire:dragonscales_green"
+								}
+								{
+									Count: 1b
+									id: "iceandfire:dragonscales_bronze"
+								}
+								{
+									Count: 1b
+									id: "iceandfire:dragonscales_gray"
+								}
+								{
+									Count: 1b
+									id: "iceandfire:dragonscales_blue"
+								}
+								{
+									Count: 1b
+									id: "iceandfire:dragonscales_white"
+								}
+								{
+									Count: 1b
+									id: "iceandfire:dragonscales_sapphire"
+								}
+								{
+									Count: 1b
+									id: "iceandfire:dragonscales_silver"
+								}
+								{
+									Count: 1b
+									id: "iceandfire:dragonscales_electric"
+								}
+								{
+									Count: 1b
+									id: "iceandfire:dragonscales_amythest"
+								}
+								{
+									Count: 1b
+									id: "iceandfire:dragonscales_copper"
+								}
+								{
+									Count: 1b
+									id: "iceandfire:dragonscales_black"
+								}
+							]
+						}
+					}
+					count: 16L
+					title: "Ter 16 escamas de dragão de qualquer cor"
+					id: "6A14ACBAABDCC6A4"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 200
+					id: "5EF4AC3F5D19D1A6"
+				}
+				{
+					type: "command"
+					title: "5 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 5"
+					elevate_perms: true
+					silent: true
+					id: "70591730725D8299"
+				}
+			]
+		}
+		{
+			id: "39217CF04125F224"
+			title: "O ovo"
+			x: 7.0d
+			y: 0.0d
+			description: ["Só fêmeas adultas guardam ovos. O de fogo choca no fogo, o de gelo na água e o de raio na chuva."]
+			dependencies: ["22A4C1BC96EE62BF"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "iceandfire:dragonegg_red"
+								}
+								{
+									Count: 1b
+									id: "iceandfire:dragonegg_green"
+								}
+								{
+									Count: 1b
+									id: "iceandfire:dragonegg_bronze"
+								}
+								{
+									Count: 1b
+									id: "iceandfire:dragonegg_gray"
+								}
+								{
+									Count: 1b
+									id: "iceandfire:dragonegg_blue"
+								}
+								{
+									Count: 1b
+									id: "iceandfire:dragonegg_white"
+								}
+								{
+									Count: 1b
+									id: "iceandfire:dragonegg_sapphire"
+								}
+								{
+									Count: 1b
+									id: "iceandfire:dragonegg_silver"
+								}
+								{
+									Count: 1b
+									id: "iceandfire:dragonegg_electric"
+								}
+								{
+									Count: 1b
+									id: "iceandfire:dragonegg_amythest"
+								}
+								{
+									Count: 1b
+									id: "iceandfire:dragonegg_copper"
+								}
+								{
+									Count: 1b
+									id: "iceandfire:dragonegg_black"
+								}
+							]
+						}
+					}
+					title: "Ter um ovo de dragão de qualquer cor"
+					id: "3500A5A99B388F6C"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 200
+					id: "2F50E51329077E8D"
+				}
+				{
+					type: "command"
+					title: "5 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 5"
+					elevate_perms: true
+					silent: true
+					id: "68B9F1D51D79EC14"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "iceandfire:dragon_meal"
+					}
+					count: 8
+					id: "23A6327F765D711E"
+				}
+			]
+		}
+		{
+			id: "13CF8D8147B83BD2"
+			title: "Criar o dragão"
+			x: 8.75d
+			y: 0.0d
+			description: ["A ração faz crescer mais rápido. A flauta chama de volta, e o chifre guarda o dragão para viagem."]
+			dependencies: ["39217CF04125F224"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "iceandfire:dragon_meal"
+					}
+					count: 16L
+					id: "69F2FB120C550BCD"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "iceandfire:dragon_flute"
+					}
+					id: "66C9F35F9FE4AC4A"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "iceandfire:dragon_horn"
+					}
+					id: "5C3E202A0118711C"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 200
+					id: "1E3B0B8B6CCA12E8"
+				}
+				{
+					type: "command"
+					title: "5 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 5"
+					elevate_perms: true
+					silent: true
+					id: "387CB055731E229A"
+				}
+			]
+		}
+		{
+			id: "38BC6EF8F5D2E367"
+			title: "Cavaleiro de dragão"
+			x: 10.5d
+			y: 0.0d
+			description: ["A partir do terceiro estágio, ele aceita montaria. O cajado dá as ordens."]
+			dependencies: ["13CF8D8147B83BD2"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "iceandfire:dragon_stick"
+					}
+					id: "756219CB04662F96"
+				}
+				{
+					type: "checkmark"
+					title: "Montei no meu dragão"
+					id: "55FF8E402E1AFCC5"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 300
+					id: "13CDF6276771061E"
+				}
+				{
+					type: "command"
+					title: "10 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 10"
+					elevate_perms: true
+					silent: true
+					id: "6123C6875AC96718"
+				}
+			]
+		}
+		{
+			id: "4FC0C3725D57F5CB"
+			title: "A hidra"
+			x: 7.0d
+			y: 4.5d
+			description: ["Vive nos pântanos. Cabeça cortada volta a crescer se não for queimada."]
+			dependencies: ["22A4C1BC96EE62BF"]
+			tasks: [
+				{
+					type: "kill"
+					entity: "iceandfire:hydra"
+					value: 1L
+					id: "6337C39FCEDDC408"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 300
+					id: "3791B5671619F355"
+				}
+				{
+					type: "command"
+					title: "10 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 10"
+					elevate_perms: true
+					silent: true
+					id: "249FD707DD84A6C3"
+				}
+			]
+		}
+		{
+			id: "615E27B39080B681"
+			title: "Forja de dragão"
+			x: 10.5d
+			y: 1.5d
+			description: ["Tijolos feitos de escama, um coração no núcleo e o sopro do seu dragão como fogo."]
+			dependencies: [
+				"12990B56F4F917CC"
+				"13CF8D8147B83BD2"
+			]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "iceandfire:dragonforge_fire_core_disabled"
+								}
+								{
+									Count: 1b
+									id: "iceandfire:dragonforge_ice_core_disabled"
+								}
+								{
+									Count: 1b
+									id: "iceandfire:dragonforge_lightning_core_disabled"
+								}
+							]
+						}
+					}
+					title: "Ter o núcleo de uma forja de dragão, de qualquer elemento"
+					id: "1FC1FEA8BB63112A"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 300
+					id: "19E1B1217DFC08ED"
+				}
+				{
+					type: "command"
+					title: "10 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 10"
+					elevate_perms: true
+					silent: true
+					id: "761D67BFA9939D2A"
+				}
+			]
+		}
+		{
+			id: "20EA716AFDF1B6DC"
+			title: "Aço de dragão"
+			x: 12.25d
+			y: 1.5d
+			shape: "gear"
+			size: 1.5d
+			description: ["Ferro e sangue de dragão na forja acesa. É um dos melhores metais do mundo."]
+			dependencies: ["615E27B39080B681"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "iceandfire:dragonsteel_fire_ingot"
+								}
+								{
+									Count: 1b
+									id: "iceandfire:dragonsteel_ice_ingot"
+								}
+								{
+									Count: 1b
+									id: "iceandfire:dragonsteel_lightning_ingot"
+								}
+							]
+						}
+					}
+					title: "Ter um lingote de aço de dragão"
+					id: "31C1C44E5FC45F58"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 500
+					id: "57DFC8DD63E59047"
+				}
+				{
+					type: "command"
+					title: "25 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 25"
+					elevate_perms: true
+					silent: true
+					id: "12C0D18A84F993E8"
+				}
+			]
+		}
+	]
+	images: [ ]
+	quest_links: [ ]
+}

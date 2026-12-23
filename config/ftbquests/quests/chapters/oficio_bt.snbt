@@ -1,0 +1,620 @@
+{
+	id: "41883D2B545990F5"
+	group: "7F32AF048D19B0E3"
+	order_index: 4
+	filename: "oficio_bt"
+	title: "Botania"
+	icon: "botania:lexicon"
+	subtitle: ["Magia feita com flores. Não usa energia elétrica, só mana."]
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			id: "76197DFA8FD141DA"
+			title: "Lexica Botania"
+			x: 0.0d
+			y: 0.0d
+			description: ["O livro explica cada flor e cada bloco. Leia a página antes de montar."]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:lexicon"
+					}
+					id: "1D3A1C0068ABD38C"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 50
+					id: "61137ADA1B915765"
+				}
+			]
+		}
+		{
+			id: "1EB487C125665E3B"
+			title: "Boticário de pétalas"
+			x: 1.75d
+			y: 0.0d
+			description: ["Encha de água, jogue as pétalas e termine com uma semente. Assim nascem as flores mágicas."]
+			dependencies: ["76197DFA8FD141DA"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:apothecary_default"
+					}
+					id: "11B778C6B118DAFB"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 50
+					id: "4D7111FC4201886A"
+				}
+			]
+		}
+		{
+			id: "70F93574FA541EA3"
+			title: "Margarida Pura"
+			x: 3.5d
+			y: 0.0d
+			description: ["Ela transforma pedra e madeira ao redor em pedra viva e madeira viva."]
+			dependencies: ["1EB487C125665E3B"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:pure_daisy"
+					}
+					id: "4CBA86C0743A2AD6"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:livingrock"
+					}
+					count: 16L
+					id: "7643620DFE7F187F"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:livingwood_log"
+					}
+					count: 8L
+					id: "487B96B11FAED540"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 50
+					id: "4B88778B7890C50B"
+				}
+			]
+		}
+		{
+			id: "1D664308C92B3955"
+			title: "Mana"
+			x: 5.25d
+			y: 0.0d
+			description: ["A flor produz, o espalhador atira e a piscina guarda. Use a varinha da floresta para mirar."]
+			dependencies: ["70F93574FA541EA3"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:twig_wand"
+					}
+					id: "5FB79F5140B96EF0"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:mana_spreader"
+					}
+					id: "3B37F44683059B35"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:mana_pool"
+					}
+					id: "3AC4B0651C90D9B6"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 100
+					id: "7D3D2F382B7FFDAA"
+				}
+				{
+					type: "command"
+					title: "2 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 2"
+					elevate_perms: true
+					silent: true
+					id: "65E4CFC4AB537425"
+				}
+			]
+		}
+		{
+			id: "1E158D9FC28F5EBF"
+			title: "Flores que geram"
+			x: 7.0d
+			y: 0.0d
+			description: ["A endoflama queima carvão. Existem outras, cada uma com um alimento diferente."]
+			dependencies: ["1D664308C92B3955"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:endoflame"
+					}
+					count: 4L
+					id: "6E649B0E0DDA33AF"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 100
+					id: "2BE4C5E81FB8968B"
+				}
+				{
+					type: "command"
+					title: "2 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 2"
+					elevate_perms: true
+					silent: true
+					id: "1A14D83B07144A11"
+				}
+			]
+		}
+		{
+			id: "10BFAB437D7D6B21"
+			title: "Aço de mana"
+			x: 7.0d
+			y: 1.5d
+			description: ["Jogue ferro na piscina cheia. Diamante e pérola também se transformam."]
+			dependencies: ["1D664308C92B3955"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:manasteel_ingot"
+					}
+					count: 8L
+					id: "57B34D6DA2E18EDB"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:mana_pearl"
+					}
+					id: "7FDAB802F53488D7"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:mana_diamond"
+					}
+					id: "10F3E5C0D69159A3"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 100
+					id: "10CB74BFC075BD02"
+				}
+				{
+					type: "command"
+					title: "2 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 2"
+					elevate_perms: true
+					silent: true
+					id: "20C2F86C2C09D8AF"
+				}
+			]
+		}
+		{
+			id: "2423CFB4ED739859"
+			title: "Altar rúnico"
+			x: 8.75d
+			y: 1.5d
+			description: ["As runas pedem ingredientes e mana, e uma pedra viva no final."]
+			dependencies: ["10BFAB437D7D6B21"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:runic_altar"
+					}
+					id: "1B070411C7029177"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:rune_water"
+					}
+					id: "51F2B7C029319936"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:rune_fire"
+					}
+					id: "53A2AD8A4ED1335A"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:rune_earth"
+					}
+					id: "18A5E3389EF7017F"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:rune_air"
+					}
+					id: "2B2EFE193E458975"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 200
+					id: "3522EAFC4786B97B"
+				}
+				{
+					type: "command"
+					title: "5 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 5"
+					elevate_perms: true
+					silent: true
+					id: "4807E3ECD6238F10"
+				}
+			]
+		}
+		{
+			id: "149D78CC5B46EFDB"
+			title: "Mana no bolso"
+			x: 8.75d
+			y: 3.0d
+			description: ["A tabuleta carrega mana para as ferramentas e os anéis."]
+			dependencies: ["10BFAB437D7D6B21"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:mana_tablet"
+					}
+					id: "676648D7847A3CA9"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 100
+					id: "10783AE0CC0CA43D"
+				}
+				{
+					type: "command"
+					title: "2 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 2"
+					elevate_perms: true
+					silent: true
+					id: "24510132290244B1"
+				}
+			]
+		}
+		{
+			id: "5DD90A84A60C61A6"
+			title: "Faíscas"
+			x: 8.75d
+			y: 0.0d
+			description: ["Uma faísca sobre cada piscina passa mana depressa entre elas."]
+			dependencies: ["10BFAB437D7D6B21"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:spark"
+					}
+					count: 4L
+					id: "1983662A3790832E"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 100
+					id: "3AC6CCD6562F6F3C"
+				}
+				{
+					type: "command"
+					title: "2 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 2"
+					elevate_perms: true
+					silent: true
+					id: "3A90EE124F8DFF19"
+				}
+			]
+		}
+		{
+			id: "3FFD7134CADCD13B"
+			title: "Encantador de mana"
+			x: 10.5d
+			y: 1.5d
+			description: ["Uma estrutura que copia encantamentos dos livros para o item, sem usar experiência. Bata com a varinha no bloco de lápis do centro para ativar."]
+			dependencies: ["2423CFB4ED739859"]
+			tasks: [
+				{
+					type: "advancement"
+					advancement: "botania:main/enchanter_make"
+					criterion: ""
+					title: "Montar o encantador"
+					id: "1FA67411E03652B0"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 200
+					id: "63DA0CC34D5B7B7E"
+				}
+				{
+					type: "command"
+					title: "5 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 5"
+					elevate_perms: true
+					silent: true
+					id: "43C6C6ACC10C6610"
+				}
+			]
+		}
+		{
+			id: "302B997105962EA8"
+			title: "Aço de terra"
+			x: 10.5d
+			y: 0.0d
+			description: ["A placa de aglomeração junta aço, pérola e diamante de mana numa liga só. Custa meia piscina de mana."]
+			dependencies: [
+				"2423CFB4ED739859"
+				"5DD90A84A60C61A6"
+			]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:terra_plate"
+					}
+					id: "59D274258B9C4C56"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:terrasteel_ingot"
+					}
+					id: "1CF75DB56BBA9EB7"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 200
+					id: "4835F1230B1F796B"
+				}
+				{
+					type: "command"
+					title: "5 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 5"
+					elevate_perms: true
+					silent: true
+					id: "34CF90B91FDD08B7"
+				}
+			]
+		}
+		{
+			id: "1C4743CF7AA2150E"
+			title: "Portal de Alfheim"
+			x: 12.25d
+			y: 0.0d
+			description: ["Uma moldura de madeira viva com o núcleo embaixo e dois pilares da natureza sobre piscinas cheias."]
+			dependencies: ["302B997105962EA8"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:alfheim_portal"
+					}
+					id: "1A4DC69203D6461C"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:natura_pylon"
+					}
+					count: 2L
+					id: "71857A2F17F35151"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 300
+					id: "656E756EB079FECF"
+				}
+				{
+					type: "command"
+					title: "10 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 10"
+					elevate_perms: true
+					silent: true
+					id: "6CFB7F367DB24F87"
+				}
+			]
+		}
+		{
+			id: "5CE70C8A6F3A32BC"
+			title: "Troca com os elfos"
+			x: 14.0d
+			y: 0.0d
+			description: ["Jogue itens no portal e os elfos devolvem os deles."]
+			dependencies: ["1C4743CF7AA2150E"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:elementium_ingot"
+					}
+					count: 8L
+					id: "4F82880BA852D796"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:pixie_dust"
+					}
+					id: "4F79C66897ADD258"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 300
+					id: "5FDFEA0DD89D520C"
+				}
+				{
+					type: "command"
+					title: "10 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 10"
+					elevate_perms: true
+					silent: true
+					id: "490BBEDE3325031F"
+				}
+			]
+		}
+		{
+			id: "613324CCBE5B321D"
+			title: "Guardião de Gaia"
+			x: 15.75d
+			y: 0.0d
+			shape: "gear"
+			size: 1.5d
+			description: ["O ritual pede um sinalizador, quatro pilares de Gaia e um lingote de aço de terra. Quem sai da arena é puxado de volta."]
+			dependencies: ["5CE70C8A6F3A32BC"]
+			tasks: [
+				{
+					type: "kill"
+					entity: "botania:doppleganger"
+					value: 1L
+					id: "134E5D462BF0CD5D"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:life_essence"
+					}
+					id: "3F546D4D243CCD4A"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 500
+					id: "143AE09A13A3DB19"
+				}
+				{
+					type: "command"
+					title: "25 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 25"
+					elevate_perms: true
+					silent: true
+					id: "647CF768D7D6DD59"
+				}
+			]
+		}
+		{
+			id: "7E1AD7C45B45876B"
+			title: "Tiara de voo"
+			x: 17.5d
+			y: 0.0d
+			shape: "gear"
+			size: 1.5d
+			description: ["Asas alimentadas por mana. O voo tem duração limitada e recarrega no chão."]
+			dependencies: ["613324CCBE5B321D"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:flight_tiara"
+					}
+					id: "1DE63F7BB4FE8CBF"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 500
+					id: "4A7943EA24A36797"
+				}
+				{
+					type: "command"
+					title: "25 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 25"
+					elevate_perms: true
+					silent: true
+					id: "16F2CE59EA88F586"
+				}
+			]
+		}
+	]
+	images: [ ]
+	quest_links: [ ]
+}

@@ -1,5 +1,5 @@
 {
-	id: "ABD5EE5B5E45F8D9"
+	id: "2BD5EE5B5E45F8D9"
 	group: "55C82B9A3EDB4B2D"
 	order_index: 0
 	filename: "arco1"
@@ -56,12 +56,12 @@
 					elevate_perms: true
 					silent: true
 					exclude_from_claim_all: false
-					id: "FFCBB83FE990DABB"
+					id: "7FCBB83FE990DABB"
 				}
 			]
 		}
 		{
-			id: "8711F66E8DD94BD6"
+			id: "1711F66E8DD94BD6"
 			title: "Aprendiz de mago"
 			icon: "minecraft:book"
 			x: -3.0d
@@ -85,7 +85,7 @@
 					elevate_perms: true
 					silent: true
 					exclude_from_claim_all: false
-					id: "99B9BFF8E543231D"
+					id: "19B9BFF8E543231D"
 				}
 			]
 		}
@@ -114,12 +114,12 @@
 					elevate_perms: true
 					silent: true
 					exclude_from_claim_all: false
-					id: "DC5E99D2AC8B1DCD"
+					id: "5C5E99D2AC8B1DCD"
 				}
 			]
 		}
 		{
-			id: "A6DD70ACB68264E7"
+			id: "26DD70ACB68264E7"
 			title: "Escudeiro"
 			icon: "minecraft:shield"
 			x: -3.0d
@@ -131,7 +131,7 @@
 				{
 					type: "checkmark"
 					title: "Esta é a minha origem"
-					id: "D944BB3A30FE1609"
+					id: "5944BB3A30FE1609"
 				}
 			]
 			rewards: [
@@ -143,7 +143,7 @@
 					elevate_perms: true
 					silent: true
 					exclude_from_claim_all: false
-					id: "924626C5CE4DCE12"
+					id: "124626C5CE4DCE12"
 				}
 			]
 		}
@@ -172,7 +172,7 @@
 					elevate_perms: true
 					silent: true
 					exclude_from_claim_all: false
-					id: "ABC4B148E10C9428"
+					id: "2BC4B148E10C9428"
 				}
 			]
 		}
@@ -189,7 +189,7 @@
 				{
 					type: "checkmark"
 					title: "Esta é a minha origem"
-					id: "DF306DF8C0281BD5"
+					id: "5F306DF8C0281BD5"
 				}
 			]
 			rewards: [
@@ -213,9 +213,9 @@
 			description: ["Uma mesa de trabalho, ferramentas de pedra e uma cama."]
 			dependencies: [
 				"19A92B08AC8E4271"
-				"8711F66E8DD94BD6"
+				"1711F66E8DD94BD6"
 				"323D7B083FD7EB7B"
-				"A6DD70ACB68264E7"
+				"26DD70ACB68264E7"
 				"10B84AE554D1B19A"
 				"56FD67A6DF40F500"
 			]
@@ -229,7 +229,7 @@
 						Count: 1b
 						id: "minecraft:crafting_table"
 					}
-					id: "F799AEAE0209D447"
+					id: "7799AEAE0209D447"
 				}
 				{
 					type: "item"
@@ -245,7 +245,7 @@
 						Count: 1b
 						id: "minecraft:stone_axe"
 					}
-					id: "B8A2B07ED7041DA0"
+					id: "38A2B07ED7041DA0"
 				}
 				{
 					type: "item"
@@ -278,7 +278,7 @@
 			]
 		}
 		{
-			id: "D0E177164D700903"
+			id: "50E177164D700903"
 			title: "Primeira caçada"
 			x: 1.5d
 			y: 0.0d
@@ -334,17 +334,17 @@
 				{
 					type: "xp"
 					xp: 50
-					id: "84DB922DE5B78336"
+					id: "14DB922DE5B78336"
 				}
 			]
 		}
 		{
-			id: "A05B0C9DAFF5946E"
+			id: "205B0C9DAFF5946E"
 			title: "Um lugar seguro"
 			x: 3.0d
 			y: 0.0d
 			description: ["Monte uma base: fornalha, baú e o terreno reivindicado."]
-			dependencies: ["D0E177164D700903"]
+			dependencies: ["50E177164D700903"]
 			hide_details_until_startable: true
 			hide_until_deps_visible: true
 			tasks: [
@@ -354,7 +354,7 @@
 						Count: 1b
 						id: "minecraft:furnace"
 					}
-					id: "FB550D365737C424"
+					id: "7B550D365737C424"
 				}
 				{
 					type: "item"
@@ -362,7 +362,7 @@
 						Count: 1b
 						id: "minecraft:chest"
 					}
-					id: "DCE7BD40875D0712"
+					id: "5CE7BD40875D0712"
 				}
 				{
 					type: "checkmark"
@@ -383,7 +383,7 @@
 					command: "/scoreboard players add {p} aureos 10"
 					elevate_perms: true
 					silent: true
-					id: "8BCD631479D69E1E"
+					id: "1BCD631479D69E1E"
 				}
 			]
 		}
@@ -393,7 +393,7 @@
 			x: 4.5d
 			y: 0.0d
 			description: ["Faça uma mochila (Sophisticated Backpacks)."]
-			dependencies: ["A05B0C9DAFF5946E"]
+			dependencies: ["205B0C9DAFF5946E"]
 			hide_details_until_startable: true
 			hide_until_deps_visible: true
 			tasks: [
@@ -432,14 +432,14 @@
 						}
 					}
 					title: "Qualquer mochila"
-					id: "C34CAD41E4913EB4"
+					id: "434CAD41E4913EB4"
 				}
 			]
 			rewards: [
 				{
 					type: "xp"
 					xp: 50
-					id: "BB5174DDC1E3393C"
+					id: "3B5174DDC1E3393C"
 				}
 				{
 					type: "command"
@@ -448,7 +448,7 @@
 					command: "/scoreboard players add {p} aureos 10"
 					elevate_perms: true
 					silent: true
-					id: "BE5D1979A4B48711"
+					id: "3E5D1979A4B48711"
 				}
 			]
 		}
@@ -468,7 +468,7 @@
 						Count: 1b
 						id: "minecraft:iron_helmet"
 					}
-					id: "C3AA839A4D459811"
+					id: "43AA839A4D459811"
 				}
 				{
 					type: "item"
@@ -476,7 +476,7 @@
 						Count: 1b
 						id: "minecraft:iron_chestplate"
 					}
-					id: "DCC284A6487571FC"
+					id: "5CC284A6487571FC"
 				}
 				{
 					type: "item"
@@ -484,7 +484,7 @@
 						Count: 1b
 						id: "minecraft:iron_leggings"
 					}
-					id: "DC8C9FEBC87690ED"
+					id: "5C8C9FEBC87690ED"
 				}
 				{
 					type: "item"
@@ -492,7 +492,7 @@
 						Count: 1b
 						id: "minecraft:iron_boots"
 					}
-					id: "FF4D973F74828ADC"
+					id: "7F4D973F74828ADC"
 				}
 				{
 					type: "item"
@@ -525,7 +525,7 @@
 						}
 					}
 					title: "Uma arma de ferro ou um livro de feitiços"
-					id: "C3B70B5CC6391B0A"
+					id: "43B70B5CC6391B0A"
 				}
 			]
 			rewards: [
@@ -550,12 +550,12 @@
 					command: "/scoreboard players add {p} pontos_hab 1"
 					elevate_perms: true
 					silent: true
-					id: "C97A7C37E0855510"
+					id: "497A7C37E0855510"
 				}
 			]
 		}
 		{
-			id: "FF1846F85FFEA4F4"
+			id: "7F1846F85FFEA4F4"
 			title: "Uma vila do reino"
 			x: 1.5d
 			y: 3.0d
@@ -578,7 +578,7 @@
 				{
 					type: "xp"
 					xp: 100
-					id: "BDFC9BA183231F17"
+					id: "3DFC9BA183231F17"
 				}
 				{
 					type: "command"
@@ -597,7 +597,7 @@
 			x: 3.0d
 			y: 3.0d
 			description: ["Encontre ou faça uma waystone."]
-			dependencies: ["FF1846F85FFEA4F4"]
+			dependencies: ["7F1846F85FFEA4F4"]
 			hide_details_until_startable: true
 			hide_until_deps_visible: true
 			tasks: [
@@ -624,14 +624,14 @@
 						}
 					}
 					title: "Uma waystone"
-					id: "F47D11E5CB83B3AF"
+					id: "747D11E5CB83B3AF"
 				}
 			]
 			rewards: [
 				{
 					type: "xp"
 					xp: 100
-					id: "D4A56343BE1A1E15"
+					id: "54A56343BE1A1E15"
 				}
 				{
 					type: "command"
@@ -640,12 +640,12 @@
 					command: "/scoreboard players add {p} aureos 15"
 					elevate_perms: true
 					silent: true
-					id: "EDFE3CC6D12C4360"
+					id: "6DFE3CC6D12C4360"
 				}
 			]
 		}
 		{
-			id: "9F6C1FDC92EDF2AE"
+			id: "1F6C1FDC92EDF2AE"
 			title: "O seu ofício"
 			x: 4.5d
 			y: 3.0d
@@ -685,7 +685,7 @@
 						}
 					}
 					title: "O primeiro passo num mod grande"
-					id: "C13F9F3A0B20DE5A"
+					id: "413F9F3A0B20DE5A"
 				}
 			]
 			rewards: [
@@ -701,7 +701,7 @@
 					command: "/scoreboard players add {p} aureos 15"
 					elevate_perms: true
 					silent: true
-					id: "BE65EC98D690B4D5"
+					id: "3E65EC98D690B4D5"
 				}
 				{
 					type: "command"
@@ -710,7 +710,7 @@
 					command: "/scoreboard players add {p} pontos_hab 1"
 					elevate_perms: true
 					silent: true
-					id: "B990A9F6EF0627E4"
+					id: "3990A9F6EF0627E4"
 				}
 			]
 		}
@@ -720,7 +720,7 @@
 			x: 6.0d
 			y: 3.0d
 			description: ["Minere um diamante."]
-			dependencies: ["9F6C1FDC92EDF2AE"]
+			dependencies: ["1F6C1FDC92EDF2AE"]
 			hide_details_until_startable: true
 			hide_until_deps_visible: true
 			tasks: [
@@ -730,7 +730,7 @@
 						Count: 1b
 						id: "minecraft:diamond"
 					}
-					id: "F2A7AEA367109530"
+					id: "72A7AEA367109530"
 				}
 			]
 			rewards: [
@@ -746,7 +746,7 @@
 					command: "/scoreboard players add {p} aureos 15"
 					elevate_perms: true
 					silent: true
-					id: "F6B2384B59661415"
+					id: "76B2384B59661415"
 				}
 			]
 		}
@@ -766,14 +766,14 @@
 						Count: 1b
 						id: "iceandfire:silver_ingot"
 					}
-					id: "F16AD3CA4882C276"
+					id: "716AD3CA4882C276"
 				}
 			]
 			rewards: [
 				{
 					type: "xp"
 					xp: 150
-					id: "DABEC2EC520DDDA9"
+					id: "5ABEC2EC520DDDA9"
 				}
 				{
 					type: "command"
@@ -818,14 +818,14 @@
 					advancement: "minecraft:story/enchant_item"
 					criterion: ""
 					title: "Encante um item"
-					id: "C7FA0C74C92A3FDF"
+					id: "47FA0C74C92A3FDF"
 				}
 			]
 			rewards: [
 				{
 					type: "xp"
 					xp: 150
-					id: "BAB5F1C5E6BC9460"
+					id: "3AB5F1C5E6BC9460"
 				}
 				{
 					type: "command"
@@ -839,7 +839,7 @@
 			]
 		}
 		{
-			id: "FCBFC7300C6005C5"
+			id: "7CBFC7300C6005C5"
 			title: "Aprofundar o ofício"
 			x: 3.0d
 			y: 6.0d
@@ -887,14 +887,14 @@
 						}
 					}
 					title: "Um avanço num mod grande"
-					id: "CAF23B9DC842A137"
+					id: "4AF23B9DC842A137"
 				}
 			]
 			rewards: [
 				{
 					type: "xp"
 					xp: 150
-					id: "9B90BFF7E70BACF8"
+					id: "1B90BFF7E70BACF8"
 				}
 				{
 					type: "command"
@@ -903,7 +903,7 @@
 					command: "/scoreboard players add {p} aureos 20"
 					elevate_perms: true
 					silent: true
-					id: "A20890B23A8D1AAC"
+					id: "220890B23A8D1AAC"
 				}
 				{
 					type: "command"
@@ -927,7 +927,7 @@
 				"ou armadura de mago (Iron's Spells)."
 				"&7O peitoral basta."
 			]
-			dependencies: ["FCBFC7300C6005C5"]
+			dependencies: ["7CBFC7300C6005C5"]
 			hide_details_until_startable: true
 			hide_until_deps_visible: true
 			tasks: [
@@ -1029,7 +1029,7 @@
 				{
 					type: "xp"
 					xp: 150
-					id: "A370280F3106D61A"
+					id: "2370280F3106D61A"
 				}
 				{
 					type: "command"
@@ -1047,12 +1047,12 @@
 					command: "/scoreboard players add {p} pontos_hab 1"
 					elevate_perms: true
 					silent: true
-					id: "A04F5B23E005CDC3"
+					id: "204F5B23E005CDC3"
 				}
 			]
 		}
 		{
-			id: "AE9206D9EA5B18BF"
+			id: "2E9206D9EA5B18BF"
 			title: "Arma digna"
 			x: 6.0d
 			y: 6.0d
@@ -1446,7 +1446,7 @@
 				{
 					type: "xp"
 					xp: 150
-					id: "873F5312C685DAD4"
+					id: "173F5312C685DAD4"
 				}
 				{
 					type: "command"
@@ -1460,12 +1460,12 @@
 			]
 		}
 		{
-			id: "8E9B0BAAB3312C9D"
+			id: "1E9B0BAAB3312C9D"
 			title: "O crepúsculo"
 			x: 0.0d
 			y: 9.0d
 			description: ["Abra um portal e entre na Twilight Forest."]
-			dependencies: ["AE9206D9EA5B18BF"]
+			dependencies: ["2E9206D9EA5B18BF"]
 			hide_details_until_startable: true
 			hide_until_deps_visible: true
 			tasks: [
@@ -1473,14 +1473,14 @@
 					type: "dimension"
 					dimension: "twilightforest:twilight_forest"
 					title: "Entre na Twilight Forest"
-					id: "939CB846656B883E"
+					id: "139CB846656B883E"
 				}
 			]
 			rewards: [
 				{
 					type: "xp"
 					xp: 200
-					id: "C787555E2D8A44A1"
+					id: "4787555E2D8A44A1"
 				}
 				{
 					type: "command"
@@ -1501,7 +1501,7 @@
 			y: 10.5d
 			shape: "circle"
 			description: ["Vença a Naga (Twilight Forest)."]
-			dependencies: ["8E9B0BAAB3312C9D"]
+			dependencies: ["1E9B0BAAB3312C9D"]
 			hide_details_until_startable: true
 			hide_until_deps_visible: true
 			tasks: [
@@ -1514,14 +1514,14 @@
 			]
 		}
 		{
-			id: "8597C42BB57AE47D"
+			id: "1597C42BB57AE47D"
 			title: "O Ferrous Wroughtnaut"
 			icon: "mowziesmobs:wrought_axe"
 			x: 2.25d
 			y: 10.5d
 			shape: "circle"
 			description: ["Vença o Ferrous Wroughtnaut (Mowzie's Mobs)."]
-			dependencies: ["8E9B0BAAB3312C9D"]
+			dependencies: ["1E9B0BAAB3312C9D"]
 			hide_details_until_startable: true
 			hide_until_deps_visible: true
 			tasks: [
@@ -1541,7 +1541,7 @@
 			description: ["Vença &lum&r destes: a Naga ou o Ferrous Wroughtnaut."]
 			dependencies: [
 				"150F309B59AF72FF"
-				"8597C42BB57AE47D"
+				"1597C42BB57AE47D"
 			]
 			dependency_requirement: "one_completed"
 			hide_details_until_startable: true
@@ -1550,14 +1550,14 @@
 				{
 					type: "checkmark"
 					title: "Uma das duas lutas vencida"
-					id: "B4C0A86A78ED0280"
+					id: "34C0A86A78ED0280"
 				}
 			]
 			rewards: [
 				{
 					type: "xp"
 					xp: 300
-					id: "EB5A25E13CB990FB"
+					id: "6B5A25E13CB990FB"
 				}
 				{
 					type: "command"
@@ -1589,7 +1589,7 @@
 			]
 		}
 		{
-			id: "91F86BC17C66CCEF"
+			id: "11F86BC17C66CCEF"
 			title: "Cozinha de campanha"
 			x: 3.0d
 			y: 9.0d
@@ -1604,7 +1604,7 @@
 						Count: 1b
 						id: "farmersdelight:cooking_pot"
 					}
-					id: "ABDB6F4B2D44E9A3"
+					id: "2BDB6F4B2D44E9A3"
 				}
 				{
 					type: "item"
@@ -1612,7 +1612,7 @@
 						Count: 1b
 						id: "farmersdelight:cutting_board"
 					}
-					id: "AC88A26AC8F311B6"
+					id: "2C88A26AC8F311B6"
 				}
 				{
 					type: "item"
@@ -1681,14 +1681,14 @@
 						}
 					}
 					title: "Uma refeição"
-					id: "9D6F116800A32E60"
+					id: "1D6F116800A32E60"
 				}
 			]
 			rewards: [
 				{
 					type: "xp"
 					xp: 200
-					id: "BC42D9F0CC5C1BF7"
+					id: "3C42D9F0CC5C1BF7"
 				}
 				{
 					type: "command"
@@ -1702,7 +1702,7 @@
 			]
 		}
 		{
-			id: "D581B6D434E47E65"
+			id: "5581B6D434E47E65"
 			title: "Suprimentos de guerra"
 			x: 4.5d
 			y: 9.0d
@@ -1710,7 +1710,7 @@
 				"Alambique e poções de cura ou de regeneração."
 				"&7(O feitiço de cura do Iron's ainda não conta: falta um jeito de detectar.)"
 			]
-			dependencies: ["91F86BC17C66CCEF"]
+			dependencies: ["11F86BC17C66CCEF"]
 			hide_details_until_startable: true
 			hide_until_deps_visible: true
 			tasks: [
@@ -1720,7 +1720,7 @@
 						Count: 1b
 						id: "minecraft:brewing_stand"
 					}
-					id: "B3C64519A8F6832D"
+					id: "33C64519A8F6832D"
 				}
 				{
 					type: "item"
@@ -1768,7 +1768,7 @@
 						}
 					}
 					title: "Poção de cura ou de regeneração"
-					id: "D607C6E2D23B7D66"
+					id: "5607C6E2D23B7D66"
 				}
 			]
 			rewards: [
@@ -1789,7 +1789,7 @@
 			]
 		}
 		{
-			id: "DB524B2D077A5B08"
+			id: "5B524B2D077A5B08"
 			title: "Vença o desafio no coliseu"
 			icon: "minecraft:netherite_sword"
 			x: 3.0d
@@ -1803,7 +1803,7 @@
 				""
 				"&7[FALTA FALA: convite do coliseu / texto da quest 20]"
 			]
-			dependencies: ["D581B6D434E47E65"]
+			dependencies: ["5581B6D434E47E65"]
 			hide_details_until_startable: true
 			hide_until_deps_visible: true
 			tasks: [
@@ -1818,7 +1818,7 @@
 				{
 					type: "xp"
 					xp: 1000
-					id: "9AC18045A78A5B50"
+					id: "1AC18045A78A5B50"
 				}
 				{
 					type: "command"
@@ -1853,7 +1853,7 @@
 				{
 					type: "checkmark"
 					title: "Começar a trilha"
-					id: "F562F08D76E0B9CF"
+					id: "7562F08D76E0B9CF"
 				}
 			]
 		}
@@ -1890,7 +1890,7 @@
 			]
 		}
 		{
-			id: "EC5C6D11A945053F"
+			id: "6C5C6D11A945053F"
 			title: "Escudo"
 			x: 12.0d
 			y: 0.0d
@@ -1903,7 +1903,7 @@
 						Count: 1b
 						id: "minecraft:shield"
 					}
-					id: "870CAE12B28698AE"
+					id: "170CAE12B28698AE"
 				}
 			]
 			rewards: [
@@ -1919,7 +1919,7 @@
 					command: "/scoreboard players add {p} aureos 5"
 					elevate_perms: true
 					silent: true
-					id: "9623FEF9E42CBBB7"
+					id: "1623FEF9E42CBBB7"
 				}
 			]
 		}
@@ -1929,7 +1929,7 @@
 			x: 13.5d
 			y: 0.0d
 			description: ["Uma arma e uma peça de armadura de diamante."]
-			dependencies: ["EC5C6D11A945053F"]
+			dependencies: ["6C5C6D11A945053F"]
 			tasks: [
 				{
 					type: "item"
@@ -1986,7 +1986,7 @@
 				{
 					type: "xp"
 					xp: 50
-					id: "FE824F0CD4C8AFF8"
+					id: "7E824F0CD4C8AFF8"
 				}
 				{
 					type: "command"
@@ -2000,7 +2000,7 @@
 			]
 		}
 		{
-			id: "B34D06EF9B94320B"
+			id: "334D06EF9B94320B"
 			title: "Encantar"
 			x: 15.0d
 			y: 0.0d
@@ -2036,17 +2036,17 @@
 					command: "/scoreboard players add {p} aureos 5"
 					elevate_perms: true
 					silent: true
-					id: "8046D5D5CCBBF2FC"
+					id: "1046D5D5CCBBF2FC"
 				}
 			]
 		}
 		{
-			id: "EBA8809F1E8A7B23"
+			id: "6BA8809F1E8A7B23"
 			title: "Bigorna"
 			x: 16.5d
 			y: 0.0d
 			description: ["Bigorna e um livro encantado para combinar no equipamento."]
-			dependencies: ["B34D06EF9B94320B"]
+			dependencies: ["334D06EF9B94320B"]
 			tasks: [
 				{
 					type: "item"
@@ -2054,7 +2054,7 @@
 						Count: 1b
 						id: "minecraft:anvil"
 					}
-					id: "8BE23CA8B0E97076"
+					id: "1BE23CA8B0E97076"
 				}
 				{
 					type: "item"
@@ -2088,7 +2088,7 @@
 			x: 18.0d
 			y: 0.0d
 			description: ["Uma espada de prata (Ice and Fire), boa contra mortos-vivos."]
-			dependencies: ["EBA8809F1E8A7B23"]
+			dependencies: ["6BA8809F1E8A7B23"]
 			tasks: [
 				{
 					type: "item"
@@ -2103,7 +2103,7 @@
 				{
 					type: "xp"
 					xp: 50
-					id: "BF16B7B4EF8374CC"
+					id: "3F16B7B4EF8374CC"
 				}
 				{
 					type: "command"
@@ -2112,12 +2112,12 @@
 					command: "/scoreboard players add {p} aureos 5"
 					elevate_perms: true
 					silent: true
-					id: "FBACD9FAADA7A429"
+					id: "7BACD9FAADA7A429"
 				}
 			]
 		}
 		{
-			id: "EAA7D5C8ADCF1B7C"
+			id: "6AA7D5C8ADCF1B7C"
 			title: "Arqueiro"
 			x: 19.5d
 			y: 0.0d
@@ -2143,7 +2143,7 @@
 						}
 					}
 					title: "Arco ou besta"
-					id: "AE6F352A67006214"
+					id: "2E6F352A67006214"
 				}
 				{
 					type: "advancement"
@@ -2176,7 +2176,7 @@
 			x: 21.0d
 			y: 0.0d
 			description: ["Forje uma arma do Epic Knights ou do Spartan Weaponry: cada tipo tem golpes próprios."]
-			dependencies: ["EAA7D5C8ADCF1B7C"]
+			dependencies: ["6AA7D5C8ADCF1B7C"]
 			tasks: [
 				{
 					type: "item"
@@ -2604,14 +2604,14 @@
 						}
 					}
 					title: "Uma arma de cavaleiro"
-					id: "90E576C77A129BF1"
+					id: "10E576C77A129BF1"
 				}
 			]
 			rewards: [
 				{
 					type: "xp"
 					xp: 50
-					id: "B98CF5E869E8AACE"
+					id: "398CF5E869E8AACE"
 				}
 				{
 					type: "command"
@@ -2625,915 +2625,11 @@
 			]
 		}
 		{
-			id: "407329CA60C89467"
-			title: "Trilha: Arcana (magia)"
-			icon: "irons_spellbooks:iron_spell_book"
-			x: 8.5d
-			y: 2.0d
-			shape: "pentagon"
-			size: 1.25d
-			description: ["Trilha opcional: guia por uma família de mods. Ajuda na linha principal, mas não é obrigatória."]
-			tasks: [
-				{
-					type: "checkmark"
-					title: "Começar a trilha"
-					id: "1C8B45724C0F3E2B"
-				}
-			]
-		}
-		{
-			id: "ACC766887D0255F4"
-			title: "Tinta e pergaminho"
-			x: 10.5d
-			y: 2.0d
-			description: ["Mesa de inscrição e um livro de feitiços (Iron's Spells 'n Spellbooks)."]
-			dependencies: ["407329CA60C89467"]
-			tasks: [
-				{
-					type: "item"
-					item: {
-						Count: 1b
-						id: "irons_spellbooks:inscription_table"
-					}
-					id: "19929C51E949FD84"
-				}
-				{
-					type: "item"
-					item: {
-						Count: 1b
-						id: "itemfilters:or"
-						tag: {
-							items: [
-								{
-									Count: 1b
-									id: "irons_spellbooks:copper_spell_book"
-								}
-								{
-									Count: 1b
-									id: "irons_spellbooks:iron_spell_book"
-								}
-								{
-									Count: 1b
-									id: "irons_spellbooks:gold_spell_book"
-								}
-							]
-						}
-					}
-					title: "Um livro de feitiços"
-					id: "809FD47F9B467AB6"
-				}
-			]
-			rewards: [
-				{
-					type: "xp"
-					xp: 50
-					id: "DAFD24C544750CBB"
-				}
-				{
-					type: "command"
-					title: "5 áureos (provisório)"
-					icon: "minecraft:gold_nugget"
-					command: "/scoreboard players add {p} aureos 5"
-					elevate_perms: true
-					silent: true
-					id: "57485F3DB7EBCFCD"
-				}
-			]
-		}
-		{
-			id: "5FB6DDFC15975BAE"
-			title: "Primeiro feitiço"
-			x: 12.0d
-			y: 2.0d
-			description: ["Consiga um pergaminho, inscreva o feitiço no livro e use."]
-			dependencies: ["ACC766887D0255F4"]
-			tasks: [
-				{
-					type: "item"
-					item: {
-						Count: 1b
-						id: "irons_spellbooks:scroll"
-					}
-					title: "Um pergaminho de feitiço"
-					id: "B8D2766439C3E31B"
-				}
-			]
-			rewards: [
-				{
-					type: "xp"
-					xp: 50
-					id: "162F236F895238B1"
-				}
-				{
-					type: "command"
-					title: "5 áureos (provisório)"
-					icon: "minecraft:gold_nugget"
-					command: "/scoreboard players add {p} aureos 5"
-					elevate_perms: true
-					silent: true
-					id: "5AA67EE5D3B3E2AA"
-				}
-			]
-		}
-		{
-			id: "111A65728D9E91E7"
-			title: "Escola de magia"
-			x: 13.5d
-			y: 2.0d
-			description: ["Tenha feitiços de duas escolas diferentes."]
-			dependencies: ["5FB6DDFC15975BAE"]
-			tasks: [
-				{
-					type: "checkmark"
-					title: "Tenho feitiços de duas escolas"
-					id: "9EDD414903D14E68"
-				}
-			]
-			rewards: [
-				{
-					type: "xp"
-					xp: 50
-					id: "C1E33CAF5821CAE8"
-				}
-				{
-					type: "command"
-					title: "5 áureos (provisório)"
-					icon: "minecraft:gold_nugget"
-					command: "/scoreboard players add {p} aureos 5"
-					elevate_perms: true
-					silent: true
-					id: "F9F8AD1BACA4DC1B"
-				}
-			]
-		}
-		{
-			id: "3C47EDED563672A3"
-			title: "Vestes de mago"
-			x: 15.0d
-			y: 2.0d
-			description: ["Uma peça de armadura de mago (Iron's)."]
-			dependencies: ["111A65728D9E91E7"]
-			tasks: [
-				{
-					type: "item"
-					item: {
-						Count: 1b
-						id: "itemfilters:or"
-						tag: {
-							items: [
-								{
-									Count: 1b
-									id: "irons_spellbooks:wandering_magician_helmet"
-								}
-								{
-									Count: 1b
-									id: "irons_spellbooks:wandering_magician_chestplate"
-								}
-								{
-									Count: 1b
-									id: "irons_spellbooks:pyromancer_helmet"
-								}
-								{
-									Count: 1b
-									id: "irons_spellbooks:cryomancer_helmet"
-								}
-								{
-									Count: 1b
-									id: "irons_spellbooks:electromancer_helmet"
-								}
-								{
-									Count: 1b
-									id: "irons_spellbooks:priest_helmet"
-								}
-							]
-						}
-					}
-					title: "Peça de armadura de mago"
-					id: "CDA70E13B881EB1A"
-				}
-			]
-			rewards: [
-				{
-					type: "xp"
-					xp: 50
-					id: "6DA637ECC77C527A"
-				}
-				{
-					type: "command"
-					title: "5 áureos (provisório)"
-					icon: "minecraft:gold_nugget"
-					command: "/scoreboard players add {p} aureos 5"
-					elevate_perms: true
-					silent: true
-					id: "822B883562025A38"
-				}
-			]
-		}
-		{
-			id: "304508F69738856C"
-			title: "O grimório"
-			x: 16.5d
-			y: 2.0d
-			description: ["Livro de feitiços de novato e mesa do escriba (Ars Nouveau)."]
-			dependencies: ["3C47EDED563672A3"]
-			tasks: [
-				{
-					type: "item"
-					item: {
-						Count: 1b
-						id: "ars_nouveau:novice_spell_book"
-					}
-					id: "13FC80E7A6D14F34"
-				}
-				{
-					type: "item"
-					item: {
-						Count: 1b
-						id: "ars_nouveau:scribes_table"
-					}
-					id: "D5F6B433B0A3565B"
-				}
-			]
-			rewards: [
-				{
-					type: "xp"
-					xp: 50
-					id: "15FE2C016464CB88"
-				}
-				{
-					type: "command"
-					title: "5 áureos (provisório)"
-					icon: "minecraft:gold_nugget"
-					command: "/scoreboard players add {p} aureos 5"
-					elevate_perms: true
-					silent: true
-					id: "1C4A4E2901AECEA3"
-				}
-			]
-		}
-		{
-			id: "B84B2FBF0B1FFEB7"
-			title: "Fonte de magia"
-			x: 18.0d
-			y: 2.0d
-			description: ["Gere e guarde source (Ars Nouveau)."]
-			dependencies: ["304508F69738856C"]
-			tasks: [
-				{
-					type: "item"
-					item: {
-						Count: 1b
-						id: "ars_nouveau:source_jar"
-					}
-					id: "BD23CCD090842CB6"
-				}
-				{
-					type: "item"
-					item: {
-						Count: 1b
-						id: "itemfilters:or"
-						tag: {
-							items: [
-								{
-									Count: 1b
-									id: "ars_nouveau:agronomic_sourcelink"
-								}
-								{
-									Count: 1b
-									id: "ars_nouveau:volcanic_sourcelink"
-								}
-								{
-									Count: 1b
-									id: "ars_nouveau:mycelial_sourcelink"
-								}
-								{
-									Count: 1b
-									id: "ars_nouveau:vitalic_sourcelink"
-								}
-								{
-									Count: 1b
-									id: "ars_nouveau:alchemical_sourcelink"
-								}
-							]
-						}
-					}
-					title: "Um gerador de source"
-					id: "7A25D9D5ADC608CC"
-				}
-			]
-			rewards: [
-				{
-					type: "xp"
-					xp: 50
-					id: "4BC5CAB8E259471C"
-				}
-				{
-					type: "command"
-					title: "5 áureos (provisório)"
-					icon: "minecraft:gold_nugget"
-					command: "/scoreboard players add {p} aureos 5"
-					elevate_perms: true
-					silent: true
-					id: "E8B04AAF0F8B45C8"
-				}
-			]
-		}
-		{
-			id: "81C8441FCF1AB045"
-			title: "Trilha: Oficina (tecnologia)"
-			icon: "create:cogwheel"
-			x: 8.5d
-			y: 4.0d
-			shape: "pentagon"
-			size: 1.25d
-			description: ["Trilha opcional: guia por uma família de mods. Ajuda na linha principal, mas não é obrigatória."]
-			tasks: [
-				{
-					type: "checkmark"
-					title: "Começar a trilha"
-					id: "150E1C02FB1D0731"
-				}
-			]
-		}
-		{
-			id: "F526A1DB96BB474D"
-			title: "Liga de andesito"
-			x: 10.5d
-			y: 4.0d
-			description: ["Liga de andesito e roda d'água (Create)."]
-			dependencies: ["81C8441FCF1AB045"]
-			tasks: [
-				{
-					type: "item"
-					item: {
-						Count: 1b
-						id: "create:andesite_alloy"
-					}
-					id: "ACAAC5761F502544"
-				}
-				{
-					type: "item"
-					item: {
-						Count: 1b
-						id: "create:water_wheel"
-					}
-					id: "C07E782B8B62F816"
-				}
-			]
-			rewards: [
-				{
-					type: "xp"
-					xp: 50
-					id: "E2F3BAF78B575A2E"
-				}
-				{
-					type: "command"
-					title: "5 áureos (provisório)"
-					icon: "minecraft:gold_nugget"
-					command: "/scoreboard players add {p} aureos 5"
-					elevate_perms: true
-					silent: true
-					id: "EE85DD4EDF6AECF2"
-				}
-			]
-		}
-		{
-			id: "F7DD836583E0C5B3"
-			title: "A prensa"
-			x: 12.0d
-			y: 4.0d
-			description: ["Prensa mecânica e chapas de ferro."]
-			dependencies: ["F526A1DB96BB474D"]
-			tasks: [
-				{
-					type: "item"
-					item: {
-						Count: 1b
-						id: "create:mechanical_press"
-					}
-					id: "122B846316022D0B"
-				}
-				{
-					type: "item"
-					item: {
-						Count: 1b
-						id: "create:iron_sheet"
-					}
-					count: 4L
-					id: "136031435FA29C06"
-				}
-			]
-			rewards: [
-				{
-					type: "xp"
-					xp: 50
-					id: "C3DD4DDDA901B3BE"
-				}
-				{
-					type: "command"
-					title: "5 áureos (provisório)"
-					icon: "minecraft:gold_nugget"
-					command: "/scoreboard players add {p} aureos 5"
-					elevate_perms: true
-					silent: true
-					id: "D3D8A2088213C244"
-				}
-			]
-		}
-		{
-			id: "3A6A51946908E814"
-			title: "Latão"
-			x: 13.5d
-			y: 4.0d
-			description: ["Misturador e lingote de latão."]
-			dependencies: ["F7DD836583E0C5B3"]
-			tasks: [
-				{
-					type: "item"
-					item: {
-						Count: 1b
-						id: "create:mechanical_mixer"
-					}
-					id: "6128C51955BB093F"
-				}
-				{
-					type: "item"
-					item: {
-						Count: 1b
-						id: "create:brass_ingot"
-					}
-					id: "EC32BF07F771B026"
-				}
-			]
-			rewards: [
-				{
-					type: "xp"
-					xp: 50
-					id: "C5E98473B7A8E5C2"
-				}
-				{
-					type: "command"
-					title: "5 áureos (provisório)"
-					icon: "minecraft:gold_nugget"
-					command: "/scoreboard players add {p} aureos 5"
-					elevate_perms: true
-					silent: true
-					id: "6E5002515FD2509C"
-				}
-			]
-		}
-		{
-			id: "E9B3106EDA130F32"
-			title: "Aço"
-			x: 15.0d
-			y: 4.0d
-			description: ["Infusor metalúrgico e lingote de aço (Mekanism)."]
-			dependencies: ["3A6A51946908E814"]
-			tasks: [
-				{
-					type: "item"
-					item: {
-						Count: 1b
-						id: "mekanism:metallurgic_infuser"
-					}
-					id: "FCB69B5DCFB1CC04"
-				}
-				{
-					type: "item"
-					item: {
-						Count: 1b
-						id: "mekanism:ingot_steel"
-					}
-					id: "242D357E970F519B"
-				}
-			]
-			rewards: [
-				{
-					type: "xp"
-					xp: 50
-					id: "E713C1C1E679E4E3"
-				}
-				{
-					type: "command"
-					title: "5 áureos (provisório)"
-					icon: "minecraft:gold_nugget"
-					command: "/scoreboard players add {p} aureos 5"
-					elevate_perms: true
-					silent: true
-					id: "FD1E3442CD7F2F55"
-				}
-			]
-		}
-		{
-			id: "B047C74A053F12C0"
-			title: "Mais minério"
-			x: 16.5d
-			y: 4.0d
-			description: ["Câmara de enriquecimento: dobra os minérios."]
-			dependencies: ["E9B3106EDA130F32"]
-			tasks: [
-				{
-					type: "item"
-					item: {
-						Count: 1b
-						id: "mekanism:enrichment_chamber"
-					}
-					id: "4CC38C42615D015F"
-				}
-			]
-			rewards: [
-				{
-					type: "xp"
-					xp: 50
-					id: "8C1D0E67C30F0A06"
-				}
-				{
-					type: "command"
-					title: "5 áureos (provisório)"
-					icon: "minecraft:gold_nugget"
-					command: "/scoreboard players add {p} aureos 5"
-					elevate_perms: true
-					silent: true
-					id: "F9EB5336482A8A92"
-				}
-			]
-		}
-		{
-			id: "5E4A38159CBB84AB"
-			title: "Armadura de aço"
-			x: 18.0d
-			y: 4.0d
-			description: ["Uma peça de armadura de aço (Mekanism Tools)."]
-			dependencies: ["B047C74A053F12C0"]
-			tasks: [
-				{
-					type: "item"
-					item: {
-						Count: 1b
-						id: "itemfilters:or"
-						tag: {
-							items: [
-								{
-									Count: 1b
-									id: "mekanismtools:steel_helmet"
-								}
-								{
-									Count: 1b
-									id: "mekanismtools:steel_chestplate"
-								}
-								{
-									Count: 1b
-									id: "mekanismtools:steel_leggings"
-								}
-								{
-									Count: 1b
-									id: "mekanismtools:steel_boots"
-								}
-							]
-						}
-					}
-					title: "Peça de armadura de aço"
-					id: "207B6441E2E258F2"
-				}
-			]
-			rewards: [
-				{
-					type: "xp"
-					xp: 50
-					id: "19EAF1B8BD876A47"
-				}
-				{
-					type: "command"
-					title: "5 áureos (provisório)"
-					icon: "minecraft:gold_nugget"
-					command: "/scoreboard players add {p} aureos 5"
-					elevate_perms: true
-					silent: true
-					id: "F5770985474287F7"
-				}
-			]
-		}
-		{
-			id: "1D3490FF2E2BBB93"
-			title: "Trilha: Bosque (natureza)"
-			icon: "minecraft:oak_sapling"
-			x: 8.5d
-			y: 6.0d
-			shape: "pentagon"
-			size: 1.25d
-			description: ["Trilha opcional: guia por uma família de mods. Ajuda na linha principal, mas não é obrigatória."]
-			tasks: [
-				{
-					type: "checkmark"
-					title: "Começar a trilha"
-					id: "E627FB6030F49189"
-				}
-			]
-		}
-		{
-			id: "7A6DDEE25B627312"
-			title: "O livro das flores"
-			x: 10.5d
-			y: 6.0d
-			description: ["Lexica Botania e Margarida Pura (Botania)."]
-			dependencies: ["1D3490FF2E2BBB93"]
-			tasks: [
-				{
-					type: "item"
-					item: {
-						Count: 1b
-						id: "botania:lexicon"
-					}
-					id: "82E479EA06A9992E"
-				}
-				{
-					type: "item"
-					item: {
-						Count: 1b
-						id: "botania:pure_daisy"
-					}
-					id: "AB8BE53F82EB44F8"
-				}
-			]
-			rewards: [
-				{
-					type: "xp"
-					xp: 50
-					id: "61997A614C33390F"
-				}
-				{
-					type: "command"
-					title: "5 áureos (provisório)"
-					icon: "minecraft:gold_nugget"
-					command: "/scoreboard players add {p} aureos 5"
-					elevate_perms: true
-					silent: true
-					id: "EDE65BD947751646"
-				}
-			]
-		}
-		{
-			id: "8B879F83E0FDDA42"
-			title: "Mana"
-			x: 12.0d
-			y: 6.0d
-			description: ["Espalhador de mana e piscina de mana."]
-			dependencies: ["7A6DDEE25B627312"]
-			tasks: [
-				{
-					type: "item"
-					item: {
-						Count: 1b
-						id: "botania:mana_spreader"
-					}
-					id: "145D48930F57E625"
-				}
-				{
-					type: "item"
-					item: {
-						Count: 1b
-						id: "botania:mana_pool"
-					}
-					id: "2939704038400C38"
-				}
-			]
-			rewards: [
-				{
-					type: "xp"
-					xp: 50
-					id: "3248469CA6AA45CB"
-				}
-				{
-					type: "command"
-					title: "5 áureos (provisório)"
-					icon: "minecraft:gold_nugget"
-					command: "/scoreboard players add {p} aureos 5"
-					elevate_perms: true
-					silent: true
-					id: "1123AE2558FD2A23"
-				}
-			]
-		}
-		{
-			id: "459645C97C66EB01"
-			title: "Aço de mana"
-			x: 13.5d
-			y: 6.0d
-			description: ["Um lingote de aço de mana."]
-			dependencies: ["8B879F83E0FDDA42"]
-			tasks: [
-				{
-					type: "item"
-					item: {
-						Count: 1b
-						id: "botania:manasteel_ingot"
-					}
-					id: "D8F82CE2AE9BC8C5"
-				}
-			]
-			rewards: [
-				{
-					type: "xp"
-					xp: 50
-					id: "5C9BE6C42CC5A280"
-				}
-				{
-					type: "command"
-					title: "5 áureos (provisório)"
-					icon: "minecraft:gold_nugget"
-					command: "/scoreboard players add {p} aureos 5"
-					elevate_perms: true
-					silent: true
-					id: "F63B2C35B22540E0"
-				}
-			]
-		}
-		{
-			id: "F0CBE60E9DCDA279"
-			title: "Armadura viva"
-			x: 15.0d
-			y: 6.0d
-			description: ["Uma peça de armadura de aço de mana."]
-			dependencies: ["459645C97C66EB01"]
-			tasks: [
-				{
-					type: "item"
-					item: {
-						Count: 1b
-						id: "itemfilters:or"
-						tag: {
-							items: [
-								{
-									Count: 1b
-									id: "botania:manasteel_helmet"
-								}
-								{
-									Count: 1b
-									id: "botania:manasteel_chestplate"
-								}
-								{
-									Count: 1b
-									id: "botania:manasteel_leggings"
-								}
-								{
-									Count: 1b
-									id: "botania:manasteel_boots"
-								}
-							]
-						}
-					}
-					title: "Peça de armadura de aço de mana"
-					id: "F6D3E72FC81007FD"
-				}
-			]
-			rewards: [
-				{
-					type: "xp"
-					xp: 50
-					id: "895069C3AD5A5B99"
-				}
-				{
-					type: "command"
-					title: "5 áureos (provisório)"
-					icon: "minecraft:gold_nugget"
-					command: "/scoreboard players add {p} aureos 5"
-					elevate_perms: true
-					silent: true
-					id: "9C91F34CDD01C458"
-				}
-			]
-		}
-		{
-			id: "5ADE0801C60DF2FE"
-			title: "Essência da terra"
-			x: 16.5d
-			y: 6.0d
-			description: ["Essência de inferium e as primeiras sementes de recurso (Mystical Agriculture)."]
-			dependencies: ["F0CBE60E9DCDA279"]
-			tasks: [
-				{
-					type: "item"
-					item: {
-						Count: 1b
-						id: "mysticalagriculture:inferium_essence"
-					}
-					id: "4FF2ED096978C122"
-				}
-				{
-					type: "item"
-					item: {
-						Count: 1b
-						id: "itemfilters:or"
-						tag: {
-							items: [
-								{
-									Count: 1b
-									id: "mysticalagriculture:dirt_seeds"
-								}
-								{
-									Count: 1b
-									id: "mysticalagriculture:stone_seeds"
-								}
-								{
-									Count: 1b
-									id: "mysticalagriculture:wood_seeds"
-								}
-								{
-									Count: 1b
-									id: "mysticalagriculture:water_seeds"
-								}
-								{
-									Count: 1b
-									id: "mysticalagriculture:coal_seeds"
-								}
-								{
-									Count: 1b
-									id: "mysticalagriculture:nature_seeds"
-								}
-								{
-									Count: 1b
-									id: "mysticalagriculture:air_seeds"
-								}
-								{
-									Count: 1b
-									id: "mysticalagriculture:earth_seeds"
-								}
-								{
-									Count: 1b
-									id: "mysticalagriculture:fire_seeds"
-								}
-							]
-						}
-					}
-					title: "Sementes de recurso"
-					id: "CDFF5615E8D485AB"
-				}
-			]
-			rewards: [
-				{
-					type: "xp"
-					xp: 50
-					id: "D4EFF1404695775C"
-				}
-				{
-					type: "command"
-					title: "5 áureos (provisório)"
-					icon: "minecraft:gold_nugget"
-					command: "/scoreboard players add {p} aureos 5"
-					elevate_perms: true
-					silent: true
-					id: "FE8FAF6CC1F913BC"
-				}
-			]
-		}
-		{
-			id: "66BABFDF9FCF3134"
-			title: "Cozinha de campo"
-			x: 18.0d
-			y: 6.0d
-			description: ["Panela e tábua de corte (Farmer's Delight)."]
-			dependencies: ["5ADE0801C60DF2FE"]
-			tasks: [
-				{
-					type: "item"
-					item: {
-						Count: 1b
-						id: "farmersdelight:cooking_pot"
-					}
-					id: "1013C96702F2838E"
-				}
-				{
-					type: "item"
-					item: {
-						Count: 1b
-						id: "farmersdelight:cutting_board"
-					}
-					id: "1F25E28368DE755E"
-				}
-			]
-			rewards: [
-				{
-					type: "xp"
-					xp: 50
-					id: "BDFE8809589B038E"
-				}
-				{
-					type: "command"
-					title: "5 áureos (provisório)"
-					icon: "minecraft:gold_nugget"
-					command: "/scoreboard players add {p} aureos 5"
-					elevate_perms: true
-					silent: true
-					id: "80B7CF3851CB1EEC"
-				}
-			]
-		}
-		{
 			id: "10D1323A7AA4FAE2"
 			title: "Trilha: Exploração e caça"
 			icon: "minecraft:compass"
 			x: 8.5d
-			y: 8.0d
+			y: 2.0d
 			shape: "pentagon"
 			size: 1.25d
 			description: ["Trilha opcional: guia por uma família de mods. Ajuda na linha principal, mas não é obrigatória."]
@@ -3546,10 +2642,10 @@
 			]
 		}
 		{
-			id: "D974E47029255A97"
+			id: "5974E47029255A97"
 			title: "Mochila"
 			x: 10.5d
-			y: 8.0d
+			y: 2.0d
 			description: ["Uma mochila (Sophisticated Backpacks)."]
 			dependencies: ["10D1323A7AA4FAE2"]
 			tasks: [
@@ -3583,7 +2679,7 @@
 				{
 					type: "xp"
 					xp: 50
-					id: "84B2E7893741375C"
+					id: "14B2E7893741375C"
 				}
 				{
 					type: "command"
@@ -3597,12 +2693,12 @@
 			]
 		}
 		{
-			id: "AAD2B99C484DC9F6"
+			id: "2AD2B99C484DC9F6"
 			title: "Caçador"
 			x: 12.0d
-			y: 8.0d
+			y: 2.0d
 			description: ["Cace um urso-pardo (Alex's Mobs)."]
-			dependencies: ["D974E47029255A97"]
+			dependencies: ["5974E47029255A97"]
 			tasks: [
 				{
 					type: "kill"
@@ -3615,7 +2711,7 @@
 				{
 					type: "xp"
 					xp: 50
-					id: "E35AD7797657161A"
+					id: "635AD7797657161A"
 				}
 				{
 					type: "command"
@@ -3632,22 +2728,22 @@
 			id: "61453DAE5C5B329E"
 			title: "Estruturas do mundo"
 			x: 13.5d
-			y: 8.0d
+			y: 2.0d
 			description: ["Encontre uma estrutura (Towns and Towers)."]
-			dependencies: ["AAD2B99C484DC9F6"]
+			dependencies: ["2AD2B99C484DC9F6"]
 			tasks: [
 				{
 					type: "structure"
 					structure: "#towns_and_towers:town"
 					title: "Encontre uma cidade ou torre"
-					id: "C1D5878953BD48D2"
+					id: "41D5878953BD48D2"
 				}
 			]
 			rewards: [
 				{
 					type: "xp"
 					xp: 50
-					id: "A68AEF6574BE1832"
+					id: "268AEF6574BE1832"
 				}
 				{
 					type: "command"
@@ -3656,7 +2752,7 @@
 					command: "/scoreboard players add {p} aureos 5"
 					elevate_perms: true
 					silent: true
-					id: "89D5267014E7CAE0"
+					id: "19D5267014E7CAE0"
 				}
 			]
 		}
@@ -3664,7 +2760,7 @@
 			id: "1D584905D8529882"
 			title: "Caminhos"
 			x: 15.0d
-			y: 8.0d
+			y: 2.0d
 			description: ["Encontre ou faça uma waystone."]
 			dependencies: ["61453DAE5C5B329E"]
 			tasks: [
@@ -3691,14 +2787,14 @@
 						}
 					}
 					title: "Uma waystone"
-					id: "E063CD0BF03A77BE"
+					id: "6063CD0BF03A77BE"
 				}
 			]
 			rewards: [
 				{
 					type: "xp"
 					xp: 50
-					id: "8BA55C358662431B"
+					id: "1BA55C358662431B"
 				}
 				{
 					type: "command"
@@ -3712,10 +2808,10 @@
 			]
 		}
 		{
-			id: "92E18DDC31A3BE71"
+			id: "12E18DDC31A3BE71"
 			title: "O subterrâneo"
 			x: 16.5d
-			y: 8.0d
+			y: 2.0d
 			description: ["Desça até a ardósia profunda e minere diamante."]
 			dependencies: ["1D584905D8529882"]
 			tasks: [
@@ -3750,7 +2846,7 @@
 					command: "/scoreboard players add {p} aureos 5"
 					elevate_perms: true
 					silent: true
-					id: "8BAFF7607128760A"
+					id: "1BAFF7607128760A"
 				}
 			]
 		}
@@ -3758,9 +2854,9 @@
 			id: "3C22758049DB0A5B"
 			title: "Prata e criaturas"
 			x: 18.0d
-			y: 8.0d
+			y: 2.0d
 			description: ["Ache minério de prata e vença uma criatura do Ice and Fire."]
-			dependencies: ["92E18DDC31A3BE71"]
+			dependencies: ["12E18DDC31A3BE71"]
 			tasks: [
 				{
 					type: "item"
@@ -3768,7 +2864,7 @@
 						Count: 1b
 						id: "iceandfire:raw_silver"
 					}
-					id: "A51F9B35FFD80BE3"
+					id: "251F9B35FFD80BE3"
 				}
 				{
 					type: "kill"
@@ -3798,21 +2894,21 @@
 			id: "75D4E607A74B09F9"
 			title: "O crepúsculo"
 			x: 19.5d
-			y: 8.0d
+			y: 2.0d
 			description: ["Abra um portal para a Twilight Forest."]
 			dependencies: ["3C22758049DB0A5B"]
 			tasks: [
 				{
 					type: "dimension"
 					dimension: "twilightforest:twilight_forest"
-					id: "88843F7A2D017476"
+					id: "18843F7A2D017476"
 				}
 			]
 			rewards: [
 				{
 					type: "xp"
 					xp: 50
-					id: "9045CDBD254CA8E4"
+					id: "1045CDBD254CA8E4"
 				}
 				{
 					type: "command"
@@ -3821,7 +2917,7 @@
 					command: "/scoreboard players add {p} aureos 5"
 					elevate_perms: true
 					silent: true
-					id: "C40951CA9D6C3BA0"
+					id: "440951CA9D6C3BA0"
 				}
 			]
 		}

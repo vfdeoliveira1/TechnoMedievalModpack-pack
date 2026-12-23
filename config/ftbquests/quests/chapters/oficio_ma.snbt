@@ -1,0 +1,610 @@
+{
+	id: "7B90EA1EE8309D33"
+	group: "7F32AF048D19B0E3"
+	order_index: 7
+	filename: "oficio_ma"
+	title: "Mystical Agriculture"
+	icon: "mysticalagriculture:infusion_altar"
+	subtitle: ["Plante recursos. Inclui o último nível, do Mystical Agradditions."]
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			id: "278C95DA7619F0E9"
+			title: "Prosperidade e inferium"
+			x: 0.0d
+			y: 0.0d
+			description: ["Os dois minérios aparecem pelo mundo todo."]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:prosperity_shard"
+					}
+					count: 8L
+					id: "571A31D5297DEBFD"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:inferium_essence"
+					}
+					count: 16L
+					id: "78BA83CF85FA6970"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 50
+					id: "18B60447057DD0AD"
+				}
+			]
+		}
+		{
+			id: "1F9D74E27B5360D9"
+			title: "Cristal de infusão"
+			x: 1.75d
+			y: 0.0d
+			description: ["Junta quatro essências numa do nível seguinte. Ele se gasta com o uso."]
+			dependencies: ["278C95DA7619F0E9"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:infusion_crystal"
+					}
+					id: "3001E4BBDA12F003"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 50
+					id: "52412323A705185C"
+				}
+			]
+		}
+		{
+			id: "554BD4D11A51DCDA"
+			title: "Plantação de inferium"
+			x: 1.75d
+			y: 1.5d
+			description: ["As sementes de inferium rendem essência sem precisar minerar."]
+			dependencies: ["278C95DA7619F0E9"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:inferium_seeds"
+					}
+					count: 4L
+					id: "76ABB8148EC068A8"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 50
+					id: "1A6AA2B45C99B107"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:mystical_fertilizer"
+					}
+					count: 4
+					id: "4F95B43102D38102"
+				}
+			]
+		}
+		{
+			id: "6D7F480E51A29DC3"
+			title: "Altar de infusão"
+			x: 3.5d
+			y: 0.0d
+			description: ["Um altar com oito pedestais em volta. Daqui saem todas as sementes de recurso."]
+			dependencies: ["1F9D74E27B5360D9"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:infusion_altar"
+					}
+					id: "60DE36A1DCA1C073"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:infusion_pedestal"
+					}
+					count: 8L
+					id: "64D54A44EBA39C96"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 100
+					id: "17A38A74DE0BEC4E"
+				}
+				{
+					type: "command"
+					title: "2 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 2"
+					elevate_perms: true
+					silent: true
+					id: "28B3F1119C2525A3"
+				}
+			]
+		}
+		{
+			id: "42A68E75971DB457"
+			title: "Prudentium"
+			x: 3.5d
+			y: 1.5d
+			description: ["O segundo nível. A terra de cultivo do mesmo nível aumenta a chance de vir semente extra."]
+			dependencies: ["1F9D74E27B5360D9"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:prudentium_essence"
+					}
+					count: 8L
+					id: "7BDD20C9049286A3"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:prudentium_farmland"
+					}
+					id: "4E1886D26DAEEAFF"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 100
+					id: "7C9D785DAEB1E341"
+				}
+				{
+					type: "command"
+					title: "2 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 2"
+					elevate_perms: true
+					silent: true
+					id: "4B5B5B1A1BEE8759"
+				}
+			]
+		}
+		{
+			id: "47D71E82A20668AA"
+			title: "Tertium"
+			x: 5.25d
+			y: 1.5d
+			description: ["O terceiro nível abre ferro, cobre e redstone."]
+			dependencies: ["42A68E75971DB457"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:tertium_essence"
+					}
+					count: 8L
+					id: "4E9A9CFBF76A4873"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 100
+					id: "1649BBD8B01031B2"
+				}
+				{
+					type: "command"
+					title: "2 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 2"
+					elevate_perms: true
+					silent: true
+					id: "7A07F3FA0B1E85CA"
+				}
+			]
+		}
+		{
+			id: "11BB03EF25B2A8FD"
+			title: "Ferro que nasce da terra"
+			x: 7.0d
+			y: 0.0d
+			description: ["A plantação de ferro acaba com a falta de ferro da base."]
+			dependencies: [
+				"6D7F480E51A29DC3"
+				"47D71E82A20668AA"
+			]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:iron_seeds"
+					}
+					id: "6369BB3E55BE6022"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 100
+					id: "5C71E3EF422F33ED"
+				}
+				{
+					type: "command"
+					title: "2 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 2"
+					elevate_perms: true
+					silent: true
+					id: "290B24D5C8F88D30"
+				}
+			]
+		}
+		{
+			id: "4DA57C26780592FF"
+			title: "Crescer mais rápido"
+			x: 5.25d
+			y: 3.0d
+			description: ["O acelerador fica embaixo da plantação. O regador também ajuda."]
+			dependencies: ["42A68E75971DB457"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:inferium_growth_accelerator"
+					}
+					count: 4L
+					id: "1079B27B5598F7E1"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:watering_can"
+					}
+					id: "33648876727210D1"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 100
+					id: "216AE32ACEC8FC51"
+				}
+				{
+					type: "command"
+					title: "2 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 2"
+					elevate_perms: true
+					silent: true
+					id: "77F762A79AC787B0"
+				}
+			]
+		}
+		{
+			id: "1952F8CFE0C6871E"
+			title: "Almas"
+			x: 8.75d
+			y: 0.0d
+			description: ["A adaga de soulium prende a alma das criaturas nos jarros. Com ela você planta o que os monstros deixam cair."]
+			dependencies: ["11BB03EF25B2A8FD"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:soulium_dagger"
+					}
+					id: "124437C5E204981A"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:soul_jar"
+					}
+					id: "6ABC14F1E040D4A7"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 200
+					id: "4E0EC12E9C54B367"
+				}
+				{
+					type: "command"
+					title: "5 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 5"
+					elevate_perms: true
+					silent: true
+					id: "38B36654AF219FA3"
+				}
+			]
+		}
+		{
+			id: "1E22E48F4181F9BF"
+			title: "Colheita automática"
+			x: 10.5d
+			y: 0.0d
+			description: ["A colheitadeira do mod colhe a área e replanta."]
+			dependencies: ["1952F8CFE0C6871E"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:harvester"
+					}
+					id: "302892466CA613E0"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 200
+					id: "23DDE4AFFC5A4981"
+				}
+				{
+					type: "command"
+					title: "5 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 5"
+					elevate_perms: true
+					silent: true
+					id: "70408BD0BA13827A"
+				}
+			]
+		}
+		{
+			id: "40F595A78B754CD2"
+			title: "Imperium"
+			x: 8.75d
+			y: 1.5d
+			description: ["O quarto nível abre o ouro e o lápis-lazúli."]
+			dependencies: ["11BB03EF25B2A8FD"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:imperium_essence"
+					}
+					count: 8L
+					id: "62406FF0EBCFD1A8"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:gold_seeds"
+					}
+					id: "32222A4433F26AF3"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 200
+					id: "78A789FC3472BF67"
+				}
+				{
+					type: "command"
+					title: "5 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 5"
+					elevate_perms: true
+					silent: true
+					id: "3A2092FE034168A5"
+				}
+			]
+		}
+		{
+			id: "168D193B9D17CFDF"
+			title: "Supremium"
+			x: 10.5d
+			y: 1.5d
+			description: ["O quinto nível abre o diamante, a esmeralda e o netherite. O cristal mestre não se gasta."]
+			dependencies: ["40F595A78B754CD2"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:supremium_ingot"
+					}
+					id: "305D1766BEB6D111"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:master_infusion_crystal"
+					}
+					id: "3F2AA4A8CCB5C93C"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:diamond_seeds"
+					}
+					id: "27C5E7729783BEC3"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 300
+					id: "1AC304A239275276"
+				}
+				{
+					type: "command"
+					title: "10 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 10"
+					elevate_perms: true
+					silent: true
+					id: "1D68B274F73F3333"
+				}
+			]
+		}
+		{
+			id: "19B231265DCA6523"
+			title: "Bancada de aprimoramento"
+			x: 12.25d
+			y: 1.5d
+			description: ["Coloque aprimoramentos nas armaduras e ferramentas do mod: visão noturna, passo alto e, no fim, voo."]
+			dependencies: ["168D193B9D17CFDF"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:tinkering_table"
+					}
+					id: "1C909A244A778897"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:supremium_chestplate"
+					}
+					id: "38F62DAE4F81E740"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 300
+					id: "4C178CEB4F2CAF44"
+				}
+				{
+					type: "command"
+					title: "10 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 10"
+					elevate_perms: true
+					silent: true
+					id: "66A6623D760046F0"
+				}
+			]
+		}
+		{
+			id: "1FDC8CBC457D4ECE"
+			title: "Altar do despertar"
+			x: 12.25d
+			y: 3.0d
+			shape: "gear"
+			size: 1.5d
+			description: ["Quatro essências dos elementos e pó cognitivo despertam o supremium."]
+			dependencies: ["168D193B9D17CFDF"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:awakening_altar"
+					}
+					id: "177068388100EBF4"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:awakened_supremium_ingot"
+					}
+					id: "6249A6FD39F1D502"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 500
+					id: "17249DB53CA5151E"
+				}
+				{
+					type: "command"
+					title: "25 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 25"
+					elevate_perms: true
+					silent: true
+					id: "5FC0BFCBC450D455"
+				}
+			]
+		}
+		{
+			id: "1A6A37FE02941C03"
+			title: "Insanium"
+			x: 12.25d
+			y: 0.0d
+			shape: "gear"
+			size: 1.5d
+			description: ["O sexto nível. Com ele e um bloco especial embaixo, até a estrela do Nether vira plantação."]
+			dependencies: ["168D193B9D17CFDF"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagradditions:insanium_essence"
+					}
+					count: 4L
+					id: "77DFCD56FDB5C6A1"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagradditions:nether_star_crux"
+					}
+					id: "60EFA05DB30939DC"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 500
+					id: "3CB426B6AD022C05"
+				}
+				{
+					type: "command"
+					title: "25 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 25"
+					elevate_perms: true
+					silent: true
+					id: "454B9C256A86CD32"
+				}
+			]
+		}
+	]
+	images: [ ]
+	quest_links: [ ]
+}

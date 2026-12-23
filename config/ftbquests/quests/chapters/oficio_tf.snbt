@@ -1,0 +1,443 @@
+{
+	id: "16E32F95741C1A03"
+	group: "7F32AF048D19B0E3"
+	order_index: 9
+	filename: "oficio_tf"
+	title: "Twilight Forest"
+	icon: "twilightforest:naga_trophy"
+	subtitle: ["A dimensão do crepúsculo, com os chefes na ordem que ela exige."]
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			id: "51D438645E09F8C1"
+			title: "O portal"
+			x: 0.0d
+			y: 0.0d
+			description: ["Um lago de 2 por 2 cercado de flores, e um diamante jogado na água."]
+			tasks: [
+				{
+					type: "dimension"
+					dimension: "twilightforest:twilight_forest"
+					id: "175944B5CCFC8B28"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 50
+					id: "1FE0A9D06C23C890"
+				}
+			]
+		}
+		{
+			id: "13755275FA14CDDF"
+			title: "Mapa mágico"
+			x: 1.75d
+			y: 0.0d
+			description: ["Uma pena de corvo, bagas de tocha e pó de luminita fazem o foco. O mapa mostra os lugares importantes."]
+			dependencies: ["51D438645E09F8C1"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "twilightforest:filled_magic_map"
+					}
+					id: "18699735CD5A546E"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 50
+					id: "5AA0D345A985A615"
+				}
+			]
+		}
+		{
+			id: "41FBCCD0006D3780"
+			title: "Naga"
+			x: 3.5d
+			y: 0.0d
+			description: ["Ela corre em círculos no pátio. Espere o choque contra a parede para atacar."]
+			dependencies: ["13755275FA14CDDF"]
+			tasks: [
+				{
+					type: "kill"
+					entity: "twilightforest:naga"
+					value: 1L
+					id: "6DF45917313982E9"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 100
+					id: "17DAA0BBD2B2DF35"
+				}
+				{
+					type: "command"
+					title: "2 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 2"
+					elevate_perms: true
+					silent: true
+					id: "67742B79130C7A92"
+				}
+			]
+		}
+		{
+			id: "7D8A7319EF7475D9"
+			title: "O Lich"
+			x: 5.25d
+			y: 0.0d
+			description: ["Fica no alto da torre. O primeiro escudo só cai com os próprios projéteis dele, rebatidos."]
+			dependencies: ["41FBCCD0006D3780"]
+			tasks: [
+				{
+					type: "kill"
+					entity: "twilightforest:lich"
+					value: 1L
+					id: "1952C285405894C3"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 200
+					id: "56E093565CF53248"
+				}
+				{
+					type: "command"
+					title: "5 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 5"
+					elevate_perms: true
+					silent: true
+					id: "75483AB1E8B398DF"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "twilightforest:charm_of_keeping_1"
+					}
+					id: "6BA7251D83702465"
+				}
+			]
+		}
+		{
+			id: "3E4530FB74D3D14F"
+			title: "Madeira-ferro e folha-aço"
+			x: 5.25d
+			y: 1.5d
+			description: ["Dois materiais próprios da dimensão, que já saem com encantamentos."]
+			dependencies: ["41FBCCD0006D3780"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "twilightforest:ironwood_ingot"
+					}
+					count: 4L
+					id: "15F71B409A7FAAC3"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "twilightforest:steeleaf_ingot"
+					}
+					count: 4L
+					id: "56261A88E4E07FD0"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 100
+					id: "1A0013D0ED9784A6"
+				}
+				{
+					type: "command"
+					title: "2 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 2"
+					elevate_perms: true
+					silent: true
+					id: "6E4F9524930C8402"
+				}
+			]
+		}
+		{
+			id: "76ACF388852AEA6B"
+			title: "Minoshroom"
+			x: 7.0d
+			y: 0.0d
+			description: ["No fundo do labirinto do pântano. O ensopado dele permite chegar à hidra."]
+			dependencies: ["7D8A7319EF7475D9"]
+			tasks: [
+				{
+					type: "kill"
+					entity: "twilightforest:minoshroom"
+					value: 1L
+					id: "13F5C461ECEA9E3A"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 200
+					id: "6F950E0050049AED"
+				}
+				{
+					type: "command"
+					title: "5 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 5"
+					elevate_perms: true
+					silent: true
+					id: "28E5B29E4B8A9A51"
+				}
+			]
+		}
+		{
+			id: "1A5377C9E8E605C8"
+			title: "Hidra do crepúsculo"
+			x: 8.75d
+			y: 0.0d
+			description: ["Ataque a boca aberta. O sangue dela faz o metal ardente."]
+			dependencies: ["76ACF388852AEA6B"]
+			tasks: [
+				{
+					type: "kill"
+					entity: "twilightforest:hydra"
+					value: 1L
+					id: "2D14D710A9D69D8A"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 300
+					id: "422C28A94504A76D"
+				}
+				{
+					type: "command"
+					title: "10 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 10"
+					elevate_perms: true
+					silent: true
+					id: "2942D7B87098D116"
+				}
+			]
+		}
+		{
+			id: "531ADE8A4B13B22A"
+			title: "Cavaleiros fantasmas"
+			x: 7.0d
+			y: 1.5d
+			description: ["Estão no salão da fortaleza dos goblins, embaixo da floresta escura."]
+			dependencies: ["7D8A7319EF7475D9"]
+			tasks: [
+				{
+					type: "kill"
+					entity: "twilightforest:knight_phantom"
+					value: 1L
+					id: "57AF65E3AEA23692"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 200
+					id: "1735659C00300F8D"
+				}
+				{
+					type: "command"
+					title: "5 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 5"
+					elevate_perms: true
+					silent: true
+					id: "127A9FF311A41B35"
+				}
+			]
+		}
+		{
+			id: "662DDF605E6D0570"
+			title: "Ur-Ghast"
+			x: 8.75d
+			y: 1.5d
+			description: ["No topo da torre escura. As armadilhas da arena são a melhor arma contra ele."]
+			dependencies: ["531ADE8A4B13B22A"]
+			tasks: [
+				{
+					type: "kill"
+					entity: "twilightforest:ur_ghast"
+					value: 1L
+					id: "48D0F30BE56CB830"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 300
+					id: "108C23DD77529CF9"
+				}
+				{
+					type: "command"
+					title: "10 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 10"
+					elevate_perms: true
+					silent: true
+					id: "65C480B726E99AD4"
+				}
+			]
+		}
+		{
+			id: "1F3CDAF80EB5ACFA"
+			title: "Yeti Alfa"
+			x: 7.0d
+			y: -1.5d
+			description: ["Na caverna da floresta nevada. O pelo dele protege do frio."]
+			dependencies: ["7D8A7319EF7475D9"]
+			tasks: [
+				{
+					type: "kill"
+					entity: "twilightforest:alpha_yeti"
+					value: 1L
+					id: "7E7A0399C7468BA9"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 200
+					id: "20782AB2DA878F70"
+				}
+				{
+					type: "command"
+					title: "5 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 5"
+					elevate_perms: true
+					silent: true
+					id: "295541A0E1F13822"
+				}
+			]
+		}
+		{
+			id: "34F680B4A6B484D8"
+			title: "Rainha da Neve"
+			x: 8.75d
+			y: -1.5d
+			description: ["No alto do palácio de gelo."]
+			dependencies: ["1F3CDAF80EB5ACFA"]
+			tasks: [
+				{
+					type: "kill"
+					entity: "twilightforest:snow_queen"
+					value: 1L
+					id: "502AB8989651BBAE"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 300
+					id: "10ADDAAC4C85A9BB"
+				}
+				{
+					type: "command"
+					title: "10 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 10"
+					elevate_perms: true
+					silent: true
+					id: "145442B55D55941A"
+				}
+			]
+		}
+		{
+			id: "36BC276E7B6A5E41"
+			title: "Metal ardente"
+			x: 10.5d
+			y: 0.0d
+			description: ["Ferro com sangue ou lágrimas ardentes. A picareta já funde o que minera."]
+			dependencies: ["1A5377C9E8E605C8"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "twilightforest:fiery_ingot"
+					}
+					id: "11E7660BE412321C"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 200
+					id: "14F3E5F6587312F7"
+				}
+				{
+					type: "command"
+					title: "5 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 5"
+					elevate_perms: true
+					silent: true
+					id: "7DEB56B729B34522"
+				}
+			]
+		}
+		{
+			id: "285FE32743F5DB59"
+			title: "O crepúsculo vencido"
+			x: 10.5d
+			y: 1.5d
+			shape: "gear"
+			size: 1.5d
+			description: ["Com a Hidra, o Ur-Ghast e a Rainha derrotados, os planaltos finais se abrem."]
+			dependencies: [
+				"1A5377C9E8E605C8"
+				"662DDF605E6D0570"
+				"34F680B4A6B484D8"
+			]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "twilightforest:lamp_of_cinders"
+					}
+					id: "176C56B3EF057A2B"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 500
+					id: "7C6BD16461CBFDAF"
+				}
+				{
+					type: "command"
+					title: "25 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 25"
+					elevate_perms: true
+					silent: true
+					id: "303E1F73DBE11A00"
+				}
+			]
+		}
+	]
+	images: [ ]
+	quest_links: [ ]
+}

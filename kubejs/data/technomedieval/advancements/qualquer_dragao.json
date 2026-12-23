@@ -1,0 +1,35 @@
+{
+  "criteria": {
+    "fire_dragon": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "iceandfire:fire_dragon"
+        }
+      }
+    },
+    "ice_dragon": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "iceandfire:ice_dragon"
+        }
+      }
+    },
+    "lightning_dragon": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "iceandfire:lightning_dragon"
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "fire_dragon",
+      "ice_dragon",
+      "lightning_dragon"
+    ]
+  ]
+}

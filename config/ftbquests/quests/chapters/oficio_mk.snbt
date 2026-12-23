@@ -1,0 +1,826 @@
+{
+	id: "3C7DF194FC7B6745"
+	group: "7F32AF048D19B0E3"
+	order_index: 0
+	filename: "oficio_mk"
+	title: "Mekanism"
+	icon: "mekanism:digital_miner"
+	subtitle: ["Máquinas, minério multiplicado e, no fim, energia nuclear e a MekaSuit."]
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			id: "35088F2E4CA14E3C"
+			title: "Ósmio"
+			x: 0.0d
+			y: 0.0d
+			description: ["O ósmio é a base de tudo no Mekanism. É um minério azulado, comum embaixo da terra."]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:ingot_osmium"
+					}
+					count: 8L
+					id: "63A9400ED9F0F464"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 50
+					id: "468817020F80E3FE"
+				}
+			]
+		}
+		{
+			id: "4ADEF5B4C07DD265"
+			title: "Infusor metalúrgico"
+			x: 1.75d
+			y: 0.0d
+			description: ["É a primeira máquina e a mais importante. Ela mistura redstone, carbono e outros materiais nos metais."]
+			dependencies: ["35088F2E4CA14E3C"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:metallurgic_infuser"
+					}
+					id: "5E407D3DE98C57A4"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 50
+					id: "254E353E6085E534"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:redstone"
+					}
+					count: 16
+					id: "4DFD846C0E0BECB2"
+				}
+			]
+		}
+		{
+			id: "2A6A68E482AEE3F5"
+			title: "Primeira energia"
+			x: 3.5d
+			y: 0.0d
+			description: ["O infusor precisa de energia. O gerador a calor queima carvão ou usa lava ao redor."]
+			dependencies: ["4ADEF5B4C07DD265"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanismgenerators:heat_generator"
+					}
+					id: "552DB00DDE8B56B6"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 50
+					id: "720D8CD1D4234767"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:basic_universal_cable"
+					}
+					count: 8
+					id: "6ED1563E14A2A10B"
+				}
+			]
+		}
+		{
+			id: "7D9A72ACDD213595"
+			title: "Aço"
+			x: 5.25d
+			y: 0.0d
+			description: ["Infunda carbono no ferro, infunda de novo e funda o pó que sair. Quase toda máquina do mod usa aço."]
+			dependencies: ["2A6A68E482AEE3F5"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:ingot_steel"
+					}
+					count: 8L
+					id: "120DA3A13AC7AC50"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 100
+					id: "68F3FA13705A4F1D"
+				}
+				{
+					type: "command"
+					title: "2 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 2"
+					elevate_perms: true
+					silent: true
+					id: "39339BAEE420DF08"
+				}
+			]
+		}
+		{
+			id: "5157EB4B4EEA98C7"
+			title: "Circuito básico"
+			x: 3.5d
+			y: 1.5d
+			description: ["Infunda redstone num lingote de ósmio. O circuito é o cérebro das máquinas."]
+			dependencies: ["4ADEF5B4C07DD265"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:basic_control_circuit"
+					}
+					count: 4L
+					id: "433F7B8E781669F9"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 50
+					id: "58D98F4C265B0626"
+				}
+			]
+		}
+		{
+			id: "7897CD5751E527B0"
+			title: "Minério em dobro"
+			x: 7.0d
+			y: 0.0d
+			description: ["A câmara de enriquecimento transforma cada minério em dois pós. Funda os pós no fundidor energizado."]
+			dependencies: [
+				"7D9A72ACDD213595"
+				"5157EB4B4EEA98C7"
+			]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:enrichment_chamber"
+					}
+					id: "7AAC088673D92263"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:energized_smelter"
+					}
+					id: "5EE202AC8C2B0899"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 100
+					id: "15F622350B1FA477"
+				}
+				{
+					type: "command"
+					title: "2 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 2"
+					elevate_perms: true
+					silent: true
+					id: "211654C140517712"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:upgrade_speed"
+					}
+					id: "7E4CF0E8933B13ED"
+				}
+			]
+		}
+		{
+			id: "6884673C2C87D842"
+			title: "Cubo de energia"
+			x: 8.75d
+			y: 0.0d
+			description: ["Guarde energia para as máquinas não pararem quando o gerador parar."]
+			dependencies: ["7897CD5751E527B0"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:basic_energy_cube"
+					}
+					id: "1956941B5D94BC0C"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 100
+					id: "37783C3EF7D10345"
+				}
+				{
+					type: "command"
+					title: "2 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 2"
+					elevate_perms: true
+					silent: true
+					id: "6431C3768E54D13E"
+				}
+			]
+		}
+		{
+			id: "1EE4863D0B29F8A6"
+			title: "Separador eletrolítico"
+			x: 10.5d
+			y: 0.0d
+			description: ["Ele separa a água em hidrogênio e oxigênio. O oxigênio vai para a próxima etapa do minério, e o hidrogênio pode virar energia."]
+			dependencies: ["6884673C2C87D842"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:electrolytic_separator"
+					}
+					id: "1D7E3587FC0E5FCE"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 100
+					id: "5FF280932BF6895A"
+				}
+				{
+					type: "command"
+					title: "2 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 2"
+					elevate_perms: true
+					silent: true
+					id: "1F7C1AE6142AC780"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:basic_pressurized_tube"
+					}
+					count: 8
+					id: "5BEF1DA18A25D5D1"
+				}
+			]
+		}
+		{
+			id: "6EC0F7C593D53D6F"
+			title: "Minério em triplo"
+			x: 12.25d
+			y: 0.0d
+			description: ["A câmara de purificação usa oxigênio e tira três pedaços de cada minério."]
+			dependencies: ["1EE4863D0B29F8A6"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:purification_chamber"
+					}
+					id: "18949873C755B4F8"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 200
+					id: "408011D9258D90AF"
+				}
+				{
+					type: "command"
+					title: "5 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 5"
+					elevate_perms: true
+					silent: true
+					id: "2D21E5DADF392734"
+				}
+			]
+		}
+		{
+			id: "61AA13EE6B4DB59F"
+			title: "Fábricas"
+			x: 8.75d
+			y: 1.5d
+			description: ["Uma fábrica faz o trabalho de várias máquinas iguais. Use o instalador de nível numa máquina que você já tem."]
+			dependencies: ["7897CD5751E527B0"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:basic_tier_installer"
+					}
+					id: "10D2DB2EF7FBEBAF"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 100
+					id: "484730CFFB41FC0A"
+				}
+				{
+					type: "command"
+					title: "2 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 2"
+					elevate_perms: true
+					silent: true
+					id: "7DC21E99625750F8"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:upgrade_energy"
+					}
+					id: "11DFD04AFA512051"
+				}
+			]
+		}
+		{
+			id: "28E8FE762C5077A3"
+			title: "Obsidiana refinada"
+			x: 14.0d
+			y: 0.0d
+			description: ["É preciso infundir diamante na obsidiana e comprimir o pó com ósmio. Dela saem ferramentas e máquinas avançadas."]
+			dependencies: ["6EC0F7C593D53D6F"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:osmium_compressor"
+					}
+					id: "7FCA5F7C0917363A"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:ingot_refined_obsidian"
+					}
+					count: 4L
+					id: "1E3F369919CE5768"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 200
+					id: "1A99F7D25CE9C656"
+				}
+				{
+					type: "command"
+					title: "5 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 5"
+					elevate_perms: true
+					silent: true
+					id: "2D0290B4129B09D8"
+				}
+			]
+		}
+		{
+			id: "383D39165438523C"
+			title: "Desmontador atômico"
+			x: 15.75d
+			y: 0.0d
+			description: ["Uma ferramenta que serve de picareta, machado e pá, e gasta energia em vez de quebrar."]
+			dependencies: ["28E8FE762C5077A3"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:atomic_disassembler"
+					}
+					id: "74BD850FF25B2D3E"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 200
+					id: "60ED5C541F85270B"
+				}
+				{
+					type: "command"
+					title: "5 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 5"
+					elevate_perms: true
+					silent: true
+					id: "4A58ABB21FC02236"
+				}
+			]
+		}
+		{
+			id: "76FDAC871A71400D"
+			title: "Plástico"
+			x: 15.75d
+			y: 1.5d
+			description: ["O etileno vira plástico (HDPE) na câmara de reação pressurizada. A matéria-prima é biocombustível: triture plantas."]
+			dependencies: ["28E8FE762C5077A3"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:pressurized_reaction_chamber"
+					}
+					id: "6A44CC1515E9E8AE"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:hdpe_sheet"
+					}
+					count: 16L
+					id: "4A2EE7AD00BD2BDF"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 200
+					id: "4D24863165E4B0B0"
+				}
+				{
+					type: "command"
+					title: "5 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 5"
+					elevate_perms: true
+					silent: true
+					id: "23FBF1F6F58FA457"
+				}
+			]
+		}
+		{
+			id: "449C57BA5AF21302"
+			title: "Minerador digital"
+			x: 17.5d
+			y: 0.0d
+			description: ["Ele varre a área e traz só os minérios que você escolher no filtro, sem abrir túnel. Deixe longe das construções dos outros."]
+			dependencies: ["383D39165438523C"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:digital_miner"
+					}
+					id: "195A9947FB7D6051"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 300
+					id: "594212473605B0A4"
+				}
+				{
+					type: "command"
+					title: "10 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 10"
+					elevate_perms: true
+					silent: true
+					id: "132668EC98C36C9A"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:advanced_energy_cube"
+					}
+					id: "1C151C93F5D61D31"
+				}
+			]
+		}
+		{
+			id: "68B54700AD696331"
+			title: "Minério em quádruplo"
+			x: 17.5d
+			y: 1.5d
+			description: ["A câmara de injeção usa cloreto de hidrogênio. Você vai precisar de sal, que sai da evaporação térmica da água."]
+			dependencies: ["76FDAC871A71400D"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:chemical_injection_chamber"
+					}
+					id: "2657666F7C2AE690"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 300
+					id: "14C361171ACC970C"
+				}
+				{
+					type: "command"
+					title: "10 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 10"
+					elevate_perms: true
+					silent: true
+					id: "1182B6552D75D959"
+				}
+			]
+		}
+		{
+			id: "3AF0B930AC3EBDA3"
+			title: "Minério em quíntuplo"
+			x: 19.25d
+			y: 1.5d
+			description: ["É a última etapa: dissolver, lavar e cristalizar. Prepare ácido sulfúrico."]
+			dependencies: ["68B54700AD696331"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:chemical_dissolution_chamber"
+					}
+					id: "545BE34BA9F7701C"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:chemical_washer"
+					}
+					id: "13EC29CF0A9D80AB"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:chemical_crystallizer"
+					}
+					id: "6FB8BB02966896CD"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 300
+					id: "5FD390DF8ECCE935"
+				}
+				{
+					type: "command"
+					title: "10 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 10"
+					elevate_perms: true
+					silent: true
+					id: "300EC54E23D0CEF1"
+				}
+			]
+		}
+		{
+			id: "516E66D08596E682"
+			title: "Reator de fissão"
+			x: 21.0d
+			y: 1.5d
+			description: ["Ele rende muita energia, mas pode explodir e espalhar radiação. Monte longe das bases, confira o resfriamento e tenha o traje de proteção."]
+			dependencies: ["3AF0B930AC3EBDA3"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:hazmat_mask"
+					}
+					id: "7FA4603FBA3A072B"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:hazmat_gown"
+					}
+					id: "6A50C5390FECE963"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:hazmat_pants"
+					}
+					id: "1199D36B328433E7"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:hazmat_boots"
+					}
+					id: "22978AA9D73BE920"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanismgenerators:fission_reactor_port"
+					}
+					id: "71C59BA503946848"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanismgenerators:fission_fuel_assembly"
+					}
+					id: "7D53AA4006225CAE"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 300
+					id: "53F07878727C9053"
+				}
+				{
+					type: "command"
+					title: "10 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 10"
+					elevate_perms: true
+					silent: true
+					id: "594A670F3B0C6E34"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:geiger_counter"
+					}
+					id: "57B5FE9BB9BD6255"
+				}
+			]
+		}
+		{
+			id: "7535C6226E9CAE8C"
+			title: "Polônio"
+			x: 22.75d
+			y: 1.5d
+			description: ["O lixo nuclear, tratado no ativador solar de nêutrons, vira polônio. É o ingrediente do que há de melhor no mod."]
+			dependencies: ["516E66D08596E682"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:pellet_polonium"
+					}
+					count: 4L
+					id: "45506B405110565B"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 300
+					id: "5B1EC4ABF43861D2"
+				}
+				{
+					type: "command"
+					title: "10 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 10"
+					elevate_perms: true
+					silent: true
+					id: "2E132B4266CAFA8C"
+				}
+			]
+		}
+		{
+			id: "1F8114A278FB7206"
+			title: "MekaSuit"
+			x: 24.5d
+			y: 1.5d
+			shape: "gear"
+			size: 1.5d
+			description: ["A armadura de energia. Instale os módulos na estação de modificação."]
+			dependencies: ["7535C6226E9CAE8C"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:modification_station"
+					}
+					id: "1EFEBEC52276BA70"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:mekasuit_bodyarmor"
+					}
+					id: "10B181428DF9AFFB"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 500
+					id: "50AE3BC27D9666C6"
+				}
+				{
+					type: "command"
+					title: "25 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 25"
+					elevate_perms: true
+					silent: true
+					id: "4DD8CD9D8850857E"
+				}
+			]
+		}
+		{
+			id: "1EAC6417AFD674A0"
+			title: "Fusão"
+			x: 24.5d
+			y: 3.0d
+			shape: "gear"
+			size: 1.5d
+			description: ["O reator de fusão começa com um hohlraum cheio de combustível e um disparo de laser. Depois de aceso, ele se mantém sozinho."]
+			dependencies: ["7535C6226E9CAE8C"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanismgenerators:fusion_reactor_controller"
+					}
+					id: "2ABBACD1D85A8D1A"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanismgenerators:hohlraum"
+					}
+					id: "48B107BC078AA88C"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 500
+					id: "190FDD1E2EF33AAD"
+				}
+				{
+					type: "command"
+					title: "25 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 25"
+					elevate_perms: true
+					silent: true
+					id: "5A68ED982DC32441"
+				}
+			]
+		}
+	]
+	images: [ ]
+	quest_links: [ ]
+}

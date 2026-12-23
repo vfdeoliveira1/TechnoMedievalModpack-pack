@@ -1,0 +1,476 @@
+{
+	id: "1609706095C1FE2D"
+	group: "7F32AF048D19B0E3"
+	order_index: 3
+	filename: "oficio_pw"
+	title: "Powah"
+	icon: "powah:energizing_orb"
+	subtitle: ["Geração e armazenamento de energia, do forno ao reator."]
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			id: "738D29BE889889A1"
+			title: "Uraninita"
+			x: 0.0d
+			y: 0.0d
+			description: ["Um minério verde e brilhante. Também é o combustível do reator."]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "powah:uraninite"
+					}
+					count: 8L
+					id: "561C9E50257B6E55"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 50
+					id: "291621254B99C589"
+				}
+			]
+		}
+		{
+			id: "32F1C5C5508FDD9F"
+			title: "Pasta dielétrica"
+			x: 1.75d
+			y: 0.0d
+			description: ["Barro, carvão e lava. Dela saem as carcaças e os capacitores."]
+			dependencies: ["738D29BE889889A1"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "powah:dielectric_paste"
+					}
+					count: 16L
+					id: "138B5D115F179C43"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "powah:dielectric_casing"
+					}
+					id: "680C513C75881415"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 50
+					id: "303BFA63FFC732B0"
+				}
+			]
+		}
+		{
+			id: "422B7C2DB77657E8"
+			title: "Furnator"
+			x: 3.5d
+			y: 0.0d
+			description: ["O gerador mais simples: queima carvão e madeira."]
+			dependencies: ["32F1C5C5508FDD9F"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "powah:furnator_starter"
+					}
+					id: "3DAF0BD2A2225E35"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 50
+					id: "324F0C9BF5E8584C"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "powah:energy_cable_starter"
+					}
+					count: 8
+					id: "7CFB390BAEEB0E9D"
+				}
+			]
+		}
+		{
+			id: "1BB657BBA50F289A"
+			title: "Orbe energizante"
+			x: 5.25d
+			y: 0.0d
+			description: ["Aponte as varas para o orbe e coloque os itens dentro dele. A energia transforma o material."]
+			dependencies: ["422B7C2DB77657E8"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "powah:energizing_orb"
+					}
+					id: "699AE7ED4A667725"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "powah:energizing_rod_starter"
+					}
+					id: "72CE0EA39944BC85"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 100
+					id: "6D9FD7F4C4BE8366"
+				}
+				{
+					type: "command"
+					title: "2 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 2"
+					elevate_perms: true
+					silent: true
+					id: "654EDCF1B8C61981"
+				}
+			]
+		}
+		{
+			id: "52ADDBBA30B82268"
+			title: "Aço energizado"
+			x: 7.0d
+			y: 0.0d
+			description: ["Ferro e ouro no orbe. É o material do segundo nível."]
+			dependencies: ["1BB657BBA50F289A"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "powah:steel_energized"
+					}
+					count: 8L
+					id: "48417E365E073FE4"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 100
+					id: "202726CF9A156B60"
+				}
+				{
+					type: "command"
+					title: "2 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 2"
+					elevate_perms: true
+					silent: true
+					id: "242A143720A3558F"
+				}
+			]
+		}
+		{
+			id: "4D292BDF46AAD78A"
+			title: "Outras fontes"
+			x: 5.25d
+			y: 1.5d
+			description: ["O magmator queima lava, e o painel solar trabalha de dia. Escolha o que combina com a sua base."]
+			dependencies: ["422B7C2DB77657E8"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "powah:magmator_starter"
+								}
+								{
+									Count: 1b
+									id: "powah:solar_panel_starter"
+								}
+							]
+						}
+					}
+					title: "Fazer um magmator ou um painel solar"
+					id: "25C09D9525156C64"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 50
+					id: "63400669A93866F4"
+				}
+			]
+		}
+		{
+			id: "52EBAE7A13AC497F"
+			title: "Célula de energia"
+			x: 8.75d
+			y: 0.0d
+			description: ["Guarda a energia que sobrar."]
+			dependencies: ["52ADDBBA30B82268"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "powah:energy_cell_basic"
+					}
+					id: "79FF7B4BAF52971D"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 100
+					id: "18F1C2C9862D0A5D"
+				}
+				{
+					type: "command"
+					title: "2 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 2"
+					elevate_perms: true
+					silent: true
+					id: "241481D694F246EC"
+				}
+			]
+		}
+		{
+			id: "458262A7DED14C98"
+			title: "Cristal flamejante"
+			x: 8.75d
+			y: 1.5d
+			description: ["Pó de Blaze no orbe."]
+			dependencies: ["52ADDBBA30B82268"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "powah:crystal_blazing"
+					}
+					count: 4L
+					id: "26A9FCE0FD7C2C18"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 100
+					id: "57287FD01B09AAC6"
+				}
+				{
+					type: "command"
+					title: "2 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 2"
+					elevate_perms: true
+					silent: true
+					id: "45CF74984D4FB4B6"
+				}
+			]
+		}
+		{
+			id: "5B978B63D4E01F50"
+			title: "Cristal niótico"
+			x: 10.5d
+			y: 1.5d
+			description: ["Diamante no orbe, com bem mais energia. Uma vara melhor encurta a espera."]
+			dependencies: ["458262A7DED14C98"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "powah:crystal_niotic"
+					}
+					count: 4L
+					id: "6792F4F06D0FCA9C"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 200
+					id: "7C3B9EA02EAA720B"
+				}
+				{
+					type: "command"
+					title: "5 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 5"
+					elevate_perms: true
+					silent: true
+					id: "15DF55573E98AD40"
+				}
+			]
+		}
+		{
+			id: "183BA4F267653C87"
+			title: "Reator"
+			x: 8.75d
+			y: -1.5d
+			description: ["São 36 blocos no total. Ele usa uraninita e precisa de resfriamento, mas não espalha radiação."]
+			dependencies: ["52ADDBBA30B82268"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "powah:reactor_starter"
+					}
+					count: 36L
+					id: "28A977E2990BCDDC"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 200
+					id: "6785EDD8C3618093"
+				}
+				{
+					type: "command"
+					title: "5 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 5"
+					elevate_perms: true
+					silent: true
+					id: "15F4DEB941A7843C"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "powah:uraninite"
+					}
+					count: 16
+					id: "712BAF8D4541461F"
+				}
+			]
+		}
+		{
+			id: "53972C4ED2FAFFA7"
+			title: "Cristal espirituoso"
+			x: 12.25d
+			y: 1.5d
+			description: ["Esmeralda no orbe, com um milhão de energia."]
+			dependencies: ["5B978B63D4E01F50"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "powah:crystal_spirited"
+					}
+					count: 4L
+					id: "17900492CE8B9144"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 200
+					id: "419E00FE22B54576"
+				}
+				{
+					type: "command"
+					title: "5 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 5"
+					elevate_perms: true
+					silent: true
+					id: "4A2C3B23883E5064"
+				}
+			]
+		}
+		{
+			id: "2486F4466CFC81C4"
+			title: "Energia sem fio"
+			x: 12.25d
+			y: 3.0d
+			description: ["A célula do ender compartilha a mesma reserva em qualquer lugar."]
+			dependencies: ["5B978B63D4E01F50"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "powah:ender_cell_starter"
+					}
+					id: "35FE43AB34CAAD70"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 200
+					id: "1C6610B8BA5616E0"
+				}
+				{
+					type: "command"
+					title: "5 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 5"
+					elevate_perms: true
+					silent: true
+					id: "59FA747C31BE9710"
+				}
+			]
+		}
+		{
+			id: "5612FE15EA48FD85"
+			title: "Cristal nitro"
+			x: 14.0d
+			y: 1.5d
+			shape: "gear"
+			size: 1.5d
+			description: ["Estrela do Nether, redstone e blocos de cristal flamejante, com vinte milhões de energia. É o topo do mod."]
+			dependencies: ["53972C4ED2FAFFA7"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "powah:crystal_nitro"
+					}
+					id: "214666880290750C"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 500
+					id: "54CB5B9088E46556"
+				}
+				{
+					type: "command"
+					title: "25 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 25"
+					elevate_perms: true
+					silent: true
+					id: "64DF03C8704506BB"
+				}
+			]
+		}
+	]
+	images: [ ]
+	quest_links: [ ]
+}

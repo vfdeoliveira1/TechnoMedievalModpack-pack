@@ -1,0 +1,672 @@
+{
+	id: "34F6EB1914FB8611"
+	group: "7F32AF048D19B0E3"
+	order_index: 2
+	filename: "oficio_ae"
+	title: "Applied Energistics 2"
+	icon: "ae2:controller"
+	subtitle: ["Todo o seu estoque num terminal só, com fabricação automática."]
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			id: "66A8DCD700DD9A1E"
+			title: "Certus"
+			x: 0.0d
+			y: 0.0d
+			description: ["O quartzo certus cresce em cristais, dentro dos meteoritos. A bússola de meteorito aponta para o mais próximo."]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:certus_quartz_crystal"
+					}
+					count: 8L
+					id: "589A2CECC71DC348"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:meteorite_compass"
+					}
+					id: "2F7D0F7809B9B26D"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 50
+					id: "79F9CB376C914671"
+				}
+			]
+		}
+		{
+			id: "7E09B2459A520DC2"
+			title: "As prensas"
+			x: 1.75d
+			y: 0.0d
+			description: ["No centro do meteorito há um cubo misterioso. Quebre-o para achar as prensas, e guarde bem: elas não se gastam."]
+			dependencies: ["66A8DCD700DD9A1E"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:logic_processor_press"
+					}
+					id: "2E08354466E2C9B0"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:calculation_processor_press"
+					}
+					id: "4345D5BBFBD1526E"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:engineering_processor_press"
+					}
+					id: "12F6129A8FDD3603"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:silicon_press"
+					}
+					id: "7F4650A17FFB0568"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 100
+					id: "18B7BEE36B7717EF"
+				}
+				{
+					type: "command"
+					title: "2 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 2"
+					elevate_perms: true
+					silent: true
+					id: "4637A02F1974929C"
+				}
+			]
+		}
+		{
+			id: "2639B778732C1E34"
+			title: "Fluix"
+			x: 1.75d
+			y: 1.5d
+			description: ["Carregue o certus no carregador e jogue na água com redstone e quartzo do Nether."]
+			dependencies: ["66A8DCD700DD9A1E"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:charger"
+					}
+					id: "108C06BA88DF8F29"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:fluix_crystal"
+					}
+					count: 8L
+					id: "302A8FE735E67F98"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 100
+					id: "33E33C58249E661F"
+				}
+				{
+					type: "command"
+					title: "2 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 2"
+					elevate_perms: true
+					silent: true
+					id: "42BA3A08C3C9D75F"
+				}
+			]
+		}
+		{
+			id: "5842E2EC28745818"
+			title: "Processadores"
+			x: 3.5d
+			y: 0.0d
+			description: ["O gravador imprime os circuitos com as prensas. Todo o resto do mod usa os três processadores."]
+			dependencies: [
+				"7E09B2459A520DC2"
+				"2639B778732C1E34"
+			]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:inscriber"
+					}
+					id: "31B180FA067A5806"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:logic_processor"
+					}
+					id: "661972A8398EC1A5"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:calculation_processor"
+					}
+					id: "1E21F31462E19071"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:engineering_processor"
+					}
+					id: "1CAAE6219DFCCCF5"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 100
+					id: "122EDB4C7116FC3A"
+				}
+				{
+					type: "command"
+					title: "2 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 2"
+					elevate_perms: true
+					silent: true
+					id: "39B0B8978C38D9E4"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:silicon"
+					}
+					count: 8
+					id: "2C3C83AA44048B0D"
+				}
+			]
+		}
+		{
+			id: "6728917B02A28B80"
+			title: "A primeira rede"
+			x: 5.25d
+			y: 0.0d
+			description: ["Um receptor de energia, um drive com uma célula e um terminal, ligados por cabo. Tudo o que entrar aparece na tela."]
+			dependencies: ["5842E2EC28745818"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:energy_acceptor"
+					}
+					id: "30B973DC6A8A0BDC"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:drive"
+					}
+					id: "1BEADD5420CC0A32"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:item_storage_cell_1k"
+					}
+					id: "63E3DBF1B651C6B8"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:terminal"
+					}
+					id: "56BC66C371E51D0B"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 200
+					id: "7F5D26F7BF072367"
+				}
+				{
+					type: "command"
+					title: "5 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 5"
+					elevate_perms: true
+					silent: true
+					id: "157FEBA57A954BB4"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:fluix_glass_cable"
+					}
+					count: 16
+					id: "1B78ECFEFBD90231"
+				}
+			]
+		}
+		{
+			id: "1AC0968B906CBB3D"
+			title: "Terminal de fabricação"
+			x: 7.0d
+			y: 0.0d
+			description: ["Uma mesa de trabalho que usa direto o estoque da rede."]
+			dependencies: ["6728917B02A28B80"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:crafting_terminal"
+					}
+					id: "2ABD961EA64F96E0"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 100
+					id: "272B9D091E671371"
+				}
+				{
+					type: "command"
+					title: "2 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 2"
+					elevate_perms: true
+					silent: true
+					id: "631223B744AFD7B5"
+				}
+			]
+		}
+		{
+			id: "4DAE20EC1056CAB2"
+			title: "Controlador"
+			x: 7.0d
+			y: 1.5d
+			description: ["Sem ele, a rede aguenta 8 aparelhos. Com ele, cada lado oferece 32 canais."]
+			dependencies: ["6728917B02A28B80"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:controller"
+					}
+					id: "18EEFAFA0618424A"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 200
+					id: "6B0AC588001FDEAA"
+				}
+				{
+					type: "command"
+					title: "5 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 5"
+					elevate_perms: true
+					silent: true
+					id: "3E6BF737BF93AFA9"
+				}
+			]
+		}
+		{
+			id: "42D3C855970306A7"
+			title: "Entrar e sair"
+			x: 8.75d
+			y: 1.5d
+			description: ["O barramento de importação puxa itens para a rede, e o de exportação manda para as máquinas. O de armazenamento lê um baú que já existe."]
+			dependencies: ["4DAE20EC1056CAB2"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:import_bus"
+					}
+					id: "595BB5555C379CC9"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:export_bus"
+					}
+					id: "11A7D6741F4C28C2"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:storage_bus"
+					}
+					id: "4F32CFF651F5EC54"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 100
+					id: "4B9BA882E8EF94AB"
+				}
+				{
+					type: "command"
+					title: "2 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 2"
+					elevate_perms: true
+					silent: true
+					id: "1071E69256391B44"
+				}
+			]
+		}
+		{
+			id: "13787FA993273FD0"
+			title: "Cristais em casa"
+			x: 8.75d
+			y: 3.0d
+			description: ["O acelerador de crescimento, ao lado do cristal que brota, evita novas viagens atrás de meteoritos."]
+			dependencies: ["4DAE20EC1056CAB2"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:growth_accelerator"
+					}
+					count: 2L
+					id: "3CC2B3EDA250561A"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 200
+					id: "1A2CFD47379AE1AD"
+				}
+				{
+					type: "command"
+					title: "5 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 5"
+					elevate_perms: true
+					silent: true
+					id: "2593EC3ED37B0C76"
+				}
+			]
+		}
+		{
+			id: "776CC1380A4371E2"
+			title: "Fabricação automática"
+			x: 10.5d
+			y: 0.0d
+			description: ["Grave a receita num molde, ponha no provedor e ligue ao montador molecular. A unidade de fabricação calcula o pedido."]
+			dependencies: [
+				"1AC0968B906CBB3D"
+				"42D3C855970306A7"
+			]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:pattern_provider"
+					}
+					id: "1EEDF13A182763A9"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:molecular_assembler"
+					}
+					id: "683A42C1DEC87B47"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:crafting_unit"
+					}
+					id: "1B87F7AC09C9CE94"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:1k_crafting_storage"
+					}
+					id: "10C088325CD1FF73"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:pattern_encoding_terminal"
+					}
+					id: "6DC2E43CB278B005"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 300
+					id: "43A55D875C70085A"
+				}
+				{
+					type: "command"
+					title: "10 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 10"
+					elevate_perms: true
+					silent: true
+					id: "2D73381CA6F04289"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:blank_pattern"
+					}
+					count: 16
+					id: "17CB34B147D11B73"
+				}
+			]
+		}
+		{
+			id: "7FFD9034375F04CE"
+			title: "Mais espaço"
+			x: 10.5d
+			y: 1.5d
+			description: ["Células maiores guardam mais da mesma coisa. O limite de 63 tipos por célula continua."]
+			dependencies: ["42D3C855970306A7"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:item_storage_cell_16k"
+					}
+					id: "2F8D24710AB4EECE"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 200
+					id: "12BA2EC7722170C7"
+				}
+				{
+					type: "command"
+					title: "5 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 5"
+					elevate_perms: true
+					silent: true
+					id: "48384931E20A1D7E"
+				}
+			]
+		}
+		{
+			id: "1B0E5F91A9FB34D7"
+			title: "Produtos químicos"
+			x: 12.25d
+			y: 1.5d
+			description: ["A célula química guarda os gases do Mekanism na mesma rede."]
+			dependencies: ["7FFD9034375F04CE"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "appmek:chemical_storage_cell_1k"
+					}
+					id: "57D3C7C5447A71F0"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 200
+					id: "3E05D91B56DD3EFD"
+				}
+				{
+					type: "command"
+					title: "5 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 5"
+					elevate_perms: true
+					silent: true
+					id: "73846C469EE550A3"
+				}
+			]
+		}
+		{
+			id: "4FC586620D40E2F3"
+			title: "Sem fio"
+			x: 12.25d
+			y: 0.0d
+			description: ["Ligue o terminal ao ponto de acesso e use a rede andando pela base."]
+			dependencies: ["776CC1380A4371E2"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:wireless_access_point"
+					}
+					id: "7B3315E924B68CC2"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:wireless_crafting_terminal"
+					}
+					id: "1FBFF59959E018C2"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 300
+					id: "44E65DC3E170AA59"
+				}
+				{
+					type: "command"
+					title: "10 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 10"
+					elevate_perms: true
+					silent: true
+					id: "5ECEB584C5E819A2"
+				}
+			]
+		}
+		{
+			id: "218A3A053C030A2F"
+			title: "Anel quântico"
+			x: 14.0d
+			y: 0.0d
+			shape: "gear"
+			size: 1.5d
+			description: ["Dois anéis ligam redes a qualquer distância, até entre dimensões."]
+			dependencies: ["4FC586620D40E2F3"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:quantum_ring"
+					}
+					count: 8L
+					id: "4438D7AC60ECD016"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:quantum_link"
+					}
+					id: "16B8CB2AD65BF26B"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 500
+					id: "148393449C5DA3A7"
+				}
+				{
+					type: "command"
+					title: "25 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 25"
+					elevate_perms: true
+					silent: true
+					id: "1824459400E9C0A8"
+				}
+			]
+		}
+	]
+	images: [ ]
+	quest_links: [ ]
+}

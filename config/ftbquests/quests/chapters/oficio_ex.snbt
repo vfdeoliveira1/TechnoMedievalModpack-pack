@@ -1,0 +1,430 @@
+{
+	id: "3BC70A4BA37414B6"
+	group: "7F32AF048D19B0E3"
+	order_index: 12
+	filename: "oficio_ex"
+	title: "Lugares profundos"
+	icon: "alexscaves:cave_codex"
+	subtitle: ["As cavernas do Alex's Caves e a dimensão de Deeper and Darker."]
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			id: "533DD3D486F80D59"
+			title: "Tábua da caverna"
+			x: 0.0d
+			y: 0.0d
+			description: ["Aparece nas cabanas de explorador, embaixo da terra. A mesa de espeleologia decifra a tábua."]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "alexscaves:cave_tablet"
+					}
+					id: "169EB5435BABA964"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "alexscaves:spelunkery_table"
+					}
+					id: "4C635F2E394061E6"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 50
+					id: "44A4598A3F687210"
+				}
+			]
+		}
+		{
+			id: "7A60169A9E97D4DC"
+			title: "Mapa de caverna"
+			x: 1.75d
+			y: 0.0d
+			description: ["O códice decifrado vira um mapa que leva até a caverna daquele tipo."]
+			dependencies: ["533DD3D486F80D59"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "alexscaves:cave_codex"
+					}
+					id: "11712A829F6FA359"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "alexscaves:cave_map"
+					}
+					id: "476F28BF5490A5CC"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 100
+					id: "19E586D099EB9E73"
+				}
+				{
+					type: "command"
+					title: "2 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 2"
+					elevate_perms: true
+					silent: true
+					id: "15C1BDBD0AF86356"
+				}
+			]
+		}
+		{
+			id: "1FA1C2514DF80394"
+			title: "Caverna magnética"
+			x: 3.5d
+			y: 0.0d
+			description: ["O chão puxa e empurra metal. Tirar a armadura de ferro ajuda."]
+			dependencies: ["7A60169A9E97D4DC"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "alexscaves:azure_neodymium_ingot"
+					}
+					id: "409A7345969E0834"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "alexscaves:scarlet_neodymium_ingot"
+					}
+					id: "60275F0B62632470"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 200
+					id: "438102F8BD2A8FDE"
+				}
+				{
+					type: "command"
+					title: "5 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 5"
+					elevate_perms: true
+					silent: true
+					id: "3B510501F5B0AC29"
+				}
+			]
+		}
+		{
+			id: "1A1CE518C9A6C6D9"
+			title: "Caverna primordial"
+			x: 3.5d
+			y: 1.5d
+			description: ["Dinossauros vivos. Alguns podem ser criados desde o ovo."]
+			dependencies: ["7A60169A9E97D4DC"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "alexscaves:vallumraptor_egg"
+								}
+								{
+									Count: 1b
+									id: "alexscaves:subterranodon_egg"
+								}
+								{
+									Count: 1b
+									id: "alexscaves:tremorsaurus_egg"
+								}
+								{
+									Count: 1b
+									id: "alexscaves:grottoceratops_egg"
+								}
+								{
+									Count: 1b
+									id: "alexscaves:relicheirus_egg"
+								}
+							]
+						}
+					}
+					title: "Ter um ovo de dinossauro"
+					id: "1E5A4ED1457CE69A"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 200
+					id: "1E54E47F2883D2AF"
+				}
+				{
+					type: "command"
+					title: "5 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 5"
+					elevate_perms: true
+					silent: true
+					id: "2618668D598066EB"
+				}
+			]
+		}
+		{
+			id: "6B28B7419E9B79B6"
+			title: "Caverna tóxica"
+			x: 3.5d
+			y: -1.5d
+			description: ["Há radiação. Entre com o traje completo."]
+			dependencies: ["7A60169A9E97D4DC"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "alexscaves:hazmat_mask"
+					}
+					id: "5DDDD1DF5FB1ACB1"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "alexscaves:hazmat_chestplate"
+					}
+					id: "7BEFA0B83581655A"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "alexscaves:hazmat_leggings"
+					}
+					id: "44109AC1D116E299"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "alexscaves:hazmat_boots"
+					}
+					id: "7AA0D8EA793BB8CF"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "alexscaves:uranium"
+					}
+					id: "10018AAE66652E30"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 200
+					id: "7F85FB1174E57FB8"
+				}
+				{
+					type: "command"
+					title: "5 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 5"
+					elevate_perms: true
+					silent: true
+					id: "218A05656790109B"
+				}
+			]
+		}
+		{
+			id: "4621D368E7D982D7"
+			title: "Fossa abissal"
+			x: 3.5d
+			y: 3.0d
+			description: ["Fica no fundo do oceano. O submarino aguenta a pressão."]
+			dependencies: ["7A60169A9E97D4DC"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "alexscaves:submarine"
+					}
+					id: "154C59F69386EA39"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 200
+					id: "5925430264641F92"
+				}
+				{
+					type: "command"
+					title: "5 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 5"
+					elevate_perms: true
+					silent: true
+					id: "6903428F22B71710"
+				}
+			]
+		}
+		{
+			id: "1DD929A97183B805"
+			title: "Caverna esquecida"
+			x: 3.5d
+			y: -3.0d
+			description: ["Quase não há luz, e o que vive lá prefere assim."]
+			dependencies: ["7A60169A9E97D4DC"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "alexscaves:pure_darkness"
+					}
+					id: "4A216F06A0431857"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 300
+					id: "1E1277C01E13DE89"
+				}
+				{
+					type: "command"
+					title: "10 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 10"
+					elevate_perms: true
+					silent: true
+					id: "775C204B4392BEA5"
+				}
+			]
+		}
+		{
+			id: "69E1CA175E8BC86F"
+			title: "Cidade ancestral"
+			x: 0.0d
+			y: 1.5d
+			description: ["O Warden deixa cair o coração das profundezas. Ele abre o portal que fica no centro da cidade."]
+			tasks: [
+				{
+					type: "kill"
+					entity: "minecraft:warden"
+					value: 1L
+					id: "30494694D88A4A28"
+				}
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "deeperdarker:heart_of_the_deep"
+					}
+					id: "66F825B26C84F1FE"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 300
+					id: "760E7CA311F6CD78"
+				}
+				{
+					type: "command"
+					title: "10 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 10"
+					elevate_perms: true
+					silent: true
+					id: "4B97F24847F10B9F"
+				}
+			]
+		}
+		{
+			id: "78C42DF44A5D04C0"
+			title: "O Outro Lado"
+			x: 1.75d
+			y: 1.5d
+			description: ["Do outro lado do portal há uma dimensão inteira de sculk."]
+			dependencies: ["69E1CA175E8BC86F"]
+			tasks: [
+				{
+					type: "dimension"
+					dimension: "deeperdarker:otherside"
+					id: "1DB8E257054C887C"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 300
+					id: "490B2DA35A330A73"
+				}
+				{
+					type: "command"
+					title: "10 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 10"
+					elevate_perms: true
+					silent: true
+					id: "1BEDF516DE7DB3E9"
+				}
+			]
+		}
+		{
+			id: "100D47131D2C2538"
+			title: "Armadura do Warden"
+			x: 3.5d
+			y: 4.5d
+			shape: "gear"
+			size: 1.5d
+			description: ["Feita com a carapaça, sobre netherite."]
+			dependencies: ["78C42DF44A5D04C0"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "deeperdarker:warden_chestplate"
+					}
+					id: "623ACBF2A3B53544"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 500
+					id: "724E4DA1A837BE2F"
+				}
+				{
+					type: "command"
+					title: "25 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 25"
+					elevate_perms: true
+					silent: true
+					id: "18C73B5C09225915"
+				}
+			]
+		}
+	]
+	images: [ ]
+	quest_links: [ ]
+}
