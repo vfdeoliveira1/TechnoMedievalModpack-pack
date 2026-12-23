@@ -186,7 +186,7 @@ hash = "fc5603ba533d320c26a425da7cf37df923a20052265da28f91070e9970fbb108"
 
 [[files]]
 file = "kubejs/server_scripts/campanha_base.js"
-hash = "9ad73b9119963b371efbe5cb764390be996a103fe3aacd4cf4fae35995c2292a"
+hash = "a75b54d7e9eea2281ecacb976c0fdcdf404b3a00c375082499007da1d89d5124"
 
 [[files]]
 file = "kubejs/server_scripts/campanha_placar.js"
@@ -194,7 +194,7 @@ hash = "05f5f07939700f942151897c1262d1dbe46085b576271aba070094285398ced9"
 
 [[files]]
 file = "kubejs/server_scripts/coliseu/desafio.js"
-hash = "488323916a661dca3ebe6007186d5f36c33068f223e7d8e104f80f24a6572c77"
+hash = "c1be614bea936e6a0b0372c281bc777bc4a6e1e879e07931c19980194494e1b2"
 
 [[files]]
 file = "kubejs/server_scripts/coliseu/falas.js"

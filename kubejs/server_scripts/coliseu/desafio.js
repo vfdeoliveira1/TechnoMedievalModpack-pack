@@ -44,8 +44,15 @@ function colNomes(server) { let n = colGente(server).map(p => String(p.username)
 function colTexto(server, cod) { return COL_FALAS[cod].split('{nome}').join(colNomes(server)) }
 // Quem ouve: todo mundo perto do coliseu, não só quem luta.
 function colPublico(server) { let c = colCentro(server); let r = []; server.players.forEach(p => { if (p.level.dimension == 'minecraft:overworld' && Math.pow(p.x - c[0], 2) + Math.pow(p.z - c[2], 2) < 75 * 75) r.push(p) }); return r }
-function colJasper(server, cod) { campAnuncio(colPublico(server), 'Jasper Quill', colTexto(server, cod)) }
-function colDiz(server, quem, cod) { campFala(colPublico(server), quem, colTexto(server, cod)) }
+// Quem fala -> o personagem que está no mundo agora (o de luta vem antes do parado).
+const COL_VOZES = { 'Jasper Quill': ['jasper'], 'Tratador': ['tratador'], 'Nell Barrow': ['nell'], 'Oswin Tate': ['oswin_ferido', 'oswin'], 'Bram Ferro-Partido': ['bram_rendido', 'bram_luta', 'bram'] }
+function colQuem(server, nome) {
+  let l = COL_VOZES[nome] || []
+  for (let i = 0; i < l.length; i++) { let e = colAcha(server, 'coliseu_' + l[i]); if (e) return e }
+  return null
+}
+function colJasper(server, cod) { campAnuncio(colPublico(server), 'Jasper Quill', colTexto(server, cod), colQuem(server, 'Jasper Quill')) }
+function colDiz(server, quem, cod) { campFala(colPublico(server), quem, colTexto(server, cod), colQuem(server, quem), quem == 'Tratador') }
 function colUma(server, quem, cod) { if (COL.feito[cod]) return; COL.feito[cod] = true; colDiz(server, quem, cod) }
 function colDepois(ticks, f) { COL.fila.push({ t: ticks, f: f }) }
 function colSom(server, som, vol, tom) { let c = colCentro(server); server.runCommandSilent('playsound ' + som + ' master @a ' + c[0] + ' ' + (c[1] + 4) + ' ' + c[2] + ' ' + vol + ' ' + tom) }
@@ -306,7 +313,7 @@ function colCair(p) {
   let op = [['Nell Barrow', '5.18'], ['Nell Barrow', '5.19'], ['Oswin Tate', '5.20']]
   if (contraBram) op.push(['Bram Ferro-Partido', '5.21'])
   let f = op[Math.floor(Math.random() * op.length)]
-  server.scheduleInTicks(30, () => campFala([p], f[0], COL_FALAS[f[1]]))
+  server.scheduleInTicks(30, () => campFala([p], f[0], COL_FALAS[f[1]], colQuem(server, f[0]), false))
 }
 function colRecomecar(server) {
   colLimparLuta(server)
