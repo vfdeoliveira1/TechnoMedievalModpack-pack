@@ -1,0 +1,13 @@
+name = "EntityJS"
+filename = "entityjs-forge-0.7.7.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/OvPZ16yX/versions/NDN1Fmtq/entityjs-forge-0.7.7.jar"
+hash-format = "sha512"
+hash = "44a003e6d99041d99503abe03b3e1aa58da98151c354156b3b555628d82c4da5bed050d69d58034cce6c8cd4218f6fbea649a7f3c0be812d176d57c7009a11ab"
+
+[update]
+[update.modrinth]
+mod-id = "OvPZ16yX"
+version = "NDN1Fmtq"

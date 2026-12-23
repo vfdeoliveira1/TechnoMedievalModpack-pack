@@ -323,6 +323,11 @@ hash = "0b1fe390c21461432aa4fbd4a7f861b6d7c9c53d5f1797aec3b6ed31c9c58472"
 metafile = true
 
 [[files]]
+file = "mods/entityjs.pw.toml"
+hash = "f97616e34b284ee16ca737345d0c7509b132fd956872bed055158c5b12967876"
+metafile = true
+
+[[files]]
 file = "mods/epic-fight-invincible-lib.pw.toml"
 hash = "c826c180ac4e1c2c0577fcba79bd3f0ddd9854ce566f4e74244e4ebdf136e79d"
 metafile = true
@@ -390,6 +395,11 @@ metafile = true
 [[files]]
 file = "mods/ftb-teams-forge.pw.toml"
 hash = "efda76423b21f9bfab4ad8d0411f0b06a199ab7e3e12ca16dc0586c1828b8f07"
+metafile = true
+
+[[files]]
+file = "mods/ftb-xmod-compat.pw.toml"
+hash = "39e65bf3c47517cdb2f9b4b49c6632dd56db797744faaf8b1a3726b1b95aacb4"
 metafile = true
 
 [[files]]
