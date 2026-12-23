@@ -923,7 +923,8 @@
 			y: 6.0d
 			description: [
 				"Uma armadura acima do ferro, &lde qualquer mod&r: diamante, aço (Mekanism Tools),"
-				"aço de mana (Botania), prata (Ice and Fire) ou armadura de mago (Iron's Spells)."
+				"aço de mana (Botania), prata (Ice and Fire), armadura de placas de cavaleiro (Epic Knights)"
+				"ou armadura de mago (Iron's Spells)."
 				"&7O peitoral basta."
 			]
 			dependencies: ["FCBFC7300C6005C5"]
@@ -973,6 +974,50 @@
 									Count: 1b
 									id: "irons_spellbooks:priest_chestplate"
 								}
+								{
+									Count: 1b
+									id: "magistuarmory:platemail_chestplate"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:halfarmor_chestplate"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:knight_chestplate"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:gothic_chestplate"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:maximilian_chestplate"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:kastenbrust_chestplate"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:jousting_chestplate"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:cuirassier_chestplate"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:wingedhussar_chestplate"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:xivcenturyknight_chestplate"
+								}
+								{
+									Count: 1b
+									id: "soulsweapons:soul_ingot_chestplate"
+								}
 							]
 						}
 					}
@@ -1011,7 +1056,10 @@
 			title: "Arma digna"
 			x: 6.0d
 			y: 6.0d
-			description: ["Uma arma acima do ferro, de qualquer tipo: diamante, aço, aço de mana, prata ou um livro de feitiços melhor."]
+			description: [
+				"Uma arma acima do ferro, &lde qualquer tipo&r: diamante, aço, aço de mana, prata ou um livro de feitiços melhor."
+				"Também valem as armas do Epic Knights, Spartan Weaponry, Weapons of Miracles e Marium's."
+			]
 			dependencies: ["6DABE7E32ECA28DF"]
 			hide_details_until_startable: true
 			hide_until_deps_visible: true
@@ -1054,6 +1102,338 @@
 								{
 									Count: 1b
 									id: "ars_nouveau:apprentice_spell_book"
+								}
+								{
+									Count: 1b
+									id: "itemfilters:tag"
+									tag: {
+										value: "spartanweaponry:steel_weapons"
+									}
+								}
+								{
+									Count: 1b
+									id: "itemfilters:tag"
+									tag: {
+										value: "spartanweaponry:silver_weapons"
+									}
+								}
+								{
+									Count: 1b
+									id: "itemfilters:tag"
+									tag: {
+										value: "spartanweaponry:diamond_weapons"
+									}
+								}
+								{
+									Count: 1b
+									id: "itemfilters:tag"
+									tag: {
+										value: "spartanweaponry:netherite_weapons"
+									}
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:steel_shortsword"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:steel_bastardsword"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:steel_claymore"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:steel_zweihander"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:steel_estoc"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:steel_katzbalger"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:steel_flamebladedsword"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:steel_stylet"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:steel_heavymace"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:steel_heavywarhammer"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:steel_lucernhammer"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:steel_morgenstern"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:steel_chainmorgenstern"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:steel_pike"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:steel_ranseur"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:steel_ahlspiess"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:steel_concavehalberd"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:steel_lochaberaxe"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:steel_chivalrylance"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:silver_shortsword"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:silver_bastardsword"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:silver_claymore"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:silver_zweihander"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:silver_estoc"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:silver_katzbalger"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:silver_flamebladedsword"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:silver_stylet"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:silver_heavymace"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:silver_heavywarhammer"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:silver_lucernhammer"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:silver_morgenstern"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:silver_chainmorgenstern"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:silver_pike"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:silver_ranseur"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:silver_ahlspiess"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:silver_concavehalberd"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:silver_lochaberaxe"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:silver_chivalrylance"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:diamond_shortsword"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:diamond_bastardsword"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:diamond_claymore"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:diamond_zweihander"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:diamond_estoc"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:diamond_katzbalger"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:diamond_flamebladedsword"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:diamond_stylet"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:diamond_heavymace"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:diamond_heavywarhammer"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:diamond_lucernhammer"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:diamond_morgenstern"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:diamond_chainmorgenstern"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:diamond_pike"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:diamond_ranseur"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:diamond_ahlspiess"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:diamond_concavehalberd"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:diamond_lochaberaxe"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:diamond_chivalrylance"
+								}
+								{
+									Count: 1b
+									id: "wom:diamond_greataxe"
+								}
+								{
+									Count: 1b
+									id: "wom:diamond_staff"
+								}
+								{
+									Count: 1b
+									id: "wom:netherite_greataxe"
+								}
+								{
+									Count: 1b
+									id: "wom:netherite_staff"
+								}
+								{
+									Count: 1b
+									id: "soulsweapons:bluemoon_shortsword"
+								}
+								{
+									Count: 1b
+									id: "soulsweapons:bluemoon_greatsword"
+								}
+								{
+									Count: 1b
+									id: "soulsweapons:moonlight_shortsword"
+								}
+								{
+									Count: 1b
+									id: "soulsweapons:moonlight_greatsword"
+								}
+								{
+									Count: 1b
+									id: "soulsweapons:bloodthirster"
+								}
+								{
+									Count: 1b
+									id: "soulsweapons:dawnbreaker"
+								}
+								{
+									Count: 1b
+									id: "soulsweapons:guts_sword"
+								}
+								{
+									Count: 1b
+									id: "soulsweapons:comet_spear"
+								}
+								{
+									Count: 1b
+									id: "soulsweapons:kirkhammer"
+								}
+								{
+									Count: 1b
+									id: "soulsweapons:lich_bane"
+								}
+								{
+									Count: 1b
+									id: "soulsweapons:nightfall"
+								}
+								{
+									Count: 1b
+									id: "soulsweapons:dragonbane"
+								}
+								{
+									Count: 1b
+									id: "soulsweapons:forlorn_scythe"
+								}
+								{
+									Count: 1b
+									id: "soulsweapons:rageblade"
+								}
+								{
+									Count: 1b
+									id: "soulsweapons:crucible_sword"
 								}
 							]
 						}
@@ -1787,6 +2167,460 @@
 					elevate_perms: true
 					silent: true
 					id: "324E9E0386CC78A5"
+				}
+			]
+		}
+		{
+			id: "164B04BA47FE6CEA"
+			title: "Arsenal de cavaleiro"
+			x: 21.0d
+			y: 0.0d
+			description: ["Forje uma arma do Epic Knights ou do Spartan Weaponry: cada tipo tem golpes próprios."]
+			dependencies: ["EAA7D5C8ADCF1B7C"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						Count: 1b
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "itemfilters:tag"
+									tag: {
+										value: "spartanweaponry:iron_weapons"
+									}
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:iron_shortsword"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:iron_bastardsword"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:iron_claymore"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:iron_zweihander"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:iron_estoc"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:iron_katzbalger"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:iron_flamebladedsword"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:iron_stylet"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:iron_heavymace"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:iron_heavywarhammer"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:iron_lucernhammer"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:iron_morgenstern"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:iron_chainmorgenstern"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:iron_pike"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:iron_ranseur"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:iron_ahlspiess"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:iron_concavehalberd"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:iron_lochaberaxe"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:iron_chivalrylance"
+								}
+								{
+									Count: 1b
+									id: "itemfilters:tag"
+									tag: {
+										value: "spartanweaponry:steel_weapons"
+									}
+								}
+								{
+									Count: 1b
+									id: "itemfilters:tag"
+									tag: {
+										value: "spartanweaponry:silver_weapons"
+									}
+								}
+								{
+									Count: 1b
+									id: "itemfilters:tag"
+									tag: {
+										value: "spartanweaponry:diamond_weapons"
+									}
+								}
+								{
+									Count: 1b
+									id: "itemfilters:tag"
+									tag: {
+										value: "spartanweaponry:netherite_weapons"
+									}
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:steel_shortsword"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:steel_bastardsword"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:steel_claymore"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:steel_zweihander"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:steel_estoc"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:steel_katzbalger"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:steel_flamebladedsword"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:steel_stylet"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:steel_heavymace"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:steel_heavywarhammer"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:steel_lucernhammer"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:steel_morgenstern"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:steel_chainmorgenstern"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:steel_pike"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:steel_ranseur"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:steel_ahlspiess"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:steel_concavehalberd"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:steel_lochaberaxe"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:steel_chivalrylance"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:silver_shortsword"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:silver_bastardsword"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:silver_claymore"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:silver_zweihander"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:silver_estoc"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:silver_katzbalger"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:silver_flamebladedsword"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:silver_stylet"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:silver_heavymace"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:silver_heavywarhammer"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:silver_lucernhammer"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:silver_morgenstern"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:silver_chainmorgenstern"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:silver_pike"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:silver_ranseur"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:silver_ahlspiess"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:silver_concavehalberd"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:silver_lochaberaxe"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:silver_chivalrylance"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:diamond_shortsword"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:diamond_bastardsword"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:diamond_claymore"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:diamond_zweihander"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:diamond_estoc"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:diamond_katzbalger"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:diamond_flamebladedsword"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:diamond_stylet"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:diamond_heavymace"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:diamond_heavywarhammer"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:diamond_lucernhammer"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:diamond_morgenstern"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:diamond_chainmorgenstern"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:diamond_pike"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:diamond_ranseur"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:diamond_ahlspiess"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:diamond_concavehalberd"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:diamond_lochaberaxe"
+								}
+								{
+									Count: 1b
+									id: "magistuarmory:diamond_chivalrylance"
+								}
+								{
+									Count: 1b
+									id: "wom:diamond_greataxe"
+								}
+								{
+									Count: 1b
+									id: "wom:diamond_staff"
+								}
+								{
+									Count: 1b
+									id: "wom:netherite_greataxe"
+								}
+								{
+									Count: 1b
+									id: "wom:netherite_staff"
+								}
+								{
+									Count: 1b
+									id: "soulsweapons:bluemoon_shortsword"
+								}
+								{
+									Count: 1b
+									id: "soulsweapons:bluemoon_greatsword"
+								}
+								{
+									Count: 1b
+									id: "soulsweapons:moonlight_shortsword"
+								}
+								{
+									Count: 1b
+									id: "soulsweapons:moonlight_greatsword"
+								}
+								{
+									Count: 1b
+									id: "soulsweapons:bloodthirster"
+								}
+								{
+									Count: 1b
+									id: "soulsweapons:dawnbreaker"
+								}
+								{
+									Count: 1b
+									id: "soulsweapons:guts_sword"
+								}
+								{
+									Count: 1b
+									id: "soulsweapons:comet_spear"
+								}
+								{
+									Count: 1b
+									id: "soulsweapons:kirkhammer"
+								}
+								{
+									Count: 1b
+									id: "soulsweapons:lich_bane"
+								}
+								{
+									Count: 1b
+									id: "soulsweapons:nightfall"
+								}
+								{
+									Count: 1b
+									id: "soulsweapons:dragonbane"
+								}
+								{
+									Count: 1b
+									id: "soulsweapons:forlorn_scythe"
+								}
+								{
+									Count: 1b
+									id: "soulsweapons:rageblade"
+								}
+								{
+									Count: 1b
+									id: "soulsweapons:crucible_sword"
+								}
+							]
+						}
+					}
+					title: "Uma arma de cavaleiro"
+					id: "90E576C77A129BF1"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 50
+					id: "B98CF5E869E8AACE"
+				}
+				{
+					type: "command"
+					title: "5 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 5"
+					elevate_perms: true
+					silent: true
+					id: "45AB604C06664CE3"
 				}
 			]
 		}
