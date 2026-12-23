@@ -129,6 +129,14 @@ file = "kubejs/assets/immersive_cinematics/lang/pt_br.json"
 hash = "62946f75df3fadb0bc7b39fd5cdef9984c4f0b1ce2c1ebf50f48e1d323e8c440"
 
 [[files]]
+file = "kubejs/assets/technomedieval/font/balao.json"
+hash = "c4da0448c691dc8c42afcedcb05c16a09a3a04c2e17a64afa5bbbb476ee06224"
+
+[[files]]
+file = "kubejs/assets/technomedieval/textures/font/balao_ponta.png"
+hash = "c73295019dcdb55236fe19c0d6536ab01bc1d928928b0db4feef5d7c6862bf84"
+
+[[files]]
 file = "kubejs/assets/technomedieval/textures/item/amuleto_ambar.png"
 hash = "a4db0b14c0740320fb2cdd14c2d7a0c6fdc4cd9d46e089482e943b97082a4780"
 
@@ -186,7 +194,7 @@ hash = "fc5603ba533d320c26a425da7cf37df923a20052265da28f91070e9970fbb108"
 
 [[files]]
 file = "kubejs/server_scripts/campanha_base.js"
-hash = "a75b54d7e9eea2281ecacb976c0fdcdf404b3a00c375082499007da1d89d5124"
+hash = "95bdd29a276f06e1fd5155e1d68b52b6cfd7bab8b71c53ab00991ff71c4ca456"
 
 [[files]]
 file = "kubejs/server_scripts/campanha_placar.js"

@@ -75,41 +75,61 @@ function campFala(jogadores, quem, texto, npc, longe) {
   campChat(jogadores, quem, texto)
 }
 
-// ---- balão de fala: um texto flutuante preso na cabeça do personagem
+// ---- balão de fala, preso na cabeça do personagem. Quatro textos flutuantes em camadas:
+// fundo preto (a borda), fundo branco, a fala e a ponta (letra "v" da fonte technomedieval:balao).
 const CAMP_BALAO_PERTO = 16
+const CAMP_PX = 0.025            // tamanho de um pixel de texto flutuante, em blocos
+const CAMP_FOLGA = 3, CAMP_BORDA = 1.5  // em pixels de texto
+const CAMP_PRETO = -16777216, CAMP_BRANCO = -1
 const campBaloes = {}
-function campBalao(npc, texto, longe) {
-  let server = npc.server, dono = String(npc.uuid), esc = longe ? '2.2f' : '0.9f'
-  campTirarBalao(dono)
+// Largura aproximada da linha na fonte do jogo, em pixels.
+function campLargura(linha) {
+  let n = 0
+  String(linha).split('').forEach(c => { n += "!,.:;|i'".indexOf(c) >= 0 ? 2 : 'lí'.indexOf(c) >= 0 ? 3 : ' tI"()[]'.indexOf(c) >= 0 ? 4 : 'fk'.indexOf(c) >= 0 ? 5 : 6 })
+  return n
+}
+function campCamada(npc, texto, fundo, sx, sy, y, z) {
   let b = npc.level.createEntity('minecraft:text_display')
   b.setPosition(npc.x, npc.y + 1.4, npc.z)
-  b.mergeNbt({
-    text: JSON.stringify({ text: ' ' + texto + ' ', color: '#202020' }), billboard: 'center', alignment: 'center',
-    line_width: 170, background: NBT.i(-353703433), see_through: NBT.b(longe ? 1 : 0), view_range: NBT.f(2), brightness: { sky: 15, block: 15 }
-  })
-  b.mergeNbt('{transformation:{translation:[0f,1.35f,0f],scale:[' + esc + ',' + esc + ',' + esc + '],left_rotation:[0f,0f,0f,1f],right_rotation:[0f,0f,0f,1f]}}')
+  b.mergeNbt({ text: JSON.stringify(texto), billboard: 'center', alignment: 'center', line_width: 1000, background: NBT.i(fundo), view_range: NBT.f(2), brightness: { sky: 15, block: 15 } })
+  b.mergeNbt('{transformation:{translation:[0f,' + y.toFixed(4) + 'f,' + z.toFixed(4) + 'f],scale:[' + sx.toFixed(4) + 'f,' + sy.toFixed(4) + 'f,1f],left_rotation:[0f,0f,0f,1f],right_rotation:[0f,0f,0f,1f]}}')
   b.addTag('camp_balao')
-  campBaloes[dono] = { e: b, id: String(b.uuid), fim: server.tickCount + campDuracao(texto) + 20 }
-  b.spawn()
-  b.startRiding(npc, true)
   return b
+}
+function campBalao(npc, texto, longe) {
+  let server = npc.server, dono = String(npc.uuid), e = longe ? 2 : 0.9
+  campTirarBalao(dono)
+  let linhas = campQuebra(texto, 30), fala = linhas.join('\n')
+  let w = 1, h = linhas.length * 10 + 1
+  linhas.forEach(l => { w = Math.max(w, campLargura(l) + 1) })
+  let px = CAMP_PX * e, base = 1.45 + 13 * px   // a ponta termina logo acima do nome
+  let frente = longe ? 1.5 : 0                  // de longe, o balão avança para não entrar na parede
+  let painel = (cor, folga, z) => campCamada(npc, { text: fala, color: cor == CAMP_PRETO ? '#000000' : '#FFFFFF' }, cor, e * (w + 2 * folga) / w, e * (h + 2 * folga) / h, base - folga * px, frente + z * e)
+  let pecas = [
+    painel(CAMP_PRETO, CAMP_FOLGA + CAMP_BORDA, -0.03),
+    painel(CAMP_BRANCO, CAMP_FOLGA, 0),
+    campCamada(npc, { text: fala, color: '#202020' }, 0, e, e, base, frente + 0.03 * e),
+    campCamada(npc, { text: 'v', font: 'technomedieval:balao', color: '#FFFFFF' }, 0, e * CAMP_BORDA, e * CAMP_BORDA, base - (CAMP_FOLGA + 10 * CAMP_BORDA) * px, frente + 0.02 * e)
+  ]
+  campBaloes[dono] = { pecas: pecas, ids: pecas.map(b => String(b.uuid)), fim: server.tickCount + campDuracao(texto) + 20 }
+  pecas.forEach(b => { b.spawn(); b.startRiding(npc, true) })
 }
 function campTirarBalao(dono) {
   let b = campBaloes[dono]
   if (!b) return
   delete campBaloes[dono]
-  b.e.discard()
+  b.pecas.forEach(x => x.discard())
 }
 // Balão que sobrou de um servidor desligado no meio da fala não volta.
 EntityEvents.spawned('minecraft:text_display', event => {
   if (!event.entity.tags.contains('camp_balao')) return
   let id = String(event.entity.uuid)
-  if (!Object.keys(campBaloes).some(k => campBaloes[k].id == id)) event.cancel()
+  if (!Object.keys(campBaloes).some(k => campBaloes[k].ids.indexOf(id) >= 0)) event.cancel()
 })
 ServerEvents.tick(event => {
   let t = event.server.tickCount
   if (t % 5 != 0) return
-  Object.keys(campBaloes).forEach(k => { let b = campBaloes[k]; if (t >= b.fim || !b.e.vehicle || b.e.vehicle.isRemoved()) campTirarBalao(k) })
+  Object.keys(campBaloes).forEach(k => { let b = campBaloes[k]; if (t >= b.fim || b.pecas.some(x => !x.vehicle || x.vehicle.isRemoved())) campTirarBalao(k) })
   event.server.players.forEach(p => {
     ['camp_anuncio', 'camp_fala'].forEach(id => {
       let fim = campTextos[String(p.uuid) + id]

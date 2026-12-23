@@ -1,0 +1,13 @@
+{
+  "providers": [
+    {
+      "type": "bitmap",
+      "file": "technomedieval:font/balao_ponta.png",
+      "height": 8,
+      "ascent": 7,
+      "chars": [
+        "v"
+      ]
+    }
+  ]
+}
