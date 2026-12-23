@@ -14,7 +14,7 @@ hash = "99ca645a06c091e81f90540deeb275ec4eda2ba3856035e2f8284b7640a9ef0f"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/arco1.snbt"
-hash = "53093163f42f8baee975bd29647e17ff7539b6b093eab353c86aaaaf1531e6f9"
+hash = "26e96180ef76980ce18f259fd18b3fd46f467d4089ac3770d5a09b59534f93e8"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/arco2.snbt"
@@ -113,12 +113,68 @@ file = "defaultconfigs/ftbchunks/ftbchunks-world.snbt"
 hash = "d7b3757405ea9e409e6517bbde3b3b52096a6319628f0d4873372634f87b94a2"
 
 [[files]]
+file = "immersive_cinematics/scripts/coliseu_bram.json"
+hash = "1422805b6694e845022de5e94d0fcb4ab1fadf57c3f120b19c43baed235690ea"
+
+[[files]]
+file = "immersive_cinematics/scripts/coliseu_tochas.json"
+hash = "de99baede080fcf79e54b564a9e0affceb82ff4de757087eb5e467c8d1c30723"
+
+[[files]]
 file = "journeymap/server/6.0/journeymap.server.global.config"
 hash = "33706032a1dc3a86e7296e131604ad2fd58fda8d6975ec41702681bfe5e4a4f1"
 
 [[files]]
 file = "kubejs/assets/immersive_cinematics/lang/pt_br.json"
 hash = "62946f75df3fadb0bc7b39fd5cdef9984c4f0b1ce2c1ebf50f48e1d323e8c440"
+
+[[files]]
+file = "kubejs/assets/technomedieval/textures/item/amuleto_ambar.png"
+hash = "a4db0b14c0740320fb2cdd14c2d7a0c6fdc4cd9d46e089482e943b97082a4780"
+
+[[files]]
+file = "kubejs/data/easy_npc/preset/humanoid/coliseu_aldric.npc.snbt"
+hash = "5eba28e8cb17c5273296919fb13daf9f7996c959d9730820dbb37715cd728f33"
+
+[[files]]
+file = "kubejs/data/easy_npc/preset/humanoid/coliseu_bram.npc.snbt"
+hash = "a92be48deeab5b0fb278eb32aed2ef6f55f89078a2a963e1ef623d23ecb3385b"
+
+[[files]]
+file = "kubejs/data/easy_npc/preset/humanoid/coliseu_bram_luta.npc.snbt"
+hash = "e01691cb488e63c89ec1ebf0aaa94b3c9c721b1a923701295e4f15f01007a12f"
+
+[[files]]
+file = "kubejs/data/easy_npc/preset/humanoid/coliseu_bram_rendido.npc.snbt"
+hash = "f68db9f3c0844eed03d99a4b60ca38a2efc0c5b9b97d5ae7a54d4b2c5729493a"
+
+[[files]]
+file = "kubejs/data/easy_npc/preset/humanoid/coliseu_carrasco.npc.snbt"
+hash = "1e8a2f11b6e91038a3eb49d4a57a219d6ece05424eb914dde2478305a702fd68"
+
+[[files]]
+file = "kubejs/data/easy_npc/preset/humanoid/coliseu_guarda.npc.snbt"
+hash = "2d1d28c9696ff5cce74031d5152ef727bae54811c7628f6bde75c592ca6b774d"
+
+[[files]]
+file = "kubejs/data/easy_npc/preset/humanoid/coliseu_jasper.npc.snbt"
+hash = "e6cb9aeb5e693b7b680d1b7cc133d6ac90ca9072bc89ea139ec242d15fba7192"
+
+[[files]]
+file = "kubejs/data/easy_npc/preset/humanoid/coliseu_nell.npc.snbt"
+hash = "8afb78d2775fb2e20b51c94aa7541be5a9330fa1c02c3a4793fddba88a993b9e"
+
+[[files]]
+file = "kubejs/data/easy_npc/preset/humanoid/coliseu_oswin.npc.snbt"
+hash = "b5a40023434bcb90c1c6a78207033012b4e37e04ea29f4777e48679e82991143"
+
+[[files]]
+file = "kubejs/data/easy_npc/preset/humanoid/coliseu_oswin_ferido.npc.snbt"
+hash = "455052501ef6cdfed800c229dcce1f3a1dc04f77744d8e74a4399c34b243947e"
+
+[[files]]
+file = "kubejs/data/easy_npc/preset/humanoid/coliseu_tratador.npc.snbt"
+hash = "07f54e15d615b856eff946fc405f760feb69f610422b08d8b145fc819d665420"
 
 [[files]]
 file = "kubejs/data/technomedieval/advancements/qualquer_dragao.json"
@@ -129,12 +185,28 @@ file = "kubejs/data/technomedieval/advancements/troll_ou_ciclope.json"
 hash = "fc5603ba533d320c26a425da7cf37df923a20052265da28f91070e9970fbb108"
 
 [[files]]
+file = "kubejs/server_scripts/campanha_base.js"
+hash = "9ad73b9119963b371efbe5cb764390be996a103fe3aacd4cf4fae35995c2292a"
+
+[[files]]
 file = "kubejs/server_scripts/campanha_placar.js"
 hash = "05f5f07939700f942151897c1262d1dbe46085b576271aba070094285398ced9"
 
 [[files]]
+file = "kubejs/server_scripts/coliseu/desafio.js"
+hash = "488323916a661dca3ebe6007186d5f36c33068f223e7d8e104f80f24a6572c77"
+
+[[files]]
+file = "kubejs/server_scripts/coliseu/falas.js"
+hash = "5ede4cb331c78c92ee3f1593791cb9ed3ffa14c30c9c2f54fdb2e25a3b27de4c"
+
+[[files]]
 file = "kubejs/server_scripts/titulos_maestria.js"
 hash = "441e5c63eb192275300aadefd3d23ba977ef592c496071c604a7d1dab9e308a2"
+
+[[files]]
+file = "kubejs/startup_scripts/coliseu.js"
+hash = "0d33e72eb1a45fa50be53c8f045640625c7cbff5514c43ed48bbef0ff6c8b3cb"
 
 [[files]]
 file = "kubejs/startup_scripts/titulos_maestria.js"

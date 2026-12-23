@@ -1,0 +1,415 @@
+{
+ "meta": {
+  "id": "coliseu_bram",
+  "name": "coliseu_bram",
+  "author": "TechnoMedieval",
+  "description": "",
+  "triggers": [],
+  "block_keyboard": true,
+  "block_mouse": true,
+  "block_mob_ai": true,
+  "interruptible": true,
+  "skippable": true,
+  "hold_at_end": false,
+  "screen_layers": {
+   "hud.hotbar": false,
+   "hud.crosshair": false,
+   "hud.health": false,
+   "hud.experience": false,
+   "hud.bossbar": false,
+   "hud.chat": false,
+   "viewmodel": false,
+   "view_bobbing": false,
+   "player_model": true,
+   "subtitles": true
+  }
+ },
+ "timeline": {
+  "tracks": [
+   {
+    "type": "CAMERA",
+    "clips": [
+     {
+      "start_time": 0,
+      "duration": 5.7,
+      "loop": false,
+      "id": "cam0",
+      "objects": {
+       "transition": {
+        "value": "cut"
+       },
+       "position_mode": {
+        "value": "relative"
+       },
+       "position_space": {
+        "value": "world"
+       },
+       "roll": {
+        "value": 0.0
+       },
+       "fov": {
+        "value": 60.0
+       },
+       "zoom": {
+        "value": 1.0
+       },
+       "yaw": {
+        "keyframes": [
+         {
+          "time": 0.0,
+          "value": 119.74
+         },
+         {
+          "time": 5.7,
+          "value": 119.05
+         }
+        ]
+       },
+       "pitch": {
+        "keyframes": [
+         {
+          "time": 0.0,
+          "value": -3.55
+         },
+         {
+          "time": 5.7,
+          "value": -2.22
+         }
+        ]
+       },
+       "position.x": {
+        "keyframes": [
+         {
+          "time": 0.0,
+          "value": -15.0
+         },
+         {
+          "time": 5.7,
+          "value": -17.5
+         }
+        ]
+       },
+       "position.y": {
+        "keyframes": [
+         {
+          "time": 0.0,
+          "value": 1.2
+         },
+         {
+          "time": 5.7,
+          "value": 1.5
+         }
+        ]
+       },
+       "position.z": {
+        "keyframes": [
+         {
+          "time": 0.0,
+          "value": 4.0
+         },
+         {
+          "time": 5.7,
+          "value": 2.5
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 5.7,
+      "duration": 5.9,
+      "loop": false,
+      "id": "cam57",
+      "objects": {
+       "transition": {
+        "value": "cut"
+       },
+       "position_mode": {
+        "value": "relative"
+       },
+       "position_space": {
+        "value": "world"
+       },
+       "roll": {
+        "value": 0.0
+       },
+       "fov": {
+        "value": 60.0
+       },
+       "zoom": {
+        "value": 1.0
+       },
+       "yaw": {
+        "keyframes": [
+         {
+          "time": 0.0,
+          "value": 66.8
+         },
+         {
+          "time": 5.9,
+          "value": 104.04
+         }
+        ]
+       },
+       "pitch": {
+        "keyframes": [
+         {
+          "time": 0.0,
+          "value": 1.88
+         },
+         {
+          "time": 5.9,
+          "value": 2.31
+         }
+        ]
+       },
+       "position.x": {
+        "keyframes": [
+         {
+          "time": 0.0,
+          "value": -19.2
+         },
+         {
+          "time": 5.9,
+          "value": -19.6
+         }
+        ]
+       },
+       "position.y": {
+        "keyframes": [
+         {
+          "time": 0.0,
+          "value": 1.8
+         },
+         {
+          "time": 5.9,
+          "value": 1.8
+         }
+        ]
+       },
+       "position.z": {
+        "keyframes": [
+         {
+          "time": 0.0,
+          "value": -1.2
+         },
+         {
+          "time": 5.9,
+          "value": 0.6
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 11.6,
+      "duration": 5.7,
+      "loop": false,
+      "id": "cam116",
+      "objects": {
+       "transition": {
+        "value": "cut"
+       },
+       "position_mode": {
+        "value": "relative"
+       },
+       "position_space": {
+        "value": "world"
+       },
+       "roll": {
+        "value": 0.0
+       },
+       "fov": {
+        "value": 60.0
+       },
+       "zoom": {
+        "value": 1.0
+       },
+       "yaw": {
+        "keyframes": [
+         {
+          "time": 0.0,
+          "value": 93.43
+         },
+         {
+          "time": 5.7,
+          "value": 95.49
+         }
+        ]
+       },
+       "pitch": {
+        "keyframes": [
+         {
+          "time": 0.0,
+          "value": 3.2
+         },
+         {
+          "time": 5.7,
+          "value": 4.81
+         }
+        ]
+       },
+       "position.x": {
+        "keyframes": [
+         {
+          "time": 0.0,
+          "value": 3.0
+         },
+         {
+          "time": 5.7,
+          "value": 4.0
+         }
+        ]
+       },
+       "position.y": {
+        "keyframes": [
+         {
+          "time": 0.0,
+          "value": 2.6
+         },
+         {
+          "time": 5.7,
+          "value": 3.4
+         }
+        ]
+       },
+       "position.z": {
+        "keyframes": [
+         {
+          "time": 0.0,
+          "value": 1.5
+         },
+         {
+          "time": 5.7,
+          "value": 2.5
+         }
+        ]
+       }
+      }
+     }
+    ]
+   },
+   {
+    "type": "LETTERBOX",
+    "clips": [
+     {
+      "start_time": 0,
+      "duration": 17.3,
+      "id": "barras",
+      "objects": {
+       "aspect_ratio": {
+        "keyframes": [
+         {
+          "time": 0.0,
+          "value": 0.0
+         },
+         {
+          "time": 0.6,
+          "value": 2.35
+         },
+         {
+          "time": 16.7,
+          "value": 2.35
+         },
+         {
+          "time": 17.3,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     }
+    ]
+   },
+   {
+    "type": "OVERLAY",
+    "clips": [
+     {
+      "start_time": 1.0,
+      "duration": 4.5,
+      "id": "leg10",
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "Você parou para salvar o rapaz. Foi ali que eu soube que ia vencer."
+       },
+       "x": {
+        "value": 0.5
+       },
+       "y": {
+        "value": 0.82
+       },
+       "z_index": {
+        "value": 100
+       },
+       "opacity": {
+        "value": 1.0
+       },
+       "font_scale": {
+        "value": 2.5
+       }
+      }
+     },
+     {
+      "start_time": 5.9,
+      "duration": 5.5,
+      "id": "leg59",
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "Quem tem pena na arena morre nela. Você já está sem fôlego, e eu ainda nem comecei."
+       },
+       "x": {
+        "value": 0.5
+       },
+       "y": {
+        "value": 0.82
+       },
+       "z_index": {
+        "value": 100
+       },
+       "opacity": {
+        "value": 1.0
+       },
+       "font_scale": {
+        "value": 2.5
+       }
+      }
+     },
+     {
+      "start_time": 11.8,
+      "duration": 4.7,
+      "id": "leg118",
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "Escute. Eles gritam o seu nome agora. Daqui a pouco, vão gritar o meu."
+       },
+       "x": {
+        "value": 0.5
+       },
+       "y": {
+        "value": 0.82
+       },
+       "z_index": {
+        "value": 100
+       },
+       "opacity": {
+        "value": 1.0
+       },
+       "font_scale": {
+        "value": 2.5
+       }
+      }
+     }
+    ]
+   }
+  ]
+ }
+}

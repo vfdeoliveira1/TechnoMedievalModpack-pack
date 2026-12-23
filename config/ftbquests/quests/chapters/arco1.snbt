@@ -1801,7 +1801,10 @@
 				"do primeiro round ao campeão."
 				"&7Se cair no meio, você não perde os itens e recomeça do início do desafio."
 				""
-				"&7[FALTA FALA: convite do coliseu / texto da quest 20]"
+				"&6O DESAFIO DO COLISEU"
+				"&oPor ordem da coroa, a arena da capital está aberta a qualquer pessoa, de qualquer origem e com qualquer arma."
+				"&oQuem vencer todas as lutas e derrotar o campeão receberá uma grande recompensa das mãos do próprio rei."
+				"&oQuem entra, entra por vontade própria."
 			]
 			dependencies: ["5581B6D434E47E65"]
 			hide_details_until_startable: true

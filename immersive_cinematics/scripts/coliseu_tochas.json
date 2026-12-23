@@ -1,0 +1,240 @@
+{
+ "meta": {
+  "id": "coliseu_tochas",
+  "name": "coliseu_tochas",
+  "author": "TechnoMedieval",
+  "description": "",
+  "triggers": [],
+  "block_keyboard": true,
+  "block_mouse": true,
+  "block_mob_ai": true,
+  "interruptible": true,
+  "skippable": true,
+  "hold_at_end": false,
+  "screen_layers": {
+   "hud.hotbar": false,
+   "hud.crosshair": false,
+   "hud.health": false,
+   "hud.experience": false,
+   "hud.bossbar": false,
+   "hud.chat": false,
+   "viewmodel": false,
+   "view_bobbing": false,
+   "player_model": true,
+   "subtitles": true
+  }
+ },
+ "timeline": {
+  "tracks": [
+   {
+    "type": "CAMERA",
+    "clips": [
+     {
+      "start_time": 0,
+      "duration": 2.5,
+      "loop": false,
+      "id": "cam0",
+      "objects": {
+       "transition": {
+        "value": "cut"
+       },
+       "position_mode": {
+        "value": "relative"
+       },
+       "position_space": {
+        "value": "world"
+       },
+       "roll": {
+        "value": 0.0
+       },
+       "fov": {
+        "value": 60.0
+       },
+       "zoom": {
+        "value": 1.0
+       },
+       "yaw": {
+        "keyframes": [
+         {
+          "time": 0.0,
+          "value": -123.69
+         },
+         {
+          "time": 2.5,
+          "value": -105.75
+         }
+        ]
+       },
+       "pitch": {
+        "keyframes": [
+         {
+          "time": 0.0,
+          "value": -2.65
+         },
+         {
+          "time": 2.5,
+          "value": -2.12
+         }
+        ]
+       },
+       "position.x": {
+        "keyframes": [
+         {
+          "time": 0.0,
+          "value": -6.0
+         },
+         {
+          "time": 2.5,
+          "value": -5.0
+         }
+        ]
+       },
+       "position.y": {
+        "keyframes": [
+         {
+          "time": 0.0,
+          "value": 5.0
+         },
+         {
+          "time": 2.5,
+          "value": 5.5
+         }
+        ]
+       },
+       "position.z": {
+        "keyframes": [
+         {
+          "time": 0.0,
+          "value": 6.0
+         },
+         {
+          "time": 2.5,
+          "value": 7.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 2.5,
+      "duration": 2.5,
+      "loop": false,
+      "id": "cam25",
+      "objects": {
+       "transition": {
+        "value": "cut"
+       },
+       "position_mode": {
+        "value": "relative"
+       },
+       "position_space": {
+        "value": "world"
+       },
+       "roll": {
+        "value": 0.0
+       },
+       "fov": {
+        "value": 60.0
+       },
+       "zoom": {
+        "value": 1.0
+       },
+       "yaw": {
+        "keyframes": [
+         {
+          "time": 0.0,
+          "value": 135.0
+         },
+         {
+          "time": 2.5,
+          "value": 135.0
+         }
+        ]
+       },
+       "pitch": {
+        "keyframes": [
+         {
+          "time": 0.0,
+          "value": 7.05
+         },
+         {
+          "time": 2.5,
+          "value": 6.3
+         }
+        ]
+       },
+       "position.x": {
+        "keyframes": [
+         {
+          "time": 0.0,
+          "value": 4.0
+         },
+         {
+          "time": 2.5,
+          "value": 3.2
+         }
+        ]
+       },
+       "position.y": {
+        "keyframes": [
+         {
+          "time": 0.0,
+          "value": 2.2
+         },
+         {
+          "time": 2.5,
+          "value": 2.0
+         }
+        ]
+       },
+       "position.z": {
+        "keyframes": [
+         {
+          "time": 0.0,
+          "value": 4.0
+         },
+         {
+          "time": 2.5,
+          "value": 3.2
+         }
+        ]
+       }
+      }
+     }
+    ]
+   },
+   {
+    "type": "LETTERBOX",
+    "clips": [
+     {
+      "start_time": 0,
+      "duration": 5.0,
+      "id": "barras",
+      "objects": {
+       "aspect_ratio": {
+        "keyframes": [
+         {
+          "time": 0.0,
+          "value": 0.0
+         },
+         {
+          "time": 0.6,
+          "value": 2.35
+         },
+         {
+          "time": 4.4,
+          "value": 2.35
+         },
+         {
+          "time": 5.0,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     }
+    ]
+   }
+  ]
+ }
+}
