@@ -77,12 +77,30 @@ EntityEvents.death(T2_CHEFE, event => {
   event.server.players.forEach(p => { if (t2Remover(p.uuid, 'chefe')) p.tell(Text.of('[TESTE] O marcador do chefe foi removido.').green()) })
 })
 
-// Quest concluída (pelo NPC, pelo livro ou por script): avisa e marca o chefe no mapa.
-FTBQuestsEvents.completed(T2_QUEST, event => {
+// Quest concluída. Pelo comando do FTB Quests (NPC, script) o mod avisa só a TAREFA, não a quest;
+// pelo caminho normal avisa as duas. Por isso ouvimos tudo e conferimos a quest no tick seguinte.
+const t2AoConcluir = {}
+const t2Avisadas = {}
+t2AoConcluir[T2_QUEST] = jogadores => {
   console.info('TESTE2 o KubeJS viu a quest concluida')
-  event.onlineMembers.forEach(p => {
+  jogadores.forEach(p => {
     p.tell(Text.of('[TESTE] O script viu a quest concluída. Veja o marcador no mapa.').gold())
     t2Marcar(p.uuid, 'chefe', 'Teste: chefe', p.blockX + 40, p.blockY, p.blockZ, String(p.level.dimension))
+  })
+}
+FTBQuestsEvents.completed(event => {
+  let obj = event.object
+  let quest = obj.getQuest ? obj.getQuest() : obj
+  let id = String(quest.getCodeString())
+  if (!t2AoConcluir[id]) return
+  let td = event.event.getData()
+  let jogadores = event.onlineMembers
+  let chave = String(td.getTeamId()) + id
+  if (t2Avisadas[chave]) return
+  t2Avisadas[chave] = true
+  event.server.scheduleInTicks(1, () => {
+    delete t2Avisadas[chave]
+    if (td.isCompleted(quest)) t2AoConcluir[id](jogadores)
   })
 })
 

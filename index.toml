@@ -110,7 +110,7 @@ hash = "d7b3757405ea9e409e6517bbde3b3b52096a6319628f0d4873372634f87b94a2"
 
 [[files]]
 file = "immersive_cinematics/scripts/teste_etapa2.json"
-hash = "8e6a928ae8431f9b29a24abc2795c883348f553b935ef4eb3527f638da4e0544"
+hash = "3ea3950c79d29291cd71119cf7dd8f91013eb7b051ad7c753f16ec44448d2011"
 
 [[files]]
 file = "journeymap/server/6.0/journeymap.server.global.config"
@@ -134,7 +134,7 @@ hash = "05f5f07939700f942151897c1262d1dbe46085b576271aba070094285398ced9"
 
 [[files]]
 file = "kubejs/server_scripts/teste_etapa2.js"
-hash = "1162fcd225a863019694a7de7d428b156ad828bc45686fd7a51f9b41f56089f5"
+hash = "ea9454e3589ee7dfe119c3e84b864b088a14b2924a5f647d57f9f73be4447d3e"
 
 [[files]]
 file = "kubejs/server_scripts/titulos_maestria.js"

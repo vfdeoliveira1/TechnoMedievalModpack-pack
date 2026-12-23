@@ -172,6 +172,9 @@
               },
               "opacity": {
                 "value": 1.0
+              },
+              "font_scale": {
+                "value": 2.5
               }
             }
           },
@@ -197,6 +200,9 @@
               },
               "opacity": {
                 "value": 1.0
+              },
+              "font_scale": {
+                "value": 2.5
               }
             }
           }
