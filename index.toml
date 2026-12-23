@@ -1,8 +1,44 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/ftbquests/quests/chapter_groups.snbt"
+hash = "99d75e04fcb40542837c5ce7324db0460f139d288e706830192d2f43ccf411b9"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/arco1.snbt"
+hash = "a391880d1e1e72e16767d7b188702c344da72e39114ddb1ca79a7e79b8988c79"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/arco2.snbt"
+hash = "f8d240550ce0e5400fbb42562de73513b9f2f0187f240a16739dc234d79caa2b"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/arco3.snbt"
+hash = "918592f678e2772dc5983c396c26b538432d8af003446f26c4ccc561b72656a5"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/arco4.snbt"
+hash = "d87d4cb5b2fdf5d86f2119ca86d639cc8aacd61c74dd8510adfd64853d4969f1"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/arco5.snbt"
+hash = "ce3db6c054ed1ae43b2a0bb66d631c2f5a3f66b1b5e9314c5799bd1c933e3a4b"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/estados.snbt"
+hash = "b0ededf0d9630b529a9ab0390f0c481a5b1eb4a28ba610c5203042131ead8cb4"
+
+[[files]]
+file = "config/ftbquests/quests/data.snbt"
+hash = "5a61d40a37e9c0810352493ca162bb1ea7a06a5a30146b734d18356bc0ca2291"
+
+[[files]]
 file = "config/simplebackups-common.toml"
 hash = "667fa4c26c68e9b6dc945d1701f4ffeceb9e908ab933871b5433ce22e11ae491"
+
+[[files]]
+file = "kubejs/server_scripts/campanha_placar.js"
+hash = "05f5f07939700f942151897c1262d1dbe46085b576271aba070094285398ced9"
 
 [[files]]
 file = "mods/ae2.pw.toml"
@@ -202,6 +238,11 @@ metafile = true
 [[files]]
 file = "mods/irons-spells-n-spellbooks.pw.toml"
 hash = "6fc7f6ca09b034c81402321a7d8439e4233741d3d04673060e9ab15ca715f668"
+metafile = true
+
+[[files]]
+file = "mods/item-filters.pw.toml"
+hash = "ff92eddb2bf6f1afe9fa7fc73d63ea9419e0cff77fbd4fd2936b51525fe9340c"
 metafile = true
 
 [[files]]

@@ -1,0 +1,1647 @@
+{
+	id: "8C8294D175830A1C"
+	group: "55C82B9A3EDB4B2D"
+	order_index: 2
+	filename: "arco3"
+	title: "Arco 3: A Caçada e a Ruína Antiga"
+	icon: "minecraft:spyglass"
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			id: "81D7DF4F41F8D514"
+			title: "O livro na parede"
+			subtitle: "3.1"
+			x: 0.0d
+			y: 0.0d
+			description: ["&7[FALTA FALA: descrição da missão 3.1]"]
+			dependencies: ["B043B127ABB267ED"]
+			hide_details_until_startable: true
+			hide_until_deps_visible: true
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					type: "custom"
+					title: "Siga a história"
+					max_progress: 1L
+					id: "D07E0D99C753A78B"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 500
+					id: "2E33D333AA53BCBB"
+				}
+				{
+					type: "command"
+					title: "40 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 40"
+					elevate_perms: true
+					silent: true
+					id: "EE912909970F93D6"
+				}
+			]
+		}
+		{
+			id: "A970A0BDC2B0739A"
+			title: "Tinta e símbolos"
+			subtitle: "3.2"
+			x: 1.75d
+			y: 0.0d
+			description: ["&7[FALTA FALA: descrição da missão 3.2]"]
+			dependencies: ["81D7DF4F41F8D514"]
+			hide_details_until_startable: true
+			hide_until_deps_visible: true
+			tasks: [
+				{
+					type: "custom"
+					title: "Siga a história"
+					max_progress: 1L
+					id: "93452F048D6F4F2A"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 500
+					id: "73CE90D25A7F515A"
+				}
+				{
+					type: "command"
+					title: "40 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 40"
+					elevate_perms: true
+					silent: true
+					id: "CF75158CC8980B8C"
+				}
+			]
+		}
+		{
+			id: "D4F446F03198321F"
+			title: "O diário de Harrow"
+			subtitle: "3.3"
+			x: 3.5d
+			y: 0.0d
+			description: ["&7[FALTA FALA: descrição da missão 3.3]"]
+			dependencies: ["A970A0BDC2B0739A"]
+			hide_details_until_startable: true
+			hide_until_deps_visible: true
+			tasks: [
+				{
+					type: "custom"
+					title: "Siga a história"
+					max_progress: 1L
+					id: "7DB43EE7D5F50334"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 500
+					id: "2BD7E1423EFB7163"
+				}
+				{
+					type: "command"
+					title: "40 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 40"
+					elevate_perms: true
+					silent: true
+					id: "89E0B29BDBB8F684"
+				}
+			]
+		}
+		{
+			id: "7E59E8EA7D38EAF7"
+			title: "O astrolábio"
+			subtitle: "3.4"
+			x: 5.25d
+			y: 0.0d
+			description: ["&7[FALTA FALA: descrição da missão 3.4]"]
+			dependencies: ["D4F446F03198321F"]
+			hide_details_until_startable: true
+			hide_until_deps_visible: true
+			tasks: [
+				{
+					type: "custom"
+					title: "Siga a história"
+					max_progress: 1L
+					id: "C26B9B0C9641F3AD"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 500
+					id: "B15621AEC60B781A"
+				}
+				{
+					type: "command"
+					title: "40 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 40"
+					elevate_perms: true
+					silent: true
+					id: "9B1EC166CA468A37"
+				}
+				{
+					type: "command"
+					title: "1 ponto de habilidade (provisório)"
+					icon: "minecraft:experience_bottle"
+					command: "/scoreboard players add {p} pontos_hab 1"
+					elevate_perms: true
+					silent: true
+					id: "5991CF75E03A960F"
+				}
+			]
+		}
+		{
+			id: "F5DECBABC9C987BE"
+			title: "Mereford, a cidade inundada"
+			subtitle: "3.5A"
+			x: 7.5d
+			y: -2.25d
+			description: ["&7[FALTA FALA: descrição da missão 3.5A]"]
+			dependencies: ["7E59E8EA7D38EAF7"]
+			hide_details_until_startable: true
+			hide_until_deps_visible: true
+			tasks: [
+				{
+					type: "custom"
+					title: "Siga a história"
+					max_progress: 1L
+					id: "3D7DE8F5EDFAD034"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 500
+					id: "144070CEB713333C"
+				}
+				{
+					type: "command"
+					title: "40 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 40"
+					elevate_perms: true
+					silent: true
+					id: "ACDBF5A12F629568"
+				}
+			]
+		}
+		{
+			id: "25B2C57D1C0A1654"
+			title: "O tesouro da Monstrosity"
+			subtitle: "3.5B"
+			x: 7.5d
+			y: -0.75d
+			description: ["&7[FALTA FALA: descrição da missão 3.5B]"]
+			dependencies: ["7E59E8EA7D38EAF7"]
+			hide_details_until_startable: true
+			hide_until_deps_visible: true
+			tasks: [
+				{
+					type: "custom"
+					title: "Siga a história"
+					max_progress: 1L
+					id: "7056E9DB4A5B67B2"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 500
+					id: "7F3A81D9C62E97AC"
+				}
+				{
+					type: "command"
+					title: "40 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 40"
+					elevate_perms: true
+					silent: true
+					id: "E88EEF38BCE87B8C"
+				}
+			]
+		}
+		{
+			id: "89CA703F92FE51BC"
+			title: "As quatro provas"
+			subtitle: "3.5C"
+			x: 7.5d
+			y: 0.75d
+			description: ["&7[FALTA FALA: descrição da missão 3.5C]"]
+			dependencies: ["7E59E8EA7D38EAF7"]
+			hide_details_until_startable: true
+			hide_until_deps_visible: true
+			tasks: [
+				{
+					type: "custom"
+					title: "Siga a história"
+					max_progress: 1L
+					id: "615527FEE9221E2C"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 500
+					id: "8D8458046D2B9E3A"
+				}
+				{
+					type: "command"
+					title: "40 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 40"
+					elevate_perms: true
+					silent: true
+					id: "59E0051EB0B47425"
+				}
+			]
+		}
+		{
+			id: "959FF3E89C1BE04A"
+			title: "A festa no solar"
+			subtitle: "3.5D"
+			x: 7.5d
+			y: 2.25d
+			description: ["&7[FALTA FALA: descrição da missão 3.5D]"]
+			dependencies: ["7E59E8EA7D38EAF7"]
+			hide_details_until_startable: true
+			hide_until_deps_visible: true
+			tasks: [
+				{
+					type: "custom"
+					title: "Siga a história"
+					max_progress: 1L
+					id: "64AA2D7864464D3C"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 500
+					id: "893836C718157DF0"
+				}
+				{
+					type: "command"
+					title: "40 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 40"
+					elevate_perms: true
+					silent: true
+					id: "3AC77296D63E2E70"
+				}
+			]
+		}
+		{
+			id: "703A9A644475B39E"
+			title: "O bilhete"
+			subtitle: "3.6"
+			x: 9.75d
+			y: -2.25d
+			description: ["&7[FALTA FALA: descrição da missão 3.6]"]
+			dependencies: [
+				"F5DECBABC9C987BE"
+				"25B2C57D1C0A1654"
+				"89CA703F92FE51BC"
+				"959FF3E89C1BE04A"
+			]
+			min_required_dependencies: 1
+			hide_details_until_startable: true
+			hide_until_deps_visible: true
+			tasks: [
+				{
+					type: "custom"
+					title: "Siga a história"
+					max_progress: 1L
+					id: "95333AD28EAF5CEF"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 500
+					id: "11965EB739DDA468"
+				}
+				{
+					type: "command"
+					title: "40 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 40"
+					elevate_perms: true
+					silent: true
+					id: "B7BF17AF431CBB00"
+				}
+			]
+		}
+		{
+			id: "16BC68C12E851419"
+			title: "A emboscada"
+			subtitle: "3.7"
+			x: 9.75d
+			y: -0.75d
+			description: ["&7[FALTA FALA: descrição da missão 3.7]"]
+			dependencies: [
+				"F5DECBABC9C987BE"
+				"25B2C57D1C0A1654"
+				"89CA703F92FE51BC"
+				"959FF3E89C1BE04A"
+			]
+			min_required_dependencies: 2
+			hide_details_until_startable: true
+			hide_until_deps_visible: true
+			tasks: [
+				{
+					type: "custom"
+					title: "Siga a história"
+					max_progress: 1L
+					id: "9DF944B210007253"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 500
+					id: "42D81C4944FC47E3"
+				}
+				{
+					type: "command"
+					title: "40 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 40"
+					elevate_perms: true
+					silent: true
+					id: "F90E4D0122C0C6C6"
+				}
+			]
+		}
+		{
+			id: "9C039057CDA9A5CA"
+			title: "O ladrão"
+			subtitle: "3.8"
+			x: 9.75d
+			y: 0.75d
+			description: ["&7[FALTA FALA: descrição da missão 3.8]"]
+			dependencies: [
+				"F5DECBABC9C987BE"
+				"25B2C57D1C0A1654"
+				"89CA703F92FE51BC"
+				"959FF3E89C1BE04A"
+			]
+			min_required_dependencies: 3
+			hide_details_until_startable: true
+			hide_until_deps_visible: true
+			tasks: [
+				{
+					type: "custom"
+					title: "Siga a história"
+					max_progress: 1L
+					id: "6E1B3CA019BFA186"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 500
+					id: "AB4807821DBC9C08"
+				}
+				{
+					type: "command"
+					title: "40 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 40"
+					elevate_perms: true
+					silent: true
+					id: "9D405054C8E15326"
+				}
+			]
+		}
+		{
+			id: "19F8E03E02FE1303"
+			title: "O julgamento de Cassius"
+			subtitle: "3.9"
+			x: 9.75d
+			y: 3.0d
+			description: ["&7[FALTA FALA: descrição da missão 3.9]"]
+			dependencies: ["959FF3E89C1BE04A"]
+			hide_details_until_startable: true
+			hide_until_deps_visible: true
+			tasks: [
+				{
+					type: "custom"
+					title: "Siga a história"
+					max_progress: 1L
+					id: "2EA6241948C5DBC7"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 500
+					id: "904C59DD6602D7FC"
+				}
+				{
+					type: "command"
+					title: "40 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 40"
+					elevate_perms: true
+					silent: true
+					id: "D728489CB668CCBF"
+				}
+			]
+		}
+		{
+			id: "123637DEDA317332"
+			title: "A oficina de chaves"
+			subtitle: "3.10"
+			x: 12.0d
+			y: 0.0d
+			description: ["&7[FALTA FALA: descrição da missão 3.10]"]
+			dependencies: [
+				"F5DECBABC9C987BE"
+				"25B2C57D1C0A1654"
+				"89CA703F92FE51BC"
+				"959FF3E89C1BE04A"
+				"9C039057CDA9A5CA"
+				"19F8E03E02FE1303"
+			]
+			hide_details_until_startable: true
+			hide_until_deps_visible: true
+			tasks: [
+				{
+					type: "custom"
+					title: "Siga a história"
+					max_progress: 1L
+					id: "285CD8076A88FB55"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 500
+					id: "6F26ADE9592B58A5"
+				}
+				{
+					type: "command"
+					title: "40 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 40"
+					elevate_perms: true
+					silent: true
+					id: "F8C809E44BDC4F9B"
+				}
+				{
+					type: "command"
+					title: "1 ponto de habilidade (provisório)"
+					icon: "minecraft:experience_bottle"
+					command: "/scoreboard players add {p} pontos_hab 1"
+					elevate_perms: true
+					silent: true
+					id: "95B4EBE066DD3A88"
+				}
+			]
+		}
+		{
+			id: "96F903B256C5C29C"
+			title: "As quatro provações"
+			subtitle: "3.11"
+			x: 13.75d
+			y: 0.0d
+			description: ["&7[FALTA FALA: descrição da missão 3.11]"]
+			dependencies: ["123637DEDA317332"]
+			hide_details_until_startable: true
+			hide_until_deps_visible: true
+			tasks: [
+				{
+					type: "custom"
+					title: "Siga a história"
+					max_progress: 1L
+					id: "8BD84EC892378474"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 500
+					id: "5A77D37F7C70D1D1"
+				}
+				{
+					type: "command"
+					title: "40 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 40"
+					elevate_perms: true
+					silent: true
+					id: "42788311064F58F8"
+				}
+			]
+		}
+		{
+			id: "F18DCF8397C950B0"
+			title: "A Chave da Convergência"
+			subtitle: "3.12"
+			x: 15.5d
+			y: 0.0d
+			description: ["&7[FALTA FALA: descrição da missão 3.12]"]
+			dependencies: ["96F903B256C5C29C"]
+			hide_details_until_startable: true
+			hide_until_deps_visible: true
+			tasks: [
+				{
+					type: "custom"
+					title: "Siga a história"
+					max_progress: 1L
+					id: "EBF773637A7B5358"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 500
+					id: "12B196A798416B44"
+				}
+				{
+					type: "command"
+					title: "40 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 40"
+					elevate_perms: true
+					silent: true
+					id: "EE3347E16F5F364D"
+				}
+			]
+		}
+		{
+			id: "A472FA945EC1AE3E"
+			title: "A porta e a masmorra"
+			subtitle: "3.13"
+			x: 17.25d
+			y: 0.0d
+			description: ["&7[FALTA FALA: descrição da missão 3.13]"]
+			dependencies: ["F18DCF8397C950B0"]
+			hide_details_until_startable: true
+			hide_until_deps_visible: true
+			tasks: [
+				{
+					type: "custom"
+					title: "Siga a história"
+					max_progress: 1L
+					id: "B47B0CFF43984AB8"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 500
+					id: "BAC92BA670383718"
+				}
+				{
+					type: "command"
+					title: "40 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 40"
+					elevate_perms: true
+					silent: true
+					id: "D1E79ECE78873F76"
+				}
+				{
+					type: "command"
+					title: "1 ponto de habilidade (provisório)"
+					icon: "minecraft:experience_bottle"
+					command: "/scoreboard players add {p} pontos_hab 1"
+					elevate_perms: true
+					silent: true
+					id: "307A04CB8A36B5D2"
+				}
+			]
+		}
+		{
+			id: "EB118589E9C8EE21"
+			title: "Café e bolo"
+			subtitle: "3.14"
+			x: 19.0d
+			y: 0.0d
+			shape: "gear"
+			size: 1.5d
+			description: ["&7[FALTA FALA: descrição da missão 3.14]"]
+			dependencies: ["A472FA945EC1AE3E"]
+			hide_details_until_startable: true
+			hide_until_deps_visible: true
+			tasks: [
+				{
+					type: "custom"
+					title: "Siga a história"
+					max_progress: 1L
+					id: "BFC0033CE4BCD8EF"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 1000
+					id: "7CADB91F90A4E071"
+				}
+				{
+					type: "command"
+					title: "140 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 140"
+					elevate_perms: true
+					silent: true
+					id: "A4AA2A2F03B16E54"
+				}
+				{
+					type: "command"
+					title: "2 pontos de habilidade (provisório)"
+					icon: "minecraft:experience_bottle"
+					command: "/scoreboard players add {p} pontos_hab 2"
+					elevate_perms: true
+					silent: true
+					id: "40D712ECD5B9EAC8"
+				}
+			]
+		}
+		{
+			id: "E30C4224FD90A411"
+			title: "A vingança de Hilda"
+			subtitle: "S3.1"
+			x: 0.0d
+			y: 5.75d
+			shape: "circle"
+			description: [
+				"&7Linha: Hilda"
+				"&7[FALTA FALA: descrição da secundária S3.1]"
+			]
+			dependencies: [
+				"D5FB3AF451AA546C"
+				"56F8A04BA3560BBA"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					type: "custom"
+					title: "Conclua a missão"
+					max_progress: 1L
+					id: "DA5F1C75BE39574D"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 200
+					id: "E4030456DA217199"
+				}
+				{
+					type: "command"
+					title: "15 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 15"
+					elevate_perms: true
+					silent: true
+					id: "30D50D95C9CE3C79"
+				}
+			]
+		}
+		{
+			id: "7E52EDD887D7E805"
+			title: "Os sobreviventes de Mereford"
+			subtitle: "S3.2"
+			x: 0.0d
+			y: 7.5d
+			shape: "circle"
+			description: [
+				"&7Linha: Mereford"
+				"&7[FALTA FALA: descrição da secundária S3.2]"
+			]
+			dependencies: ["F5DECBABC9C987BE"]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					type: "custom"
+					title: "Conclua a missão"
+					max_progress: 1L
+					id: "EFA6F63E28846C50"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 200
+					id: "C2D3A4C653CC78CB"
+				}
+				{
+					type: "command"
+					title: "15 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 15"
+					elevate_perms: true
+					silent: true
+					id: "EC4468A1D66DA9A4"
+				}
+			]
+		}
+		{
+			id: "E906D87F281589AD"
+			title: "O homem que avisou"
+			subtitle: "S3.3"
+			x: 1.75d
+			y: 7.5d
+			shape: "circle"
+			description: [
+				"&7Linha: Mereford"
+				"&7[FALTA FALA: descrição da secundária S3.3]"
+			]
+			dependencies: [
+				"7E52EDD887D7E805"
+				"19F8E03E02FE1303"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					type: "custom"
+					title: "Conclua a missão"
+					max_progress: 1L
+					id: "DAA4906C52770187"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 200
+					id: "A92FC74918745DFB"
+				}
+				{
+					type: "command"
+					title: "15 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 15"
+					elevate_perms: true
+					silent: true
+					id: "5F9293FA2C7BBF60"
+				}
+			]
+		}
+		{
+			id: "B08B014FF08A42BC"
+			title: "O recruta do castelo"
+			subtitle: "S3.4"
+			x: 0.0d
+			y: 9.25d
+			shape: "circle"
+			description: [
+				"&7Linha: Pip"
+				"&7[FALTA FALA: descrição da secundária S3.4]"
+			]
+			dependencies: [
+				"7E59E8EA7D38EAF7"
+				"D3432D532DD35D7B"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					type: "custom"
+					title: "Conclua a missão"
+					max_progress: 1L
+					id: "2FCBD59131C2030E"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 200
+					id: "3CA5127157C3F1BB"
+				}
+				{
+					type: "command"
+					title: "15 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 15"
+					elevate_perms: true
+					silent: true
+					id: "1D163F4A70C4334D"
+				}
+			]
+		}
+		{
+			id: "9666C3B8AD03BFF5"
+			title: "Ouvidos na guarda"
+			subtitle: "S3.5"
+			x: 1.75d
+			y: 9.25d
+			shape: "circle"
+			description: [
+				"&7Linha: Pip"
+				"&7[FALTA FALA: descrição da secundária S3.5]"
+				"&6Tem prazo: some se você avançar demais na história principal."
+			]
+			dependencies: ["B08B014FF08A42BC"]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					type: "custom"
+					title: "Conclua a missão"
+					max_progress: 1L
+					id: "9E20A2470FA439C7"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 200
+					id: "1BDB2AAFAD8E27F4"
+				}
+				{
+					type: "command"
+					title: "15 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 15"
+					elevate_perms: true
+					silent: true
+					id: "DCBFAC38D1EF7173"
+				}
+			]
+		}
+		{
+			id: "F4555D21C9A42D7D"
+			title: "O juramento"
+			subtitle: "S3.6"
+			x: 3.5d
+			y: 9.25d
+			shape: "circle"
+			description: [
+				"&7Linha: Pip"
+				"&7[FALTA FALA: descrição da secundária S3.6]"
+				"&6Tem prazo: some se você avançar demais na história principal."
+			]
+			dependencies: [
+				"9666C3B8AD03BFF5"
+				"19F8E03E02FE1303"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					type: "custom"
+					title: "Conclua a missão"
+					max_progress: 1L
+					id: "F829DC19EB3ED277"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 200
+					id: "19060DD4D74EFA7E"
+				}
+				{
+					type: "command"
+					title: "15 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 15"
+					elevate_perms: true
+					silent: true
+					id: "A846A193D51C76FD"
+				}
+			]
+		}
+		{
+			id: "4F7D1938B28B461C"
+			title: "Um nome no muro"
+			subtitle: "S3.7"
+			x: 5.25d
+			y: 9.25d
+			shape: "circle"
+			description: [
+				"&7Linha: Pip"
+				"&7[FALTA FALA: descrição da secundária S3.7]"
+			]
+			dependencies: [
+				"7E59E8EA7D38EAF7"
+				"1D400785B565D56C"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					type: "custom"
+					title: "Conclua a missão"
+					max_progress: 1L
+					id: "1840980EF5F6A302"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 200
+					id: "CD497B71C1810315"
+				}
+				{
+					type: "command"
+					title: "15 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 15"
+					elevate_perms: true
+					silent: true
+					id: "3711564CBCEFB967"
+				}
+			]
+		}
+		{
+			id: "D790D779916C9EA2"
+			title: "Mãos ocupadas"
+			subtitle: "S3.8"
+			x: 0.0d
+			y: 11.0d
+			shape: "circle"
+			description: [
+				"&7Linha: Joren"
+				"&7[FALTA FALA: descrição da secundária S3.8]"
+			]
+			dependencies: [
+				"7E59E8EA7D38EAF7"
+				"93F51CE14B80CC2A"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					type: "custom"
+					title: "Conclua a missão"
+					max_progress: 1L
+					id: "6261690B0338137F"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 200
+					id: "5B69B79F3AE46627"
+				}
+				{
+					type: "command"
+					title: "15 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 15"
+					elevate_perms: true
+					silent: true
+					id: "3D452F0290E50CEA"
+				}
+			]
+		}
+		{
+			id: "76578B553E346C9D"
+			title: "O escafandro"
+			subtitle: "S3.9"
+			x: 0.0d
+			y: 12.75d
+			shape: "circle"
+			description: [
+				"&7Linha: Ezra"
+				"&7[FALTA FALA: descrição da secundária S3.9]"
+				"&6Tem prazo: some se você avançar demais na história principal."
+			]
+			dependencies: [
+				"95160E327F0FC447"
+				"7E59E8EA7D38EAF7"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					type: "custom"
+					title: "Conclua a missão"
+					max_progress: 1L
+					id: "36DA35734782449F"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 200
+					id: "925F6924F84C6B78"
+				}
+				{
+					type: "command"
+					title: "15 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 15"
+					elevate_perms: true
+					silent: true
+					id: "50F8573B0F33462A"
+				}
+			]
+		}
+		{
+			id: "2D4D02ECFC34FF5B"
+			title: "A lamparina"
+			subtitle: "S3.10"
+			x: 0.0d
+			y: 14.5d
+			shape: "circle"
+			description: [
+				"&7Linha: Corvin"
+				"&7[FALTA FALA: descrição da secundária S3.10]"
+			]
+			dependencies: ["19F8E03E02FE1303"]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					type: "custom"
+					title: "Conclua a missão"
+					max_progress: 1L
+					id: "DB0E7F7A01A7EC07"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 200
+					id: "2CAB88077CC6D10C"
+				}
+				{
+					type: "command"
+					title: "15 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 15"
+					elevate_perms: true
+					silent: true
+					id: "2D83B2966E0EE19D"
+				}
+			]
+		}
+		{
+			id: "53956869FF618348"
+			title: "O lugar de Darian"
+			subtitle: "S3.11"
+			x: 0.0d
+			y: 16.25d
+			shape: "circle"
+			description: [
+				"&7Linha: Seraphine"
+				"&7[FALTA FALA: descrição da secundária S3.11]"
+			]
+			dependencies: ["EB118589E9C8EE21"]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					type: "custom"
+					title: "Conclua a missão"
+					max_progress: 1L
+					id: "620045CC8D772978"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 200
+					id: "6D5EAEAC4F948CD9"
+				}
+				{
+					type: "command"
+					title: "15 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 15"
+					elevate_perms: true
+					silent: true
+					id: "7B9C88BE29BEF114"
+				}
+			]
+		}
+		{
+			id: "4880CFAF149FEA2D"
+			title: "A irmã de Harrow"
+			subtitle: "S3.12"
+			x: 0.0d
+			y: 18.0d
+			shape: "circle"
+			description: [
+				"&7Linha: Avulsas"
+				"&7[FALTA FALA: descrição da secundária S3.12]"
+			]
+			dependencies: ["D4F446F03198321F"]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					type: "custom"
+					title: "Conclua a missão"
+					max_progress: 1L
+					id: "A37E1EE3D01F01AD"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 200
+					id: "F8A0304C4D920736"
+				}
+				{
+					type: "command"
+					title: "15 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 15"
+					elevate_perms: true
+					silent: true
+					id: "4A83FFE18C50BBBD"
+				}
+			]
+		}
+		{
+			id: "41364B93105626CA"
+			title: "Três lendas"
+			subtitle: "S3.13"
+			x: 1.75d
+			y: 18.0d
+			shape: "circle"
+			description: [
+				"&7Linha: Avulsas"
+				"&7[FALTA FALA: descrição da secundária S3.13]"
+			]
+			dependencies: ["7E59E8EA7D38EAF7"]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					type: "custom"
+					title: "Conclua a missão"
+					max_progress: 1L
+					id: "FD4A63B1DE7DBAFF"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 200
+					id: "E81DE4BE35BEB348"
+				}
+				{
+					type: "command"
+					title: "15 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 15"
+					elevate_perms: true
+					silent: true
+					id: "2DA91B46A340F605"
+				}
+			]
+		}
+		{
+			id: "955DDF64D7A89F3C"
+			title: "O ourives da montanha"
+			subtitle: "S3.14"
+			x: 3.5d
+			y: 18.0d
+			shape: "circle"
+			description: [
+				"&7Linha: Avulsas"
+				"&7[FALTA FALA: descrição da secundária S3.14]"
+			]
+			dependencies: ["7E59E8EA7D38EAF7"]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					type: "custom"
+					title: "Conclua a missão"
+					max_progress: 1L
+					id: "5498D4C75F5A6F28"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 200
+					id: "790FD555C743137E"
+				}
+				{
+					type: "command"
+					title: "15 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 15"
+					elevate_perms: true
+					silent: true
+					id: "6D31C682944ED0C0"
+				}
+			]
+		}
+		{
+			id: "1FC2A3D5B0AB751C"
+			title: "O preço do ladrão"
+			subtitle: "S3.15"
+			x: 5.25d
+			y: 18.0d
+			shape: "circle"
+			description: [
+				"&7Linha: Avulsas"
+				"&7[FALTA FALA: descrição da secundária S3.15]"
+				"&6Tem prazo: some se você avançar demais na história principal."
+			]
+			dependencies: ["9C039057CDA9A5CA"]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					type: "custom"
+					title: "Conclua a missão"
+					max_progress: 1L
+					id: "63A2595608B2BCA7"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 200
+					id: "764BB4043A6BA049"
+				}
+				{
+					type: "command"
+					title: "15 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 15"
+					elevate_perms: true
+					silent: true
+					id: "B184B54FB0F931F5"
+				}
+			]
+		}
+		{
+			id: "633505C298A364EF"
+			title: "A despensa da seita"
+			subtitle: "S3.16"
+			x: 7.0d
+			y: 18.0d
+			shape: "circle"
+			description: [
+				"&7Linha: Avulsas"
+				"&7[FALTA FALA: descrição da secundária S3.16]"
+				"&6Tem prazo: some se você avançar demais na história principal."
+			]
+			dependencies: ["9C039057CDA9A5CA"]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					type: "custom"
+					title: "Conclua a missão"
+					max_progress: 1L
+					id: "31E5E87A8BA6170D"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 200
+					id: "3765A5F1092CFFA0"
+				}
+				{
+					type: "command"
+					title: "15 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 15"
+					elevate_perms: true
+					silent: true
+					id: "2EA76D3F8138BA3A"
+				}
+			]
+		}
+		{
+			id: "726FA0B86B6204C9"
+			title: "O chá da princesa"
+			subtitle: "S3.17"
+			x: 8.75d
+			y: 18.0d
+			shape: "circle"
+			description: [
+				"&7Linha: Avulsas"
+				"&7[FALTA FALA: descrição da secundária S3.17]"
+				"&6Tem prazo: some se você avançar demais na história principal."
+			]
+			dependencies: ["7E59E8EA7D38EAF7"]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					type: "custom"
+					title: "Conclua a missão"
+					max_progress: 1L
+					id: "DB626992BE4FCA4F"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 200
+					id: "954B25DDE2BC5899"
+				}
+				{
+					type: "command"
+					title: "15 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 15"
+					elevate_perms: true
+					silent: true
+					id: "47A31C4EB74874D9"
+				}
+			]
+		}
+		{
+			id: "57BE892E26B89821"
+			title: "O ovo escondido"
+			subtitle: "S3.18"
+			x: 10.5d
+			y: 18.0d
+			shape: "circle"
+			description: [
+				"&7Linha: Avulsas"
+				"&7[FALTA FALA: descrição da secundária S3.18]"
+			]
+			dependencies: ["89CA703F92FE51BC"]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					type: "custom"
+					title: "Conclua a missão"
+					max_progress: 1L
+					id: "CB2EDE919BB88685"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 200
+					id: "A66B06FE65C068D8"
+				}
+				{
+					type: "command"
+					title: "15 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 15"
+					elevate_perms: true
+					silent: true
+					id: "DDEE8AAA9F6DC4FD"
+				}
+			]
+		}
+		{
+			id: "BE9021F91DFD2E09"
+			title: "Os últimos barris"
+			subtitle: "S3.19"
+			x: 12.25d
+			y: 18.0d
+			shape: "circle"
+			description: [
+				"&7Linha: Avulsas"
+				"&7[FALTA FALA: descrição da secundária S3.19]"
+			]
+			dependencies: ["16BC68C12E851419"]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					type: "custom"
+					title: "Conclua a missão"
+					max_progress: 1L
+					id: "185C9FE71B104DC6"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 200
+					id: "FCB1608589D5498C"
+				}
+				{
+					type: "command"
+					title: "15 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 15"
+					elevate_perms: true
+					silent: true
+					id: "40949D838B41F995"
+				}
+			]
+		}
+		{
+			id: "EA7174709294E6BD"
+			title: "O cavaleiro na geada"
+			subtitle: "S3.20"
+			x: 14.0d
+			y: 18.0d
+			shape: "circle"
+			description: [
+				"&7Linha: Avulsas"
+				"&7[FALTA FALA: descrição da secundária S3.20]"
+			]
+			dependencies: ["7E59E8EA7D38EAF7"]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					type: "custom"
+					title: "Conclua a missão"
+					max_progress: 1L
+					id: "DCB72D2D9E93A65D"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 200
+					id: "6574290A862D7A8D"
+				}
+				{
+					type: "command"
+					title: "15 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 15"
+					elevate_perms: true
+					silent: true
+					id: "F843B37E009B459C"
+				}
+			]
+		}
+		{
+			id: "75FA8DDC3B63AE89"
+			title: "Contratos da Coroa"
+			subtitle: "S3.21"
+			x: 0.0d
+			y: 19.75d
+			shape: "square"
+			description: [
+				"&7Linha: Repetíveis"
+				"&7[FALTA FALA: descrição da secundária S3.21]"
+				"&bRepetível."
+			]
+			dependencies: ["81D7DF4F41F8D514"]
+			hide_until_deps_complete: true
+			can_repeat: true
+			tasks: [
+				{
+					type: "custom"
+					title: "Conclua a missão"
+					max_progress: 1L
+					id: "64ED30FF92DBC657"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 200
+					id: "A614284DB9721EDC"
+				}
+				{
+					type: "command"
+					title: "5 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 5"
+					elevate_perms: true
+					silent: true
+					id: "189840A73CC4CFE0"
+				}
+			]
+		}
+		{
+			id: "D5FB3AF451AA546C"
+			title: "Ponte: primeira relíquia"
+			x: -3.0d
+			y: 4.5d
+			dependencies: [
+				"F5DECBABC9C987BE"
+				"25B2C57D1C0A1654"
+				"89CA703F92FE51BC"
+				"959FF3E89C1BE04A"
+			]
+			min_required_dependencies: 1
+			invisible: true
+			tasks: [ ]
+		}
+	]
+	images: [
+		{
+			x: 9.5d
+			y: 4.5d
+			width: 22.0d
+			height: 0.08d
+			rotation: 0.0d
+			image: "minecraft:textures/block/gold_block.png"
+			color: 16777215
+			alpha: 200
+			order: 0
+		}
+		{
+			x: -2.25d
+			y: 4.5d
+			width: 1.0d
+			height: 1.0d
+			rotation: 0.0d
+			image: "minecraft:textures/item/writable_book.png"
+			color: 16777215
+			alpha: 255
+			order: 0
+			hover: ["Missões secundárias do arco 3"]
+		}
+		{
+			x: -1.5d
+			y: 5.75d
+			width: 0.6d
+			height: 0.6d
+			rotation: 0.0d
+			image: "minecraft:textures/item/paper.png"
+			color: 16777215
+			alpha: 255
+			order: 0
+			hover: ["Secundárias: Hilda"]
+		}
+		{
+			x: -1.5d
+			y: 7.5d
+			width: 0.6d
+			height: 0.6d
+			rotation: 0.0d
+			image: "minecraft:textures/item/paper.png"
+			color: 16777215
+			alpha: 255
+			order: 0
+			hover: ["Secundárias: Mereford"]
+		}
+		{
+			x: -1.5d
+			y: 9.25d
+			width: 0.6d
+			height: 0.6d
+			rotation: 0.0d
+			image: "minecraft:textures/item/paper.png"
+			color: 16777215
+			alpha: 255
+			order: 0
+			hover: ["Secundárias: Pip"]
+		}
+		{
+			x: -1.5d
+			y: 11.0d
+			width: 0.6d
+			height: 0.6d
+			rotation: 0.0d
+			image: "minecraft:textures/item/paper.png"
+			color: 16777215
+			alpha: 255
+			order: 0
+			hover: ["Secundárias: Joren"]
+		}
+		{
+			x: -1.5d
+			y: 12.75d
+			width: 0.6d
+			height: 0.6d
+			rotation: 0.0d
+			image: "minecraft:textures/item/paper.png"
+			color: 16777215
+			alpha: 255
+			order: 0
+			hover: ["Secundárias: Ezra"]
+		}
+		{
+			x: -1.5d
+			y: 14.5d
+			width: 0.6d
+			height: 0.6d
+			rotation: 0.0d
+			image: "minecraft:textures/item/paper.png"
+			color: 16777215
+			alpha: 255
+			order: 0
+			hover: ["Secundárias: Corvin"]
+		}
+		{
+			x: -1.5d
+			y: 16.25d
+			width: 0.6d
+			height: 0.6d
+			rotation: 0.0d
+			image: "minecraft:textures/item/paper.png"
+			color: 16777215
+			alpha: 255
+			order: 0
+			hover: ["Secundárias: Seraphine"]
+		}
+		{
+			x: -1.5d
+			y: 18.0d
+			width: 0.6d
+			height: 0.6d
+			rotation: 0.0d
+			image: "minecraft:textures/item/paper.png"
+			color: 16777215
+			alpha: 255
+			order: 0
+			hover: ["Secundárias: Avulsas"]
+		}
+		{
+			x: -1.5d
+			y: 19.75d
+			width: 0.6d
+			height: 0.6d
+			rotation: 0.0d
+			image: "minecraft:textures/item/paper.png"
+			color: 16777215
+			alpha: 255
+			order: 0
+			hover: ["Secundárias: Repetíveis"]
+		}
+	]
+	quest_links: [ ]
+}

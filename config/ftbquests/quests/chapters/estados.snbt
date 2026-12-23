@@ -1,0 +1,119 @@
+{
+	id: "E1B235FF66F6B153"
+	group: "637F8652266BB467"
+	order_index: 99
+	filename: "estados"
+	title: "Estados da história"
+	icon: "minecraft:structure_void"
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			id: "93F51CE14B80CC2A"
+			title: "Joren foi salvo (S2.3)"
+			x: 0.0d
+			y: 0.0d
+			invisible: true
+			tasks: [
+				{
+					type: "custom"
+					title: "Definido por script"
+					max_progress: 1L
+					id: "FAB4CD799A712574"
+				}
+			]
+		}
+		{
+			id: "56F8A04BA3560BBA"
+			title: "Joren morreu (S2.3)"
+			x: 1.5d
+			y: 0.0d
+			invisible: true
+			tasks: [
+				{
+					type: "custom"
+					title: "Definido por script"
+					max_progress: 1L
+					id: "BA7071253DDAE743"
+				}
+			]
+		}
+		{
+			id: "D3432D532DD35D7B"
+			title: "Pip está vivo (S2.6)"
+			x: 3.0d
+			y: 0.0d
+			invisible: true
+			tasks: [
+				{
+					type: "custom"
+					title: "Definido por script"
+					max_progress: 1L
+					id: "781092C52D74A858"
+				}
+			]
+		}
+		{
+			id: "1D400785B565D56C"
+			title: "Pip morreu (S2.6)"
+			x: 4.5d
+			y: 0.0d
+			invisible: true
+			tasks: [
+				{
+					type: "custom"
+					title: "Definido por script"
+					max_progress: 1L
+					id: "FD6AF4C3C6CB3011"
+				}
+			]
+		}
+		{
+			id: "ED59A5650856ECC6"
+			title: "Vó Brenna sobreviveu (2.13)"
+			x: 6.0d
+			y: 0.0d
+			invisible: true
+			tasks: [
+				{
+					type: "custom"
+					title: "Definido por script"
+					max_progress: 1L
+					id: "C5E5398ADFDA466D"
+				}
+			]
+		}
+		{
+			id: "2E3C202686968698"
+			title: "Rook Varga foi solto (S3.15)"
+			x: 7.5d
+			y: 0.0d
+			invisible: true
+			tasks: [
+				{
+					type: "custom"
+					title: "Definido por script"
+					max_progress: 1L
+					id: "D314C6627F9613FB"
+				}
+			]
+		}
+		{
+			id: "245315BBF9D730CB"
+			title: "Cassius ficou livre (3.9)"
+			x: 9.0d
+			y: 0.0d
+			invisible: true
+			tasks: [
+				{
+					type: "custom"
+					title: "Definido por script"
+					max_progress: 1L
+					id: "997CDF1FA5356CCD"
+				}
+			]
+		}
+	]
+	images: [ ]
+	quest_links: [ ]
+}

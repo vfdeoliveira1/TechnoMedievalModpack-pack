@@ -1,0 +1,508 @@
+{
+	id: "5DF193DB930199A1"
+	group: "55C82B9A3EDB4B2D"
+	order_index: 4
+	filename: "arco5"
+	title: "Arco 5: Âmbar Carregado"
+	icon: "minecraft:lightning_rod"
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			id: "7E517339239F9019"
+			title: "O acampamento"
+			subtitle: "5.1"
+			x: 0.0d
+			y: 0.0d
+			description: ["&7[FALTA FALA: descrição da missão 5.1]"]
+			dependencies: ["18A27E771633282E"]
+			hide_details_until_startable: true
+			hide_until_deps_visible: true
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					type: "custom"
+					title: "Siga a história"
+					max_progress: 1L
+					id: "C8C1F6AC37714AC2"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 500
+					id: "194A468AE6EC2466"
+				}
+				{
+					type: "command"
+					title: "50 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 50"
+					elevate_perms: true
+					silent: true
+					id: "5CAB82B70E0FA9ED"
+				}
+			]
+		}
+		{
+			id: "BA1BBDCB51751E00"
+			title: "A casa sem dono"
+			subtitle: "5.2"
+			x: 1.75d
+			y: 0.0d
+			description: ["&7[FALTA FALA: descrição da missão 5.2]"]
+			dependencies: ["7E517339239F9019"]
+			hide_details_until_startable: true
+			hide_until_deps_visible: true
+			tasks: [
+				{
+					type: "custom"
+					title: "Siga a história"
+					max_progress: 1L
+					id: "B3313923362DA803"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 500
+					id: "1AA5EE5875AB3FAF"
+				}
+				{
+					type: "command"
+					title: "50 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 50"
+					elevate_perms: true
+					silent: true
+					id: "43F5EBC22688A36A"
+				}
+			]
+		}
+		{
+			id: "8A86B9CE6F0076F9"
+			title: "A voz"
+			subtitle: "5.3"
+			x: 3.5d
+			y: 0.0d
+			description: ["&7[FALTA FALA: descrição da missão 5.3]"]
+			dependencies: ["BA1BBDCB51751E00"]
+			hide_details_until_startable: true
+			hide_until_deps_visible: true
+			tasks: [
+				{
+					type: "custom"
+					title: "Siga a história"
+					max_progress: 1L
+					id: "411724D3F58DE8CF"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 500
+					id: "78D4D18F463C1AA1"
+				}
+				{
+					type: "command"
+					title: "50 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 50"
+					elevate_perms: true
+					silent: true
+					id: "94AD2061C26E6A82"
+				}
+				{
+					type: "command"
+					title: "1 ponto de habilidade (provisório)"
+					icon: "minecraft:experience_bottle"
+					command: "/scoreboard players add {p} pontos_hab 1"
+					elevate_perms: true
+					silent: true
+					id: "A620E4E7C1E9ABCD"
+				}
+			]
+		}
+		{
+			id: "9F60E6E8D2454F3D"
+			title: "A recarga"
+			subtitle: "5.4"
+			x: 5.25d
+			y: 0.0d
+			description: ["&7[FALTA FALA: descrição da missão 5.4]"]
+			dependencies: ["8A86B9CE6F0076F9"]
+			hide_details_until_startable: true
+			hide_until_deps_visible: true
+			tasks: [
+				{
+					type: "custom"
+					title: "Siga a história"
+					max_progress: 1L
+					id: "6676851C068E58C1"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 500
+					id: "2F9EA5612BCE4FDD"
+				}
+				{
+					type: "command"
+					title: "50 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 50"
+					elevate_perms: true
+					silent: true
+					id: "1D6ECA5EB7AF605F"
+				}
+			]
+		}
+		{
+			id: "296E5D0859A426DA"
+			title: "A dor"
+			subtitle: "5.5"
+			x: 7.0d
+			y: 0.0d
+			description: ["&7[FALTA FALA: descrição da missão 5.5]"]
+			dependencies: ["9F60E6E8D2454F3D"]
+			hide_details_until_startable: true
+			hide_until_deps_visible: true
+			tasks: [
+				{
+					type: "custom"
+					title: "Siga a história"
+					max_progress: 1L
+					id: "1361A35EE4741543"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 500
+					id: "DBF2FD186EB3510D"
+				}
+				{
+					type: "command"
+					title: "50 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 50"
+					elevate_perms: true
+					silent: true
+					id: "D1E9341FAB893465"
+				}
+			]
+		}
+		{
+			id: "959DB29995CA8034"
+			title: "A pedra esquecida"
+			subtitle: "5.6"
+			x: 8.75d
+			y: 0.0d
+			description: ["&7[FALTA FALA: descrição da missão 5.6]"]
+			dependencies: ["296E5D0859A426DA"]
+			hide_details_until_startable: true
+			hide_until_deps_visible: true
+			tasks: [
+				{
+					type: "custom"
+					title: "Siga a história"
+					max_progress: 1L
+					id: "A6FA1E55E148C174"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 500
+					id: "5C9E69F69AE7828E"
+				}
+				{
+					type: "command"
+					title: "50 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 50"
+					elevate_perms: true
+					silent: true
+					id: "CCEA77A794CAACD1"
+				}
+			]
+		}
+		{
+			id: "690AAB1C439206C6"
+			title: "Caça à tempestade"
+			subtitle: "5.7"
+			x: 10.5d
+			y: 0.0d
+			description: ["&7[FALTA FALA: descrição da missão 5.7]"]
+			dependencies: ["959DB29995CA8034"]
+			hide_details_until_startable: true
+			hide_until_deps_visible: true
+			tasks: [
+				{
+					type: "custom"
+					title: "Siga a história"
+					max_progress: 1L
+					id: "8D24AB34FC899E8A"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 500
+					id: "69A897F4D513B3E3"
+				}
+				{
+					type: "command"
+					title: "50 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 50"
+					elevate_perms: true
+					silent: true
+					id: "60F47B7F513C863F"
+				}
+				{
+					type: "command"
+					title: "1 ponto de habilidade (provisório)"
+					icon: "minecraft:experience_bottle"
+					command: "/scoreboard players add {p} pontos_hab 1"
+					elevate_perms: true
+					silent: true
+					id: "5F7C666C1738B50D"
+				}
+			]
+		}
+		{
+			id: "14C2ABE936B83D52"
+			title: "As máquinas"
+			subtitle: "5.8"
+			x: 0.0d
+			y: 2.5d
+			description: ["&7[FALTA FALA: descrição da missão 5.8]"]
+			dependencies: ["690AAB1C439206C6"]
+			hide_details_until_startable: true
+			hide_until_deps_visible: true
+			tasks: [
+				{
+					type: "custom"
+					title: "Siga a história"
+					max_progress: 1L
+					id: "1D8C72FEBBC36C7F"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 500
+					id: "36A6597CD8214E18"
+				}
+				{
+					type: "command"
+					title: "50 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 50"
+					elevate_perms: true
+					silent: true
+					id: "917C15F2A80C8416"
+				}
+			]
+		}
+		{
+			id: "3D5ACCCEC1427ACA"
+			title: "Quem ainda está de pé"
+			subtitle: "5.9"
+			x: 1.75d
+			y: 2.5d
+			description: ["&7[FALTA FALA: descrição da missão 5.9]"]
+			dependencies: ["14C2ABE936B83D52"]
+			hide_details_until_startable: true
+			hide_until_deps_visible: true
+			tasks: [
+				{
+					type: "custom"
+					title: "Siga a história"
+					max_progress: 1L
+					id: "5E2CC3BE6C35C5D2"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 500
+					id: "E57BBBD1DCAFA598"
+				}
+				{
+					type: "command"
+					title: "50 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 50"
+					elevate_perms: true
+					silent: true
+					id: "A5C33A08B2C92D6E"
+				}
+			]
+		}
+		{
+			id: "2AF0F94D31D6ACEC"
+			title: "A última noite"
+			subtitle: "5.10"
+			x: 3.5d
+			y: 2.5d
+			description: ["&7[FALTA FALA: descrição da missão 5.10]"]
+			dependencies: ["3D5ACCCEC1427ACA"]
+			hide_details_until_startable: true
+			hide_until_deps_visible: true
+			tasks: [
+				{
+					type: "custom"
+					title: "Siga a história"
+					max_progress: 1L
+					id: "5FB1E1DE38E582F4"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 500
+					id: "D645CE5428FD8C83"
+				}
+				{
+					type: "command"
+					title: "50 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 50"
+					elevate_perms: true
+					silent: true
+					id: "490BB938FA25F326"
+				}
+			]
+		}
+		{
+			id: "6B03886F6EF296BF"
+			title: "A invasão"
+			subtitle: "5.11"
+			x: 5.25d
+			y: 2.5d
+			description: ["&7[FALTA FALA: descrição da missão 5.11]"]
+			dependencies: ["2AF0F94D31D6ACEC"]
+			hide_details_until_startable: true
+			hide_until_deps_visible: true
+			tasks: [
+				{
+					type: "custom"
+					title: "Siga a história"
+					max_progress: 1L
+					id: "11F52DEE9219090A"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 500
+					id: "429C387E78D618CF"
+				}
+				{
+					type: "command"
+					title: "50 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 50"
+					elevate_perms: true
+					silent: true
+					id: "7C36CAA62F09053A"
+				}
+				{
+					type: "command"
+					title: "1 ponto de habilidade (provisório)"
+					icon: "minecraft:experience_bottle"
+					command: "/scoreboard players add {p} pontos_hab 1"
+					elevate_perms: true
+					silent: true
+					id: "2381E7ACFD1D8821"
+				}
+			]
+		}
+		{
+			id: "3C48382F99298C64"
+			title: "O castelo"
+			subtitle: "5.12"
+			x: 7.0d
+			y: 2.5d
+			description: ["&7[FALTA FALA: descrição da missão 5.12]"]
+			dependencies: ["6B03886F6EF296BF"]
+			hide_details_until_startable: true
+			hide_until_deps_visible: true
+			tasks: [
+				{
+					type: "custom"
+					title: "Siga a história"
+					max_progress: 1L
+					id: "81634A0262B78833"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 500
+					id: "B1EC507E41CCF177"
+				}
+				{
+					type: "command"
+					title: "50 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 50"
+					elevate_perms: true
+					silent: true
+					id: "8D75A48EB77F7396"
+				}
+			]
+		}
+		{
+			id: "D4C43F1E36211905"
+			title: "O reino depois"
+			subtitle: "5.13"
+			x: 8.75d
+			y: 2.5d
+			shape: "gear"
+			size: 1.5d
+			description: ["&7[FALTA FALA: descrição da missão 5.13]"]
+			dependencies: ["3C48382F99298C64"]
+			hide_details_until_startable: true
+			hide_until_deps_visible: true
+			tasks: [
+				{
+					type: "custom"
+					title: "Siga a história"
+					max_progress: 1L
+					id: "156C4058D6CD54D0"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 1000
+					id: "80440DDFC6B644F2"
+				}
+				{
+					type: "command"
+					title: "250 áureos (provisório)"
+					icon: "minecraft:gold_nugget"
+					command: "/scoreboard players add {p} aureos 250"
+					elevate_perms: true
+					silent: true
+					id: "13AB08DACC188424"
+				}
+				{
+					type: "command"
+					title: "2 pontos de habilidade (provisório)"
+					icon: "minecraft:experience_bottle"
+					command: "/scoreboard players add {p} pontos_hab 2"
+					elevate_perms: true
+					silent: true
+					id: "12A66027F36F62C7"
+				}
+			]
+		}
+	]
+	images: [ ]
+	quest_links: [ ]
+}
