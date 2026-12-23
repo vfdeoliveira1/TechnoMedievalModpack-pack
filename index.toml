@@ -101,6 +101,10 @@ file = "config/ftbquests/quests/data.snbt"
 hash = "5a61d40a37e9c0810352493ca162bb1ea7a06a5a30146b734d18356bc0ca2291"
 
 [[files]]
+file = "config/immersive_cinematics-common.toml"
+hash = "929766f8f44aad84dc13c1f70ed5f89a47dcbd2897ff6a4a16555ec314651d64"
+
+[[files]]
 file = "config/simplebackups-common.toml"
 hash = "667fa4c26c68e9b6dc945d1701f4ffeceb9e908ab933871b5433ce22e11ae491"
 
@@ -115,6 +119,10 @@ hash = "3ea3950c79d29291cd71119cf7dd8f91013eb7b051ad7c753f16ec44448d2011"
 [[files]]
 file = "journeymap/server/6.0/journeymap.server.global.config"
 hash = "33706032a1dc3a86e7296e131604ad2fd58fda8d6975ec41702681bfe5e4a4f1"
+
+[[files]]
+file = "kubejs/assets/immersive_cinematics/lang/pt_br.json"
+hash = "62946f75df3fadb0bc7b39fd5cdef9984c4f0b1ce2c1ebf50f48e1d323e8c440"
 
 [[files]]
 file = "kubejs/data/easy_npc/preset/humanoid/teste_etapa2.npc.snbt"

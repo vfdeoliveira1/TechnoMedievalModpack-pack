@@ -1,0 +1,6 @@
+{
+  "key.immersive_cinematics.skip": "Pular",
+  "hud.immersive_cinematics.skip_hold": "Segure %s para pular",
+  "hud.immersive_cinematics.skip_vote": "Votos para pular: %s/%s",
+  "hud.immersive_cinematics.skip_vote_named": "%s: votos para pular %s/%s"
+}

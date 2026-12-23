@@ -1,0 +1,16 @@
+editorEnabled = true
+skipHoldThresholdMs = 3000
+showSkipHud = true
+skipVoteRatio = 100
+skipHudX = 80
+skipHudY = 94
+voteHudX = 50
+voteHudY = 90
+debugLogging = false
+cameraCenterReportInterval = 5
+ruleCommandPermissionLevel = 2
+triggerPollInterval_location = 20
+triggerPollInterval_biome = 40
+triggerPollInterval_inventory = 20
+triggerPollInterval_structure = 20
+triggerPollInterval_gamestage = 20
