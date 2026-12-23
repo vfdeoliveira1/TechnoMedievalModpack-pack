@@ -1,6 +1,14 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/apotheosis/adventure.cfg"
+hash = "5b3616c99696158826edef68d2a3a3584f5a3a5e29520e2d2bbaeba61a65dcb8"
+
+[[files]]
+file = "config/apotheosis/spawner.cfg"
+hash = "3e196981fc1f826831ceb318ef7780d2faed24ed789253d1e45a8fbca159b7e1"
+
+[[files]]
 file = "config/ftbquests/quests/chapter_groups.snbt"
 hash = "99d75e04fcb40542837c5ce7324db0460f139d288e706830192d2f43ccf411b9"
 
@@ -38,7 +46,7 @@ hash = "667fa4c26c68e9b6dc945d1701f4ffeceb9e908ab933871b5433ce22e11ae491"
 
 [[files]]
 file = "defaultconfigs/ftbchunks/ftbchunks-world.snbt"
-hash = "da9cefbb050e16ae2b1e8db10cc4da013f57af37c8c2eca4ee87291a5c9a3059"
+hash = "d7b3757405ea9e409e6517bbde3b3b52096a6319628f0d4873372634f87b94a2"
 
 [[files]]
 file = "journeymap/server/6.0/journeymap.server.global.config"
@@ -61,6 +69,21 @@ metafile = true
 [[files]]
 file = "mods/alexs-mobs.pw.toml"
 hash = "e1016eb125a5a41a10f80847eb00affae0e539e703846f303949ed5d82b7f1bf"
+metafile = true
+
+[[files]]
+file = "mods/apotheosis.pw.toml"
+hash = "9879628ffc31444830369bca2acb00ce0bde37a092ac2ee3f53447b28a6f6f04"
+metafile = true
+
+[[files]]
+file = "mods/apothic-attributes.pw.toml"
+hash = "1dc9e1a184ade4918dad17ef20de026053c841bd5a50f122fb783bb3f9185b89"
+metafile = true
+
+[[files]]
+file = "mods/apothic-category-compat.pw.toml"
+hash = "88bcc4f44f45c3a933317c861224c907914f89ce91f2bb5d8a8d29394fbca278"
 metafile = true
 
 [[files]]
@@ -391,6 +414,11 @@ metafile = true
 [[files]]
 file = "mods/patchouli.pw.toml"
 hash = "2242b76f7c4ee6d7f396a2d1380bee615d78408d00bff5cca38e4df777b18dc5"
+metafile = true
+
+[[files]]
+file = "mods/placebo.pw.toml"
+hash = "969078b157cd783f7c38ac33407abc4f532c244c973d52810d559f02be06db90"
 metafile = true
 
 [[files]]
