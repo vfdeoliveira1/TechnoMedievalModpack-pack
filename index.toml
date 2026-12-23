@@ -251,6 +251,11 @@ hash = "3e8cbae6a944592a6485b8c5e62b0794fe950ba8a6b155302d08f4205b9ad9b3"
 metafile = true
 
 [[files]]
+file = "mods/iron-jetpacks.pw.toml"
+hash = "a6e57d848829a48d55ba2bea4d1029266df5db13c524f03b3e95fe90feff4aae"
+metafile = true
+
+[[files]]
 file = "mods/irons-lib.pw.toml"
 hash = "6dce06d5283be9d59bdcf6fc23f219f4e6692423d323169f15ad0847997ee4ef"
 metafile = true
@@ -293,6 +298,11 @@ metafile = true
 [[files]]
 file = "mods/lithostitched.pw.toml"
 hash = "be2898a941566e0de7efa048536aadebf24b4bd15533b4a9b671cd0bedb68a3a"
+metafile = true
+
+[[files]]
+file = "mods/lootr.pw.toml"
+hash = "66bcfe786e6bbdee6f7ea0805ec3d2561b41285a5c77f1e465e80f4c2fd9200c"
 metafile = true
 
 [[files]]

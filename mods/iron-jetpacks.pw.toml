@@ -1,0 +1,13 @@
+name = "Iron Jetpacks"
+filename = "IronJetpacks-1.20.1-7.0.10.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/DWIEOniQ/versions/1rJ3lIL5/IronJetpacks-1.20.1-7.0.10.jar"
+hash-format = "sha512"
+hash = "321ae6aa44b3a82549f41b31dac87cba06eab77bf54f8589334783b7422dd01770b3007420104d7259f16087b043e704f576c2f8856e7159ba0647db549870b4"
+
+[update]
+[update.modrinth]
+mod-id = "DWIEOniQ"
+version = "1rJ3lIL5"
