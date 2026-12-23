@@ -81,6 +81,11 @@ hash = "705856841852ca6823fb2b16c7e82c15ce251bf995ac6ac725ee5665d3b54dd1"
 metafile = true
 
 [[files]]
+file = "mods/attributefix.pw.toml"
+hash = "1af0f2515f459bc59ac0f489ef94bf2d6e0453e57831d5711c64da695929bde9"
+metafile = true
+
+[[files]]
 file = "mods/balm.pw.toml"
 hash = "92eef137f9ea740673053ec3604ddf3ed197f22fdf5e5da35c8364f88ad31650"
 metafile = true
@@ -196,8 +201,18 @@ hash = "721876f32b7910d9ffc11e04accc39db149f4d93323760d87370e679c624ae83"
 metafile = true
 
 [[files]]
+file = "mods/epic-fight-x-spartan-weaponry.pw.toml"
+hash = "bb9277b5d85555b9db5fdfbc7a40e1806068fa4d56a224e368ef1dfa653f74c1"
+metafile = true
+
+[[files]]
 file = "mods/epic-fight.pw.toml"
 hash = "34fc289c060c2a8aeec5136c25e102100aa9f5c319623cd50488e8a30b5754ba"
+metafile = true
+
+[[files]]
+file = "mods/epic-knights-shields-armor-and-weapons.pw.toml"
+hash = "5cd47b3d987cc06e57a99ceda4f173f4e442fc5bdc1989cd0202f55dc55f71a5"
 metafile = true
 
 [[files]]
@@ -306,6 +321,11 @@ hash = "66bcfe786e6bbdee6f7ea0805ec3d2561b41285a5c77f1e465e80f4c2fd9200c"
 metafile = true
 
 [[files]]
+file = "mods/mariums-soulslike-weaponry.pw.toml"
+hash = "751966b115a05b55a27f0300218f9f67202892947be704a46ac388513c568333"
+metafile = true
+
+[[files]]
 file = "mods/mekanism-additions.pw.toml"
 hash = "b70b0220d902edd85ff5fff43ba6c3a3aaa2fe05f1b420e62beb68a028b7c38e"
 metafile = true
@@ -366,6 +386,11 @@ hash = "5f62a327932de16d603c5d922ff655069ac8fd8ccffb5f3f8b23f6cda4c04da0"
 metafile = true
 
 [[files]]
+file = "mods/ranged-weapon-api.pw.toml"
+hash = "96ff3faf0f6e376213a7734659d49b39b44883eb951e4fd6dd15e5984c3fd020"
+metafile = true
+
+[[files]]
 file = "mods/rhino.pw.toml"
 hash = "5b92406160d9ea8a61ddf111caaecb7f6283678e2c40b08b72dce3eeaf20dc96"
 metafile = true
@@ -393,6 +418,21 @@ metafile = true
 [[files]]
 file = "mods/spark.pw.toml"
 hash = "0be4976227df8e261fd362889bf8e85b93e224d1b1c3cd2a11b73a9de3b64083"
+metafile = true
+
+[[files]]
+file = "mods/spartan-weaponry-addon-toolkit.pw.toml"
+hash = "e6b9bc00b9308b80310adab1342dce76283bb61614e82a44d9a6fcd4356b2d37"
+metafile = true
+
+[[files]]
+file = "mods/spartan-weaponry-ice-and-fire.pw.toml"
+hash = "0fe4e6160c0f6a8df8db67290a1b7351d79ee882fede898f49fba83ebed02401"
+metafile = true
+
+[[files]]
+file = "mods/spartan-weaponry.pw.toml"
+hash = "2245f3d120ab366a525dd63f07d83bcb879a410fe973db60c189d24395212279"
 metafile = true
 
 [[files]]
