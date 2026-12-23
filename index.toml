@@ -86,11 +86,6 @@ hash = "92eef137f9ea740673053ec3604ddf3ed197f22fdf5e5da35c8364f88ad31650"
 metafile = true
 
 [[files]]
-file = "mods/better-combat.pw.toml"
-hash = "52b4f29eb4a4392ef085617292842dc9fc84d86c318da5ce470b24eab77f6bdc"
-metafile = true
-
-[[files]]
 file = "mods/bosses-of-mass-destruction-forge.pw.toml"
 hash = "a748351943c09e8cb6e90e56b7419c9420d76072c822a2c8c7b0f7f6f636648c"
 metafile = true
@@ -178,6 +173,31 @@ metafile = true
 [[files]]
 file = "mods/embeddium.pw.toml"
 hash = "5ec0c37f3f4ad07a40c10376668bca80334ddb7ad2bab06eb4de8f7aac339c8e"
+metafile = true
+
+[[files]]
+file = "mods/epic-fight-invincible-lib.pw.toml"
+hash = "c826c180ac4e1c2c0577fcba79bd3f0ddd9854ce566f4e74244e4ebdf136e79d"
+metafile = true
+
+[[files]]
+file = "mods/epic-fight-mod-compat.pw.toml"
+hash = "4bd045374e34e055d91d1e42732783ff3d32dfb35f703f460f1575dfebc7a967"
+metafile = true
+
+[[files]]
+file = "mods/epic-fight-sword-soaring.pw.toml"
+hash = "a652361a3ea39768f4b5b3db4ad2c7aa35f306552271ce123e75ab1b899be122"
+metafile = true
+
+[[files]]
+file = "mods/epic-fight-x-irons-spells-enhanced-animation.pw.toml"
+hash = "721876f32b7910d9ffc11e04accc39db149f4d93323760d87370e679c624ae83"
+metafile = true
+
+[[files]]
+file = "mods/epic-fight.pw.toml"
+hash = "34fc289c060c2a8aeec5136c25e102100aa9f5c319623cd50488e8a30b5754ba"
 metafile = true
 
 [[files]]
@@ -378,4 +398,9 @@ metafile = true
 [[files]]
 file = "mods/waystones.pw.toml"
 hash = "1dc6ca31c7b6912c494caa2a4f5f9f7250af50fbeb9ce9141ae9b741f9861987"
+metafile = true
+
+[[files]]
+file = "mods/weapons-of-miracles.pw.toml"
+hash = "daa4b71ced3a7b98f29999388265874f31d459ea6711c9a9edd76e05f65aca22"
 metafile = true
