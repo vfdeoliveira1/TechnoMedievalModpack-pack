@@ -1,0 +1,20 @@
+// TESTE da etapa 2 (não vai para o pack dos amigos): chefe simples pelo EntityJS.
+StartupEvents.registry('entity_type', event => {
+  event.create('technomedieval:teste_chefe', 'entityjs:mob')
+    .sized(0.9, 2.6)
+    .mobCategory('monster')
+    .modelResource(e => 'kubejs:geo/entity/sasuke.geo.json')
+    .textureResource(e => 'kubejs:textures/entity/sasuke.png')
+    .animationResource(e => 'kubejs:animations/entity/sasuke.animation.json')
+    .modelSize(1.4, 1.4)
+    .isPersistenceRequired(true)
+    .fireImmune(true)
+    .attributes(a => {
+      a.add('minecraft:generic.max_health', 200)
+      a.add('minecraft:generic.attack_damage', 6)
+      a.add('minecraft:generic.movement_speed', 0.25)
+      a.add('minecraft:generic.follow_range', 32)
+      a.add('minecraft:generic.armor', 6)
+      a.add('minecraft:generic.knockback_resistance', 0.8)
+    })
+})

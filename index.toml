@@ -109,8 +109,16 @@ file = "defaultconfigs/ftbchunks/ftbchunks-world.snbt"
 hash = "d7b3757405ea9e409e6517bbde3b3b52096a6319628f0d4873372634f87b94a2"
 
 [[files]]
+file = "immersive_cinematics/scripts/teste_etapa2.json"
+hash = "8e6a928ae8431f9b29a24abc2795c883348f553b935ef4eb3527f638da4e0544"
+
+[[files]]
 file = "journeymap/server/6.0/journeymap.server.global.config"
 hash = "33706032a1dc3a86e7296e131604ad2fd58fda8d6975ec41702681bfe5e4a4f1"
+
+[[files]]
+file = "kubejs/data/easy_npc/preset/humanoid/teste_etapa2.npc.snbt"
+hash = "cf0c7df4851b07d065719cc55841f0f68c656d67837ed205b6ad21d74aa3ccdf"
 
 [[files]]
 file = "kubejs/data/technomedieval/advancements/qualquer_dragao.json"
@@ -125,8 +133,16 @@ file = "kubejs/server_scripts/campanha_placar.js"
 hash = "05f5f07939700f942151897c1262d1dbe46085b576271aba070094285398ced9"
 
 [[files]]
+file = "kubejs/server_scripts/teste_etapa2.js"
+hash = "1162fcd225a863019694a7de7d428b156ad828bc45686fd7a51f9b41f56089f5"
+
+[[files]]
 file = "kubejs/server_scripts/titulos_maestria.js"
 hash = "441e5c63eb192275300aadefd3d23ba977ef592c496071c604a7d1dab9e308a2"
+
+[[files]]
+file = "kubejs/startup_scripts/teste_etapa2.js"
+hash = "aaebcc46293e22f0e8744fa0f07c9ef04fd98b0616ff55309045bcc743c91df7"
 
 [[files]]
 file = "kubejs/startup_scripts/titulos_maestria.js"

@@ -1,0 +1,207 @@
+{
+  "meta": {
+    "id": "teste_etapa2",
+    "name": "Teste etapa 2",
+    "author": "TechnoMedieval",
+    "description": "Camera com caminho, barras e legenda",
+    "triggers": [],
+    "block_keyboard": true,
+    "block_mouse": true,
+    "interruptible": true,
+    "skippable": true,
+    "hold_at_end": false,
+    "screen_layers": {
+      "hud.hotbar": false,
+      "hud.crosshair": false,
+      "hud.health": false,
+      "hud.experience": false,
+      "hud.chat": false,
+      "viewmodel": false,
+      "view_bobbing": false,
+      "player_model": true,
+      "subtitles": true
+    }
+  },
+  "timeline": {
+    "tracks": [
+      {
+        "type": "CAMERA",
+        "clips": [
+          {
+            "start_time": 0,
+            "duration": 10,
+            "loop": false,
+            "id": "cam",
+            "objects": {
+              "transition": {
+                "value": "cut"
+              },
+              "position_mode": {
+                "value": "relative"
+              },
+              "position_space": {
+                "value": "world"
+              },
+              "position.x": {
+                "keyframes": [
+                  {
+                    "time": 0.0,
+                    "value": -12.0
+                  },
+                  {
+                    "time": 10.0,
+                    "value": 12.0
+                  }
+                ]
+              },
+              "position.y": {
+                "keyframes": [
+                  {
+                    "time": 0.0,
+                    "value": 8.0
+                  },
+                  {
+                    "time": 10.0,
+                    "value": 3.0
+                  }
+                ]
+              },
+              "position.z": {
+                "keyframes": [
+                  {
+                    "time": 0.0,
+                    "value": -12.0
+                  },
+                  {
+                    "time": 10.0,
+                    "value": -8.0
+                  }
+                ]
+              },
+              "yaw": {
+                "keyframes": [
+                  {
+                    "time": 0.0,
+                    "value": -45.0
+                  },
+                  {
+                    "time": 10.0,
+                    "value": 56.0
+                  }
+                ]
+              },
+              "pitch": {
+                "keyframes": [
+                  {
+                    "time": 0.0,
+                    "value": 25.0
+                  },
+                  {
+                    "time": 10.0,
+                    "value": 8.0
+                  }
+                ]
+              },
+              "roll": {
+                "value": 0.0
+              },
+              "fov": {
+                "value": 70.0
+              },
+              "zoom": {
+                "value": 1.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "type": "LETTERBOX",
+        "clips": [
+          {
+            "start_time": 0,
+            "duration": 10,
+            "id": "barras",
+            "objects": {
+              "aspect_ratio": {
+                "keyframes": [
+                  {
+                    "time": 0.0,
+                    "value": 0.0
+                  },
+                  {
+                    "time": 1.0,
+                    "value": 2.35
+                  },
+                  {
+                    "time": 9.0,
+                    "value": 2.35
+                  },
+                  {
+                    "time": 10.0,
+                    "value": 0.0
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      },
+      {
+        "type": "OVERLAY",
+        "clips": [
+          {
+            "start_time": 1,
+            "duration": 4,
+            "id": "leg1",
+            "objects": {
+              "layer_type": {
+                "value": "subtitle"
+              },
+              "text": {
+                "value": "[TESTE] Primeira legenda: ação, coração, você."
+              },
+              "x": {
+                "value": 0.5
+              },
+              "y": {
+                "value": 0.82
+              },
+              "z_index": {
+                "value": 100
+              },
+              "opacity": {
+                "value": 1.0
+              }
+            }
+          },
+          {
+            "start_time": 5,
+            "duration": 4,
+            "id": "leg5",
+            "objects": {
+              "layer_type": {
+                "value": "subtitle"
+              },
+              "text": {
+                "value": "[TESTE] Segunda legenda."
+              },
+              "x": {
+                "value": 0.5
+              },
+              "y": {
+                "value": 0.82
+              },
+              "z_index": {
+                "value": 100
+              },
+              "opacity": {
+                "value": 1.0
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}
