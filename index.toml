@@ -112,6 +112,11 @@ hash = "705856841852ca6823fb2b16c7e82c15ce251bf995ac6ac725ee5665d3b54dd1"
 metafile = true
 
 [[files]]
+file = "mods/artifacts.pw.toml"
+hash = "f2cfd748f6563a086f3194561b54e02728d26d1d53584fbb5ca0901baa4c229e"
+metafile = true
+
+[[files]]
 file = "mods/attributefix.pw.toml"
 hash = "1af0f2515f459bc59ac0f489ef94bf2d6e0453e57831d5711c64da695929bde9"
 metafile = true
@@ -297,6 +302,11 @@ hash = "7cbc557e23729a2ab1a0dfa8832359edb640a9c4b2f1919e7c43cd5c7ccfdf3c"
 metafile = true
 
 [[files]]
+file = "mods/handcrafted.pw.toml"
+hash = "db495b3ac268709a2ba673bfe220b10257fb7dae549f94bfbd539617d571f131"
+metafile = true
+
+[[files]]
 file = "mods/ice-and-fire-dragons.pw.toml"
 hash = "3e8cbae6a944592a6485b8c5e62b0794fe950ba8a6b155302d08f4205b9ad9b3"
 metafile = true
@@ -367,6 +377,11 @@ hash = "66bcfe786e6bbdee6f7ea0805ec3d2561b41285a5c77f1e465e80f4c2fd9200c"
 metafile = true
 
 [[files]]
+file = "mods/macaws-bridges.pw.toml"
+hash = "0261f8fb3b0880b572044ff084edceecd2c91f39ee71c477198313ac2a253f4d"
+metafile = true
+
+[[files]]
 file = "mods/mariums-soulslike-weaponry.pw.toml"
 hash = "751966b115a05b55a27f0300218f9f67202892947be704a46ac388513c568333"
 metafile = true
@@ -399,6 +414,11 @@ metafile = true
 [[files]]
 file = "mods/modernfix.pw.toml"
 hash = "e67b43824f485b624ab18d922f87678b31cd09039bb35846f265c9a139033565"
+metafile = true
+
+[[files]]
+file = "mods/moonlight.pw.toml"
+hash = "0fee87abd81391d7152c2d2a4ba3170410f59bb3e38fbc51724d66c4bc521992"
 metafile = true
 
 [[files]]
@@ -439,6 +459,11 @@ metafile = true
 [[files]]
 file = "mods/ranged-weapon-api.pw.toml"
 hash = "96ff3faf0f6e376213a7734659d49b39b44883eb951e4fd6dd15e5984c3fd020"
+metafile = true
+
+[[files]]
+file = "mods/resourceful-lib.pw.toml"
+hash = "5c07edd0c8fe82e85efd6c027476ba54cf98291526803b74614c3436292e4ab6"
 metafile = true
 
 [[files]]
@@ -489,6 +514,11 @@ metafile = true
 [[files]]
 file = "mods/spartan-weaponry.pw.toml"
 hash = "2245f3d120ab366a525dd63f07d83bcb879a410fe973db60c189d24395212279"
+metafile = true
+
+[[files]]
+file = "mods/supplementaries.pw.toml"
+hash = "7a9a3d72c52eedc45610fd4fbb62ca4081ac8fb6c421347b33587b07faf4ff69"
 metafile = true
 
 [[files]]

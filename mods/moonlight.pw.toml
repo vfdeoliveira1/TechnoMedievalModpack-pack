@@ -1,0 +1,13 @@
+name = "Moonlight Lib"
+filename = "moonlight-1.20-2.16.40-forge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/twkfQtEc/versions/1564o9VP/moonlight-1.20-2.16.40-forge.jar"
+hash-format = "sha512"
+hash = "467ef31bd43cd8c497c5aa6c2029b4a8c65fee8ed6a476c1c134fb77c416323b00ecaa16b73a178bb680ad27cb6637d284bd0cb537ca5ee9b1362b36981363f7"
+
+[update]
+[update.modrinth]
+mod-id = "twkfQtEc"
+version = "1564o9VP"
