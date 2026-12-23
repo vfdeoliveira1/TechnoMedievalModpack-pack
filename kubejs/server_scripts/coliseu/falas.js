@@ -70,4 +70,4 @@ const COL_QUESTS = {
  "a1/origem/escudeiro": "26DD70ACB68264E7",
  "a1/origem/mago": "1711F66E8DD94BD6"
 }
-const COL_CENAS = {"coliseu_bram": 17.3, "coliseu_tochas": 5.0}
+const COL_CENAS = {"coliseu_bram": 17.3, "coliseu_tochas": 5.0, "coliseu_oswin": 7.5}

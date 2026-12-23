@@ -141,28 +141,59 @@ function colOndaVencida(server) {
   else { colJasper(server, '5.7'); colDepois(80, () => colOswin(server)) }
 }
 
-// O momento do Oswin: obrigatório.
+// O momento do Oswin: obrigatório. Ele entra correndo pelo portão dos guerreiros (leste);
+// a grade do outro lado cede, e a fera o derruba. Os tempos combinam com a cutscene coliseu_oswin.
+const COL_OSWIN = { ponto: [6, 5], deOswin: [39, 0], deFera: [-37, 0], fera: 50, queda: 130 }
+function colAndar(e, c, de, ate, parte) {
+  let dx = ate[0] - de[0], dz = ate[1] - de[1], yaw = Math.atan2(-dx, dz) * 180 / COL_PI
+  e.setPositionAndRotation(c[0] + de[0] + dx * parte, c[1], c[2] + de[1] + dz * parte, yaw, 0)
+  e.setYHeadRot(yaw); e.setYBodyRot(yaw)
+}
 function colOswin(server) {
-  COL.fase = 'oswin'; COL.pausa = true; COL.ajuda = 0; COL.salvo = false
-  let c = colCentro(server)
-  colTirar(server, 'oswin')
-  colPor(server, 'oswin_ferido', c[0] - 14, c[1], c[2] + 6, -90)
-  colSom(server, 'minecraft:block.iron_door.open', 3, 0.6)
-  let f = colInimigo(server, 'alexsmobs:grizzly_bear', COL_FERA, 0, 1)
-  f.setPosition(c[0] - 18, c[1], c[2] + 6)
-  f.setGlowing(true)
-  COL.pausa = false
-  colDiz(server, 'Oswin Tate', '5.8')
-  colDepois(70, () => colJasper(server, '5.9'))
-  colDepois(140, () => { if (!COL.salvo) colDiz(server, 'Oswin Tate', '5.10') })
-  colVivos(server).forEach(p => campMarcar(p.uuid, 'oswin', 'Ajude Oswin', Math.floor(c[0] - 14), c[1], Math.floor(c[2] + 6), 'minecraft:overworld'))
+  COL.fase = 'oswin'; COL.pausa = true; COL.ajuda = 0; COL.salvo = false; COL.oswinCaiu = false
+  let c = colCentro(server), K = COL_OSWIN
+  let o = colAcha(server, 'coliseu_oswin') || colPorBase(server, 'oswin')
+  if (o) { o.setNoAi(true); colAndar(o, c, K.deOswin, K.ponto, 0) }
+  colSom(server, 'minecraft:block.iron_door.open', 3, 1)
+  colCena(server, 'coliseu_oswin', -2, -10, 0)
+  let f = null, chegada = [K.ponto[0] - 1.8, K.ponto[1]]
+  // Função à parte: num laço do KubeJS, todos os passos ficariam com o último valor de k.
+  let passo = k => colDepois(k, () => {
+    if (o) colAndar(o, c, K.deOswin, K.ponto, k / K.queda)
+    if (f && k > K.fera) colAndar(f, c, K.deFera, chegada, (k - K.fera) / (K.queda - K.fera))
+  })
+  for (let k = 1; k < K.queda; k++) passo(k)
+  colDepois(K.fera, () => {
+    f = colInimigo(server, 'alexsmobs:grizzly_bear', COL_FERA, 0, 1)
+    COL.inimigos = []
+    f.setNoAi(true); f.setInvulnerable(true); f.setGlowing(true)
+    colAndar(f, c, K.deFera, chegada, 0)
+    colSom(server, 'minecraft:entity.zombie.break_wooden_door', 3, 0.6)
+    colSom(server, 'minecraft:entity.polar_bear.warning', 3, 0.8)
+    server.runCommandSilent('particle minecraft:poof ' + (c[0] - 35) + ' ' + (c[1] + 1) + ' ' + c[2] + ' 0.5 1 1 0.05 40 force')
+  })
+  colDepois(K.queda, () => {
+    colTirar(server, 'oswin')
+    colPor(server, 'oswin_ferido', c[0] + K.ponto[0], c[1], c[2] + K.ponto[1], 90)
+    colSom(server, 'minecraft:entity.player.attack.knockback', 3, 0.7)
+    server.runCommandSilent('particle minecraft:cloud ' + (c[0] + K.ponto[0]) + ' ' + (c[1] + 0.3) + ' ' + (c[2] + K.ponto[1]) + ' 0.6 0.1 0.6 0.05 25 force')
+  })
+  colDepois(colTicksCena('coliseu_oswin'), () => {
+    f.setInvulnerable(false); f.setNoAi(false)
+    COL.inimigos = [f]
+    COL.pausa = false; COL.oswinCaiu = true
+    colDiz(server, 'Oswin Tate', '5.8')
+    colDepois(70, () => colJasper(server, '5.9'))
+    colDepois(140, () => { if (!COL.salvo) colDiz(server, 'Oswin Tate', '5.10') })
+    colVivos(server).forEach(p => campMarcar(p.uuid, 'oswin', 'Ajude Oswin', Math.floor(c[0] + K.ponto[0]), c[1], Math.floor(c[2] + K.ponto[1]), 'minecraft:overworld'))
+  })
 }
 function colOswinTick(server) {
-  if (COL.salvo) return
+  if (COL.salvo || !COL.oswinCaiu) return
   let c = colCentro(server), restam = colRestam(), perto = false
   colVivos(server).forEach(p => {
     p.setStatusMessage(Text.of('Ajude Oswin').gold())
-    if (Math.pow(p.x - (c[0] - 14), 2) + Math.pow(p.z - (c[2] + 6), 2) < 9) perto = true
+    if (Math.pow(p.x - (c[0] + COL_OSWIN.ponto[0]), 2) + Math.pow(p.z - (c[2] + COL_OSWIN.ponto[1]), 2) < 9) perto = true
   })
   // Derrotada a fera, basta ficar ao lado dele por 2 segundos.
   COL.ajuda = restam == 0 && perto ? COL.ajuda + 1 : 0
@@ -172,7 +203,7 @@ function colOswinSalvo(server) {
   COL.salvo = true
   let c = colCentro(server)
   colTirar(server, 'oswin_ferido')
-  colPor(server, 'oswin', c[0] - 14, c[1], c[2] + 6, -90)
+  colPor(server, 'oswin', c[0] + COL_OSWIN.ponto[0], c[1], c[2] + COL_OSWIN.ponto[1], 90)
   colGente(server).forEach(p => campDesmarcar(p.uuid, 'oswin'))
   colDiz(server, 'Oswin Tate', '5.12')
   colDepois(100, () => {
@@ -200,7 +231,7 @@ function colTochas(server) {
 function colTicksCena(nome) { return Math.ceil(COL_CENAS[nome] * 20) + 10 }
 function colCena(server, nome, dx, dz, yaw) {
   let c = colCentro(server)
-  colVivos(server).forEach((p, i) => { colLevar(p, c[0] + dx, c[1], c[2] + dz + i * 1.5, yaw); server.runCommandSilent('icinematics play ' + nome + ' ' + p.username) })
+  colVivos(server).forEach((p, i) => { colLevar(p, c[0] + dx, c[1], c[2] + dz + i * 0.3, yaw); server.runCommandSilent('icinematics play ' + nome + ' ' + p.username) })
   COL.protegidoAte = server.tickCount + colTicksCena(nome)
 }
 

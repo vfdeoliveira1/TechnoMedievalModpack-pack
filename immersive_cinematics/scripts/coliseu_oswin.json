@@ -1,0 +1,326 @@
+{
+ "meta": {
+  "id": "coliseu_oswin",
+  "name": "coliseu_oswin",
+  "author": "TechnoMedieval",
+  "description": "",
+  "triggers": [],
+  "block_keyboard": true,
+  "block_mouse": true,
+  "block_mob_ai": true,
+  "interruptible": true,
+  "skippable": true,
+  "hold_at_end": false,
+  "screen_layers": {
+   "hud.hotbar": false,
+   "hud.crosshair": false,
+   "hud.health": false,
+   "hud.experience": false,
+   "hud.bossbar": false,
+   "hud.chat": false,
+   "viewmodel": false,
+   "view_bobbing": false,
+   "player_model": true,
+   "subtitles": true
+  }
+ },
+ "timeline": {
+  "tracks": [
+   {
+    "type": "CAMERA",
+    "clips": [
+     {
+      "start_time": 0,
+      "duration": 2.6,
+      "loop": false,
+      "id": "cam0",
+      "objects": {
+       "transition": {
+        "value": "cut"
+       },
+       "position_mode": {
+        "value": "relative"
+       },
+       "position_space": {
+        "value": "world"
+       },
+       "roll": {
+        "value": 0.0
+       },
+       "fov": {
+        "value": 60.0
+       },
+       "zoom": {
+        "value": 1.0
+       },
+       "yaw": {
+        "keyframes": [
+         {
+          "time": 0.0,
+          "value": -123.69
+         },
+         {
+          "time": 2.6,
+          "value": -163.3
+         }
+        ]
+       },
+       "pitch": {
+        "keyframes": [
+         {
+          "time": 0.0,
+          "value": 5.28
+         },
+         {
+          "time": 2.6,
+          "value": 7.28
+         }
+        ]
+       },
+       "position.x": {
+        "keyframes": [
+         {
+          "time": 0.0,
+          "value": 32.0
+         },
+         {
+          "time": 2.6,
+          "value": 26.0
+         }
+        ]
+       },
+       "position.y": {
+        "keyframes": [
+         {
+          "time": 0.0,
+          "value": 2.2
+         },
+         {
+          "time": 2.6,
+          "value": 2.0
+         }
+        ]
+       },
+       "position.z": {
+        "keyframes": [
+         {
+          "time": 0.0,
+          "value": 16.0
+         },
+         {
+          "time": 2.6,
+          "value": 18.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 2.6,
+      "duration": 2.4,
+      "loop": false,
+      "id": "cam26",
+      "objects": {
+       "transition": {
+        "value": "cut"
+       },
+       "position_mode": {
+        "value": "relative"
+       },
+       "position_space": {
+        "value": "world"
+       },
+       "roll": {
+        "value": 0.0
+       },
+       "fov": {
+        "value": 60.0
+       },
+       "zoom": {
+        "value": 1.0
+       },
+       "yaw": {
+        "keyframes": [
+         {
+          "time": 0.0,
+          "value": 120.96
+         },
+         {
+          "time": 2.4,
+          "value": 225.48
+         }
+        ]
+       },
+       "pitch": {
+        "keyframes": [
+         {
+          "time": 0.0,
+          "value": 3.92
+         },
+         {
+          "time": 2.4,
+          "value": 4.08
+         }
+        ]
+       },
+       "position.x": {
+        "keyframes": [
+         {
+          "time": 0.0,
+          "value": -25.0
+         },
+         {
+          "time": 2.4,
+          "value": -15.0
+         }
+        ]
+       },
+       "position.y": {
+        "keyframes": [
+         {
+          "time": 0.0,
+          "value": 1.8
+         },
+         {
+          "time": 2.4,
+          "value": 1.6
+         }
+        ]
+       },
+       "position.z": {
+        "keyframes": [
+         {
+          "time": 0.0,
+          "value": 16.0
+         },
+         {
+          "time": 2.4,
+          "value": 19.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 5.0,
+      "duration": 2.5,
+      "loop": false,
+      "id": "cam50",
+      "objects": {
+       "transition": {
+        "value": "cut"
+       },
+       "position_mode": {
+        "value": "relative"
+       },
+       "position_space": {
+        "value": "world"
+       },
+       "roll": {
+        "value": 0.0
+       },
+       "fov": {
+        "value": 60.0
+       },
+       "zoom": {
+        "value": 1.0
+       },
+       "yaw": {
+        "keyframes": [
+         {
+          "time": 0.0,
+          "value": 149.53
+         },
+         {
+          "time": 2.5,
+          "value": 170.54
+         }
+        ]
+       },
+       "pitch": {
+        "keyframes": [
+         {
+          "time": 0.0,
+          "value": 5.79
+         },
+         {
+          "time": 2.5,
+          "value": 9.34
+         }
+        ]
+       },
+       "position.x": {
+        "keyframes": [
+         {
+          "time": 0.0,
+          "value": 10.0
+         },
+         {
+          "time": 2.5,
+          "value": 9.0
+         }
+        ]
+       },
+       "position.y": {
+        "keyframes": [
+         {
+          "time": 0.0,
+          "value": 2.2
+         },
+         {
+          "time": 2.5,
+          "value": 1.8
+         }
+        ]
+       },
+       "position.z": {
+        "keyframes": [
+         {
+          "time": 0.0,
+          "value": 23.0
+         },
+         {
+          "time": 2.5,
+          "value": 21.0
+         }
+        ]
+       }
+      }
+     }
+    ]
+   },
+   {
+    "type": "LETTERBOX",
+    "clips": [
+     {
+      "start_time": 0,
+      "duration": 7.5,
+      "id": "barras",
+      "objects": {
+       "aspect_ratio": {
+        "keyframes": [
+         {
+          "time": 0.0,
+          "value": 0.0
+         },
+         {
+          "time": 0.6,
+          "value": 2.35
+         },
+         {
+          "time": 6.9,
+          "value": 2.35
+         },
+         {
+          "time": 7.5,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     }
+    ]
+   }
+  ]
+ }
+}

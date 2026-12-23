@@ -117,6 +117,10 @@ file = "immersive_cinematics/scripts/coliseu_bram.json"
 hash = "1422805b6694e845022de5e94d0fcb4ab1fadf57c3f120b19c43baed235690ea"
 
 [[files]]
+file = "immersive_cinematics/scripts/coliseu_oswin.json"
+hash = "9a6b19026af9433550a70d96f38ea8a67c40f41cd4b1f1822bbba5dfd53ab7e0"
+
+[[files]]
 file = "immersive_cinematics/scripts/coliseu_tochas.json"
 hash = "de99baede080fcf79e54b564a9e0affceb82ff4de757087eb5e467c8d1c30723"
 
@@ -202,11 +206,11 @@ hash = "05f5f07939700f942151897c1262d1dbe46085b576271aba070094285398ced9"
 
 [[files]]
 file = "kubejs/server_scripts/coliseu/desafio.js"
-hash = "c1be614bea936e6a0b0372c281bc777bc4a6e1e879e07931c19980194494e1b2"
+hash = "89982e769d77e504632c2305fdd48c2153eaa7228564f6dda6fa422d34e45bb5"
 
 [[files]]
 file = "kubejs/server_scripts/coliseu/falas.js"
-hash = "5ede4cb331c78c92ee3f1593791cb9ed3ffa14c30c9c2f54fdb2e25a3b27de4c"
+hash = "6cc45e45512035a92759c71e6401e06d2f9945f02dcbc8742a2a9dbfe1b56877"
 
 [[files]]
 file = "kubejs/server_scripts/titulos_maestria.js"
