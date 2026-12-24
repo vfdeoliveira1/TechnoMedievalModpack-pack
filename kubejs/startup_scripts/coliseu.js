@@ -6,6 +6,8 @@ StartupEvents.registry('item', event => {
     .tooltip(Text.gray('trouxe da Grande Guerra e nunca explicou por quê.'))
     .maxStackSize(1)
     .rarity('uncommon')
+  // Usada só pelo personagem do rei; o modelo 3D sai de ferramentas/desenhar_rei.py.
+  event.create('technomedieval:coroa_aldric').parentModel('technomedieval:item/coroa_aldric_3d').displayName('Coroa de Aldric Vane').maxStackSize(1).rarity('epic')
 })
 
 ForgeEvents.onEvent('net.minecraftforge.event.entity.living.LivingDamageEvent', event => {

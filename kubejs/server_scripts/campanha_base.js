@@ -103,6 +103,7 @@ function campBalao(npc, texto, longe) {
   let w = 1, h = linhas.length * 10 + 1
   linhas.forEach(l => { w = Math.max(w, campLargura(l) + 1) })
   let px = CAMP_PX * e, base = 1.45 + 13 * px   // a ponta termina logo acima do nome
+  if (npc.getBbHeight() < 1) base -= 0.4   // deitado: o nome fica mais perto do corpo
   let frente = longe ? 1.5 : 0                  // de longe, o balão avança para não entrar na parede
   let painel = (cor, folga, z) => campCamada(npc, { text: fala, color: cor == CAMP_PRETO ? '#000000' : '#FFFFFF' }, cor, e * (w + 2 * folga) / w, e * (h + 2 * folga) / h, base - folga * px, frente + z * e)
   let pecas = [

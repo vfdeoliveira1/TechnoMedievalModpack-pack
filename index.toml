@@ -137,6 +137,14 @@ file = "kubejs/assets/technomedieval/font/balao.json"
 hash = "c4da0448c691dc8c42afcedcb05c16a09a3a04c2e17a64afa5bbbb476ee06224"
 
 [[files]]
+file = "kubejs/assets/technomedieval/models/item/coroa_aldric_3d.json"
+hash = "960df271580898a12c5787349610af44a94e105dedd893fbad3cb29bc5fe95a9"
+
+[[files]]
+file = "kubejs/assets/technomedieval/textures/entity/rei_aldric.png"
+hash = "73de291223f0a956c8607aea63d77ab346543a2fac2e9b9ad972c579e1d76f1d"
+
+[[files]]
 file = "kubejs/assets/technomedieval/textures/font/balao_ponta.png"
 hash = "c73295019dcdb55236fe19c0d6536ab01bc1d928928b0db4feef5d7c6862bf84"
 
@@ -145,8 +153,12 @@ file = "kubejs/assets/technomedieval/textures/item/amuleto_ambar.png"
 hash = "a4db0b14c0740320fb2cdd14c2d7a0c6fdc4cd9d46e089482e943b97082a4780"
 
 [[files]]
+file = "kubejs/assets/technomedieval/textures/item/coroa_aldric.png"
+hash = "217d6706fafa13a74d20db53d954ae7237dfa9ceedaffd0ee69c32d9ed9457c6"
+
+[[files]]
 file = "kubejs/data/easy_npc/preset/humanoid/coliseu_aldric.npc.snbt"
-hash = "5eba28e8cb17c5273296919fb13daf9f7996c959d9730820dbb37715cd728f33"
+hash = "15495419ecc5d5134e8f72bce52484eff33a435f4181f9a898663876421e9a5d"
 
 [[files]]
 file = "kubejs/data/easy_npc/preset/humanoid/coliseu_bram.npc.snbt"
@@ -158,7 +170,7 @@ hash = "e01691cb488e63c89ec1ebf0aaa94b3c9c721b1a923701295e4f15f01007a12f"
 
 [[files]]
 file = "kubejs/data/easy_npc/preset/humanoid/coliseu_bram_rendido.npc.snbt"
-hash = "f68db9f3c0844eed03d99a4b60ca38a2efc0c5b9b97d5ae7a54d4b2c5729493a"
+hash = "e93291939401490963bea44a7ad117cfea4861c8da8ac4b4fd3f41f90cfedb41"
 
 [[files]]
 file = "kubejs/data/easy_npc/preset/humanoid/coliseu_carrasco.npc.snbt"
@@ -166,7 +178,7 @@ hash = "1e8a2f11b6e91038a3eb49d4a57a219d6ece05424eb914dde2478305a702fd68"
 
 [[files]]
 file = "kubejs/data/easy_npc/preset/humanoid/coliseu_guarda.npc.snbt"
-hash = "2d1d28c9696ff5cce74031d5152ef727bae54811c7628f6bde75c592ca6b774d"
+hash = "83744ff7e5bb14dbc9feb7aa939f0e428f59e97d723f2572223d2ce209df463f"
 
 [[files]]
 file = "kubejs/data/easy_npc/preset/humanoid/coliseu_jasper.npc.snbt"
@@ -182,7 +194,7 @@ hash = "b5a40023434bcb90c1c6a78207033012b4e37e04ea29f4777e48679e82991143"
 
 [[files]]
 file = "kubejs/data/easy_npc/preset/humanoid/coliseu_oswin_ferido.npc.snbt"
-hash = "455052501ef6cdfed800c229dcce1f3a1dc04f77744d8e74a4399c34b243947e"
+hash = "a80823a535d551436494e1774f0c5cb13f571e09ceb3d30c3aa16c903b3b3f53"
 
 [[files]]
 file = "kubejs/data/easy_npc/preset/humanoid/coliseu_tratador.npc.snbt"
@@ -198,7 +210,7 @@ hash = "fc5603ba533d320c26a425da7cf37df923a20052265da28f91070e9970fbb108"
 
 [[files]]
 file = "kubejs/server_scripts/campanha_base.js"
-hash = "95bdd29a276f06e1fd5155e1d68b52b6cfd7bab8b71c53ab00991ff71c4ca456"
+hash = "ac4978b8bab2553188e1d977ac796520a3dc6683cf613964de5ea9b8af692838"
 
 [[files]]
 file = "kubejs/server_scripts/campanha_placar.js"
@@ -206,7 +218,7 @@ hash = "05f5f07939700f942151897c1262d1dbe46085b576271aba070094285398ced9"
 
 [[files]]
 file = "kubejs/server_scripts/coliseu/desafio.js"
-hash = "b88fb557072635df4a75b4fcb4c041e79c0849ef91e3cc7497b7ea6e7c78b79e"
+hash = "2f4e82809fe85a9af6200426066f97fe156bedfd5f3564ed5ef71956012854f5"
 
 [[files]]
 file = "kubejs/server_scripts/coliseu/falas.js"
@@ -218,7 +230,7 @@ hash = "441e5c63eb192275300aadefd3d23ba977ef592c496071c604a7d1dab9e308a2"
 
 [[files]]
 file = "kubejs/startup_scripts/coliseu.js"
-hash = "0d33e72eb1a45fa50be53c8f045640625c7cbff5514c43ed48bbef0ff6c8b3cb"
+hash = "eed8e8f2baa3272a9c68e4586df6bd1b4dac4841c7493a696e4afe71d50734dc"
 
 [[files]]
 file = "kubejs/startup_scripts/titulos_maestria.js"

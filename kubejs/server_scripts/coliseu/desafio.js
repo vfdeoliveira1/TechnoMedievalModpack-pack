@@ -179,7 +179,9 @@ function colOswin(server) {
   })
   colDepois(K.queda, () => {
     colTirar(server, 'oswin')
-    colPor(server, 'oswin_ferido', c[0] + K.ponto[0], c[1], c[2] + K.ponto[1], 90)
+    // Deitado, a posição dele é a da cabeça; meio bloco para o lado deixa o corpo no meio do ponto.
+    let caido = colPor(server, 'oswin_ferido', c[0] + K.ponto[0], c[1], c[2] + K.ponto[1] + 0.5, 90)
+    if (caido) caido.setPose('sleeping')
     colSom(server, 'minecraft:entity.player.attack.knockback', 3, 0.7)
     server.runCommandSilent('particle minecraft:cloud ' + (c[0] + K.ponto[0]) + ' ' + (c[1] + 0.3) + ' ' + (c[2] + K.ponto[1]) + ' 0.6 0.1 0.6 0.05 25 force')
   })
@@ -320,7 +322,7 @@ function colConvite(server) {
     let lado = alvo.x < c[0] ? 1 : -1
     colPor(server, 'aldric', alvo.x + lado * 3, c[1], alvo.z, lado > 0 ? 90 : -90)
     colPor(server, 'guarda', alvo.x + lado * 5, c[1], alvo.z + 1.5, lado > 0 ? 90 : -90)
-    colDialogoTodos(server, 'aldric', 'convite')
+    colDialogoTodos(server, 'guarda', 'convite')
   })
 }
 function colFim(server) {
@@ -577,7 +579,7 @@ function colFalar(p, nome) {
   let d = FTBQuests.getServerDataFromPlayer(p)
   let venceu = d.isCompleted(COL_Q20)
   if (nome == 'bram_rendido') { if (COL.fase == 'rendicao') colDialogo(p, nome, 'rendicao'); return }
-  if (nome == 'aldric') { if (COL.fase == 'convite' && colParticipa(p)) colDialogo(p, nome, 'convite'); return }
+  if (nome == 'aldric' || nome == 'guarda') { if (COL.fase == 'convite' && colParticipa(p)) colDialogo(p, nome, 'convite'); return }
   if (nome == 'nell') {
     if (venceu) { colDialogo(p, 'nell', 'depois'); return }
     if (p.tags.contains('coliseu_inscrito')) { colDialogo(p, 'nell', 'inscrito'); return }
@@ -632,5 +634,5 @@ ServerEvents.commandRegistry(event => {
     .then(sub('estado', ctx => diz(ctx, 'fase ' + COL.fase + ', onda ' + COL.onda + ', inimigos ' + COL.inimigos.length + ', lutadores ' + COL.gente.length)))
     .then(comJogador('falar', 'npc', (p, n) => colFalar(p, n)))
     .then(comJogador('evento', 'evento', (p, ev) => colEvento(p, ev)))
-    .then(comJogador('dialogo', 'rotulo', (p, r) => { let o = colOrigem(p); if (r == 'nell_origem') p.server.scheduleInTicks(2, () => colDialogo(p, 'nell', o ? 'origem_' + o : 'corpo')) })))
+    .then(comJogador('dialogo', 'rotulo', (p, r) => { let o = colOrigem(p); if (r == 'convite_rei') p.server.scheduleInTicks(2, () => { if (COL.fase == 'convite') colDialogo(p, 'aldric', 'convite') }); if (r == 'nell_origem') p.server.scheduleInTicks(2, () => colDialogo(p, 'nell', o ? 'origem_' + o : 'corpo')) })))
 })
