@@ -206,24 +206,57 @@ function colOswinTick(server) {
   COL.ajuda = restam == 0 && perto ? COL.ajuda + 1 : 0
   if (COL.ajuda >= 4) colOswinSalvo(server)
 }
+// Salvo, ele volta mancando até a sala dos guerreiros, pelo portão por onde entrou, sem sumir da vista de ninguém.
+const COL_SAIDA = { inicio: 60, fim: 330, portao: [[36, 0], [44, 0]] }
+// Abre a porta de ferro do portão e guarda quais estavam fechadas, para fechar só essas depois.
+let COL_PORTAS = []
+function colPorta(server, abrir) {
+  let n = colNivel(server), c = colCentro(server)
+  if (abrir) {
+    for (let x = 40; x <= 43; x++) for (let z = -2; z <= 1; z++) {
+      let b = n.getBlock(Math.floor(c[0]) + x, c[1], Math.floor(c[2]) + z)
+      if (b.id == 'minecraft:iron_door' && String(b.properties.open) == 'false') COL_PORTAS.push([b.x, b.y, b.z])
+    }
+  }
+  // O bloco é lido de novo a cada vez: o KubeJS guarda o estado antigo.
+  COL_PORTAS.forEach(q => { let b = n.getBlock(q[0], q[1], q[2]); if (b.id == 'minecraft:iron_door') b.blockState.block.setOpen(null, n, b.blockState, b.pos, abrir) })
+  if (!abrir) COL_PORTAS = []
+}
+function colOswinSai(server, o) {
+  let c = colCentro(server), b = colPos(server, 'oswin'), S = COL_SAIDA, dur = S.fim - S.inicio
+  let rota = [COL_OSWIN.ponto].concat(S.portao, [[b[0] - c[0], b[2] - c[2]]]), soma = [0]
+  for (let i = 1; i < rota.length; i++) soma.push(soma[i - 1] + Math.sqrt(Math.pow(rota[i][0] - rota[i - 1][0], 2) + Math.pow(rota[i][1] - rota[i - 1][1], 2)))
+  let total = soma[soma.length - 1]
+  let passo = k => colDepois(S.inicio + k, () => {
+    if (o.isRemoved()) return
+    // O seno alterna passo longo e passo curto: é o que faz ele mancar.
+    let d = Math.max(0, Math.min(total, total * (k + 1.4 * Math.sin(k * 0.5)) / dur)), i = 1
+    while (i < rota.length - 1 && soma[i] < d) i++
+    colAndar(o, c, rota[i - 1], rota[i], (d - soma[i - 1]) / (soma[i] - soma[i - 1]))
+  })
+  for (let k = 1; k < dur; k++) passo(k)
+  colDepois(S.inicio + 205, () => colPorta(server, true))
+  colDepois(S.fim, () => { colPorta(server, false); colPorBase(server, 'oswin') })
+}
 function colOswinSalvo(server) {
   COL.salvo = true
   let c = colCentro(server)
   colTirar(server, 'oswin_ferido')
-  colPor(server, 'oswin', c[0] + COL_OSWIN.ponto[0], c[1], c[2] + COL_OSWIN.ponto[1], 90)
+  let o = colPor(server, 'oswin', c[0] + COL_OSWIN.ponto[0], c[1], c[2] + COL_OSWIN.ponto[1], 90)
+  if (o) { o.setNoAi(true); colOswinSai(server, o) }
   colGente(server).forEach(p => campDesmarcar(p.uuid, 'oswin'))
   colDiz(server, 'Oswin Tate', '5.12')
-  colDepois(100, () => {
-    colPorBase(server, 'oswin')
+  // As tochas esperam ele se afastar; ele chega à sala antes de o Carrasco ser anunciado.
+  colDepois(160, () => {
     colCena(server, 'coliseu_tochas', 0, 0, -90)
     for (let k = 1; k < 9; k++) colDepois(20 + k * 4, () => colTochas(server))
   })
-  colDepois(100 + colTicksCena('coliseu_tochas'), () => {
+  colDepois(160 + colTicksCena('coliseu_tochas'), () => {
     // A torcida grita o nome três vezes; em grupo, um nome de cada.
     let n = colGente(server).map(p => String(p.username))
     campFala(colPublico(server), null, n.length > 1 ? n.join('! ') + '!' : colTexto(server, '5.14'))
   })
-  colDepois(190 + colTicksCena('coliseu_tochas'), () => colCarrasco(server))
+  colDepois(250 + colTicksCena('coliseu_tochas'), () => colCarrasco(server))
 }
 // 5.13: as chamas das lanternas se inclinam na direção do jogador.
 function colTochas(server) {
@@ -354,6 +387,7 @@ function colCair(p) {
   server.scheduleInTicks(30, () => campFala([p], f[0], COL_FALAS[f[1]], colQuem(server, f[0]), false))
 }
 function colRecomecar(server) {
+  colPorta(server, false)
   colLimparLuta(server)
   colGente(server).forEach(p => campDesmarcar(p.uuid, 'oswin'))
   colZerar()
