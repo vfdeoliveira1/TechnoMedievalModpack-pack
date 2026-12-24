@@ -772,7 +772,7 @@ metafile = true
 
 [[files]]
 file = "mods/tmcampanha.jar"
-hash = "399cc9ee7c3620185f04de2116090a0667b8f96583c223898a86c01be5c39bf2"
+hash = "44d594efcc3323776c632f5a2b11608f8724952715f2e94e36ae2315d06a6848"
 
 [[files]]
 file = "mods/towns-and-towers.pw.toml"
