@@ -8,6 +8,7 @@ const COL_FALAS = {
  "5.5": "Segunda prova: as feras!",
  "5.6": "Faz dias que essas feras não comem! Vão atrás de qualquer coisa que respire!",
  "5.7": "A segunda prova foi vencida!",
+ "5.7b": "Enquanto a arena é limpa, saúdem o próximo desafiante: Oswin Tate!",
  "5.8": "Minha perna... eu não consigo levantar!",
  "5.9": "A grade cedeu! Guardas, para a arena!",
  "5.10": "Deixe-me aqui! Se você parar agora, perde tudo!",

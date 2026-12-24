@@ -206,11 +206,11 @@ hash = "05f5f07939700f942151897c1262d1dbe46085b576271aba070094285398ced9"
 
 [[files]]
 file = "kubejs/server_scripts/coliseu/desafio.js"
-hash = "89982e769d77e504632c2305fdd48c2153eaa7228564f6dda6fa422d34e45bb5"
+hash = "b88fb557072635df4a75b4fcb4c041e79c0849ef91e3cc7497b7ea6e7c78b79e"
 
 [[files]]
 file = "kubejs/server_scripts/coliseu/falas.js"
-hash = "6cc45e45512035a92759c71e6401e06d2f9945f02dcbc8742a2a9dbfe1b56877"
+hash = "8c46cb66cff19af7b9de00c0e4c72b29cfb07897b4800953ec111fd0469aa8ff"
 
 [[files]]
 file = "kubejs/server_scripts/titulos_maestria.js"

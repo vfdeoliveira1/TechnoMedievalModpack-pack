@@ -138,7 +138,12 @@ function colOndaVencida(server) {
   COL.onda++; COL.pausa = true
   if (COL.onda < ondas.length) { colDepois(60, () => { colOnda(server, ondas[COL.onda].slice()); COL.pausa = false }); return }
   if (COL.fase == 'luta1') { colJasper(server, '5.4'); colDepois(140, () => colLuta(server, 'luta2', '5.5')) }
-  else { colJasper(server, '5.7'); colDepois(80, () => colOswin(server)) }
+  else { 
+    // O Jasper chama o Oswin; é por isso que ele entra na arena.
+    colJasper(server, '5.7')
+    colDepois(90, () => colJasper(server, '5.7b'))
+    colDepois(190, () => colOswin(server))
+  }
 }
 
 // O momento do Oswin: obrigatório. Ele entra correndo pelo portão dos guerreiros (leste);
