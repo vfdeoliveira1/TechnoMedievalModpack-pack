@@ -209,6 +209,10 @@ file = "kubejs/data/technomedieval/advancements/troll_ou_ciclope.json"
 hash = "fc5603ba533d320c26a425da7cf37df923a20052265da28f91070e9970fbb108"
 
 [[files]]
+file = "kubejs/data/technomedieval/fases/campos_replantados.json"
+hash = "67b9abe43927ce7d4f51f0ac6ca7581cfa2ed93001a23ba428fbba2354571cec"
+
+[[files]]
 file = "kubejs/data/technomedieval/lojas/mercador_vila.json"
 hash = "197b499d77ced950a5e28782d80b417b25e1cf518d27500784759a89c8d78b90"
 
@@ -772,7 +776,7 @@ metafile = true
 
 [[files]]
 file = "mods/tmcampanha.jar"
-hash = "6f7102bcd76e7a7d3248cd2fdca94d1282afe8d380e3ed5863fa7b4ecaf93c71"
+hash = "a445088d22edd1d0fc72d71b82c30d17c576c881f2c69a1966107fd786d376aa"
 
 [[files]]
 file = "mods/towns-and-towers.pw.toml"

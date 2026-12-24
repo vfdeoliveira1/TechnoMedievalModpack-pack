@@ -1,0 +1,14 @@
+{
+  "lugar": "Campos de flores (arco 2)",
+  "missao": "S2.8 Replantar os campos",
+  "desde": {"concluida": "42B0859ACEF0374E"},
+  "blocos": [
+    {
+      "caixa": [182, 71, -194, 344, 71, -66],
+      "troca": ["minecraft:air", "minecraft:dead_bush", "minecraft:pink_petals"],
+      "sobre": ["minecraft:coarse_dirt", "minecraft:rooted_dirt", "minecraft:farmland"],
+      "por": ["minecraft:pink_tulip"],
+      "chance": 0.8
+    }
+  ]
+}
