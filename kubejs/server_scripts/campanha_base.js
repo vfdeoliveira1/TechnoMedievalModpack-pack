@@ -3,13 +3,20 @@
 // As coordenadas dos documentos valem no mundo Reino-de-Auren. Em outro mundo, a origem é o deslocamento do reino.
 //   /campanha origem            mostra a origem
 //   /campanha origem <x y z>    define o deslocamento (0 0 0 no Reino-de-Auren)
+//   /campanha ir                leva ao portão da Cidade do Rei
+//   /campanha ir <x y z>        leva a um lugar, nas coordenadas dos documentos
 const CAMP_JM = Java.loadClass('journeymap.api.server.ServerAPI')
 const CAMP_WPF = Java.loadClass('journeymap.api.v2.common.waypoint.WaypointFactory')
 const CAMP_BP = Java.loadClass('net.minecraft.core.BlockPos')
 
+const CAMP_REGIAO = Java.loadClass('tm.campanha.Regiao')
+
+// O mod do projeto sabe onde pôs o reino neste mundo; /campanha origem <x y z> passa por cima.
 function campOrigem(server) {
   let d = server.persistentData
-  return d.contains('campanha_origem') ? [d.getCompound('campanha_origem').getInt('x'), d.getCompound('campanha_origem').getInt('y'), d.getCompound('campanha_origem').getInt('z')] : [0, 0, 0]
+  if (d.contains('campanha_origem')) { let o = d.getCompound('campanha_origem'); return [o.getInt('x'), o.getInt('y'), o.getInt('z')] }
+  let o = CAMP_REGIAO.origem()
+  return [o.getX(), o.getY(), o.getZ()]
 }
 // Posição do documento -> posição neste mundo.
 function campPos(server, p) {
@@ -156,7 +163,16 @@ function campConcluir(p, id) {
 ServerEvents.commandRegistry(event => {
   const C = event.commands
   const A = event.arguments
-  event.register(C.literal('campanha').requires(s => s.hasPermission(2)).then(C.literal('origem')
+  function ir(ctx, p) {
+    let d = campPos(ctx.source.server, p)
+    ctx.source.server.runCommandSilent('execute in minecraft:overworld run tp ' + ctx.source.playerOrException.username + ' ' + d[0] + '.5 ' + d[1] + ' ' + d[2] + '.5')
+    return 1
+  }
+  event.register(C.literal('campanha').requires(s => s.hasPermission(2)).then(C.literal('ir')
+    .executes(ctx => ir(ctx, [-1339, 65, 228]))
+    .then(C.argument('x', A.INTEGER.create(event)).then(C.argument('y', A.INTEGER.create(event)).then(C.argument('z', A.INTEGER.create(event)).executes(ctx =>
+      ir(ctx, [A.INTEGER.getResult(ctx, 'x'), A.INTEGER.getResult(ctx, 'y'), A.INTEGER.getResult(ctx, 'z')]))))))
+    .then(C.literal('origem')
     .executes(ctx => { ctx.source.sendSystemMessage(Text.of('Origem do reino: ' + campOrigem(ctx.source.server).join(' '))); return 1 })
     .then(C.argument('x', A.INTEGER.create(event)).then(C.argument('y', A.INTEGER.create(event)).then(C.argument('z', A.INTEGER.create(event)).executes(ctx => {
       let n = { x: A.INTEGER.getResult(ctx, 'x'), y: A.INTEGER.getResult(ctx, 'y'), z: A.INTEGER.getResult(ctx, 'z') }
