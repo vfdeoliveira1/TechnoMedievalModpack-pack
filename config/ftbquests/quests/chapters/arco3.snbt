@@ -35,9 +35,9 @@
 				}
 				{
 					type: "command"
-					title: "40 áureos (provisório)"
-					icon: "minecraft:gold_nugget"
-					command: "/scoreboard players add {p} aureos 40"
+					title: "40 áureos"
+					icon: "tmcampanha:aureo"
+					command: "/aureos dar @s 40"
 					elevate_perms: true
 					silent: true
 					id: "6E912909970F93D6"
@@ -70,9 +70,9 @@
 				}
 				{
 					type: "command"
-					title: "40 áureos (provisório)"
-					icon: "minecraft:gold_nugget"
-					command: "/scoreboard players add {p} aureos 40"
+					title: "40 áureos"
+					icon: "tmcampanha:aureo"
+					command: "/aureos dar @s 40"
 					elevate_perms: true
 					silent: true
 					id: "4F75158CC8980B8C"
@@ -105,9 +105,9 @@
 				}
 				{
 					type: "command"
-					title: "40 áureos (provisório)"
-					icon: "minecraft:gold_nugget"
-					command: "/scoreboard players add {p} aureos 40"
+					title: "40 áureos"
+					icon: "tmcampanha:aureo"
+					command: "/aureos dar @s 40"
 					elevate_perms: true
 					silent: true
 					id: "19E0B29BDBB8F684"
@@ -140,9 +140,9 @@
 				}
 				{
 					type: "command"
-					title: "40 áureos (provisório)"
-					icon: "minecraft:gold_nugget"
-					command: "/scoreboard players add {p} aureos 40"
+					title: "40 áureos"
+					icon: "tmcampanha:aureo"
+					command: "/aureos dar @s 40"
 					elevate_perms: true
 					silent: true
 					id: "1B1EC166CA468A37"
@@ -184,9 +184,9 @@
 				}
 				{
 					type: "command"
-					title: "40 áureos (provisório)"
-					icon: "minecraft:gold_nugget"
-					command: "/scoreboard players add {p} aureos 40"
+					title: "40 áureos"
+					icon: "tmcampanha:aureo"
+					command: "/aureos dar @s 40"
 					elevate_perms: true
 					silent: true
 					id: "2CDBF5A12F629568"
@@ -219,9 +219,9 @@
 				}
 				{
 					type: "command"
-					title: "40 áureos (provisório)"
-					icon: "minecraft:gold_nugget"
-					command: "/scoreboard players add {p} aureos 40"
+					title: "40 áureos"
+					icon: "tmcampanha:aureo"
+					command: "/aureos dar @s 40"
 					elevate_perms: true
 					silent: true
 					id: "688EEF38BCE87B8C"
@@ -254,9 +254,9 @@
 				}
 				{
 					type: "command"
-					title: "40 áureos (provisório)"
-					icon: "minecraft:gold_nugget"
-					command: "/scoreboard players add {p} aureos 40"
+					title: "40 áureos"
+					icon: "tmcampanha:aureo"
+					command: "/aureos dar @s 40"
 					elevate_perms: true
 					silent: true
 					id: "59E0051EB0B47425"
@@ -289,9 +289,9 @@
 				}
 				{
 					type: "command"
-					title: "40 áureos (provisório)"
-					icon: "minecraft:gold_nugget"
-					command: "/scoreboard players add {p} aureos 40"
+					title: "40 áureos"
+					icon: "tmcampanha:aureo"
+					command: "/aureos dar @s 40"
 					elevate_perms: true
 					silent: true
 					id: "3AC77296D63E2E70"
@@ -330,9 +330,9 @@
 				}
 				{
 					type: "command"
-					title: "40 áureos (provisório)"
-					icon: "minecraft:gold_nugget"
-					command: "/scoreboard players add {p} aureos 40"
+					title: "40 áureos"
+					icon: "tmcampanha:aureo"
+					command: "/aureos dar @s 40"
 					elevate_perms: true
 					silent: true
 					id: "37BF17AF431CBB00"
@@ -371,9 +371,9 @@
 				}
 				{
 					type: "command"
-					title: "40 áureos (provisório)"
-					icon: "minecraft:gold_nugget"
-					command: "/scoreboard players add {p} aureos 40"
+					title: "40 áureos"
+					icon: "tmcampanha:aureo"
+					command: "/aureos dar @s 40"
 					elevate_perms: true
 					silent: true
 					id: "790E4D0122C0C6C6"
@@ -412,9 +412,9 @@
 				}
 				{
 					type: "command"
-					title: "40 áureos (provisório)"
-					icon: "minecraft:gold_nugget"
-					command: "/scoreboard players add {p} aureos 40"
+					title: "40 áureos"
+					icon: "tmcampanha:aureo"
+					command: "/aureos dar @s 40"
 					elevate_perms: true
 					silent: true
 					id: "1D405054C8E15326"
@@ -447,9 +447,9 @@
 				}
 				{
 					type: "command"
-					title: "40 áureos (provisório)"
-					icon: "minecraft:gold_nugget"
-					command: "/scoreboard players add {p} aureos 40"
+					title: "40 áureos"
+					icon: "tmcampanha:aureo"
+					command: "/aureos dar @s 40"
 					elevate_perms: true
 					silent: true
 					id: "5728489CB668CCBF"
@@ -489,9 +489,9 @@
 				}
 				{
 					type: "command"
-					title: "40 áureos (provisório)"
-					icon: "minecraft:gold_nugget"
-					command: "/scoreboard players add {p} aureos 40"
+					title: "40 áureos"
+					icon: "tmcampanha:aureo"
+					command: "/aureos dar @s 40"
 					elevate_perms: true
 					silent: true
 					id: "78C809E44BDC4F9B"
@@ -533,9 +533,9 @@
 				}
 				{
 					type: "command"
-					title: "40 áureos (provisório)"
-					icon: "minecraft:gold_nugget"
-					command: "/scoreboard players add {p} aureos 40"
+					title: "40 áureos"
+					icon: "tmcampanha:aureo"
+					command: "/aureos dar @s 40"
 					elevate_perms: true
 					silent: true
 					id: "42788311064F58F8"
@@ -568,9 +568,9 @@
 				}
 				{
 					type: "command"
-					title: "40 áureos (provisório)"
-					icon: "minecraft:gold_nugget"
-					command: "/scoreboard players add {p} aureos 40"
+					title: "40 áureos"
+					icon: "tmcampanha:aureo"
+					command: "/aureos dar @s 40"
 					elevate_perms: true
 					silent: true
 					id: "6E3347E16F5F364D"
@@ -603,9 +603,9 @@
 				}
 				{
 					type: "command"
-					title: "40 áureos (provisório)"
-					icon: "minecraft:gold_nugget"
-					command: "/scoreboard players add {p} aureos 40"
+					title: "40 áureos"
+					icon: "tmcampanha:aureo"
+					command: "/aureos dar @s 40"
 					elevate_perms: true
 					silent: true
 					id: "51E79ECE78873F76"
@@ -649,9 +649,9 @@
 				}
 				{
 					type: "command"
-					title: "140 áureos (provisório)"
-					icon: "minecraft:gold_nugget"
-					command: "/scoreboard players add {p} aureos 140"
+					title: "140 áureos"
+					icon: "tmcampanha:aureo"
+					command: "/aureos dar @s 140"
 					elevate_perms: true
 					silent: true
 					id: "24AA2A2F03B16E54"
@@ -699,9 +699,9 @@
 				}
 				{
 					type: "command"
-					title: "15 áureos (provisório)"
-					icon: "minecraft:gold_nugget"
-					command: "/scoreboard players add {p} aureos 15"
+					title: "15 áureos"
+					icon: "tmcampanha:aureo"
+					command: "/aureos dar @s 15"
 					elevate_perms: true
 					silent: true
 					id: "30D50D95C9CE3C79"
@@ -737,9 +737,9 @@
 				}
 				{
 					type: "command"
-					title: "15 áureos (provisório)"
-					icon: "minecraft:gold_nugget"
-					command: "/scoreboard players add {p} aureos 15"
+					title: "15 áureos"
+					icon: "tmcampanha:aureo"
+					command: "/aureos dar @s 15"
 					elevate_perms: true
 					silent: true
 					id: "6C4468A1D66DA9A4"
@@ -778,9 +778,9 @@
 				}
 				{
 					type: "command"
-					title: "15 áureos (provisório)"
-					icon: "minecraft:gold_nugget"
-					command: "/scoreboard players add {p} aureos 15"
+					title: "15 áureos"
+					icon: "tmcampanha:aureo"
+					command: "/aureos dar @s 15"
 					elevate_perms: true
 					silent: true
 					id: "5F9293FA2C7BBF60"
@@ -819,9 +819,9 @@
 				}
 				{
 					type: "command"
-					title: "15 áureos (provisório)"
-					icon: "minecraft:gold_nugget"
-					command: "/scoreboard players add {p} aureos 15"
+					title: "15 áureos"
+					icon: "tmcampanha:aureo"
+					command: "/aureos dar @s 15"
 					elevate_perms: true
 					silent: true
 					id: "1D163F4A70C4334D"
@@ -858,9 +858,9 @@
 				}
 				{
 					type: "command"
-					title: "15 áureos (provisório)"
-					icon: "minecraft:gold_nugget"
-					command: "/scoreboard players add {p} aureos 15"
+					title: "15 áureos"
+					icon: "tmcampanha:aureo"
+					command: "/aureos dar @s 15"
 					elevate_perms: true
 					silent: true
 					id: "5CBFAC38D1EF7173"
@@ -900,9 +900,9 @@
 				}
 				{
 					type: "command"
-					title: "15 áureos (provisório)"
-					icon: "minecraft:gold_nugget"
-					command: "/scoreboard players add {p} aureos 15"
+					title: "15 áureos"
+					icon: "tmcampanha:aureo"
+					command: "/aureos dar @s 15"
 					elevate_perms: true
 					silent: true
 					id: "2846A193D51C76FD"
@@ -941,9 +941,9 @@
 				}
 				{
 					type: "command"
-					title: "15 áureos (provisório)"
-					icon: "minecraft:gold_nugget"
-					command: "/scoreboard players add {p} aureos 15"
+					title: "15 áureos"
+					icon: "tmcampanha:aureo"
+					command: "/aureos dar @s 15"
 					elevate_perms: true
 					silent: true
 					id: "3711564CBCEFB967"
@@ -982,9 +982,9 @@
 				}
 				{
 					type: "command"
-					title: "15 áureos (provisório)"
-					icon: "minecraft:gold_nugget"
-					command: "/scoreboard players add {p} aureos 15"
+					title: "15 áureos"
+					icon: "tmcampanha:aureo"
+					command: "/aureos dar @s 15"
 					elevate_perms: true
 					silent: true
 					id: "3D452F0290E50CEA"
@@ -1024,9 +1024,9 @@
 				}
 				{
 					type: "command"
-					title: "15 áureos (provisório)"
-					icon: "minecraft:gold_nugget"
-					command: "/scoreboard players add {p} aureos 15"
+					title: "15 áureos"
+					icon: "tmcampanha:aureo"
+					command: "/aureos dar @s 15"
 					elevate_perms: true
 					silent: true
 					id: "50F8573B0F33462A"
@@ -1062,9 +1062,9 @@
 				}
 				{
 					type: "command"
-					title: "15 áureos (provisório)"
-					icon: "minecraft:gold_nugget"
-					command: "/scoreboard players add {p} aureos 15"
+					title: "15 áureos"
+					icon: "tmcampanha:aureo"
+					command: "/aureos dar @s 15"
 					elevate_perms: true
 					silent: true
 					id: "2D83B2966E0EE19D"
@@ -1100,9 +1100,9 @@
 				}
 				{
 					type: "command"
-					title: "15 áureos (provisório)"
-					icon: "minecraft:gold_nugget"
-					command: "/scoreboard players add {p} aureos 15"
+					title: "15 áureos"
+					icon: "tmcampanha:aureo"
+					command: "/aureos dar @s 15"
 					elevate_perms: true
 					silent: true
 					id: "7B9C88BE29BEF114"
@@ -1138,9 +1138,9 @@
 				}
 				{
 					type: "command"
-					title: "15 áureos (provisório)"
-					icon: "minecraft:gold_nugget"
-					command: "/scoreboard players add {p} aureos 15"
+					title: "15 áureos"
+					icon: "tmcampanha:aureo"
+					command: "/aureos dar @s 15"
 					elevate_perms: true
 					silent: true
 					id: "4A83FFE18C50BBBD"
@@ -1176,9 +1176,9 @@
 				}
 				{
 					type: "command"
-					title: "15 áureos (provisório)"
-					icon: "minecraft:gold_nugget"
-					command: "/scoreboard players add {p} aureos 15"
+					title: "15 áureos"
+					icon: "tmcampanha:aureo"
+					command: "/aureos dar @s 15"
 					elevate_perms: true
 					silent: true
 					id: "2DA91B46A340F605"
@@ -1214,9 +1214,9 @@
 				}
 				{
 					type: "command"
-					title: "15 áureos (provisório)"
-					icon: "minecraft:gold_nugget"
-					command: "/scoreboard players add {p} aureos 15"
+					title: "15 áureos"
+					icon: "tmcampanha:aureo"
+					command: "/aureos dar @s 15"
 					elevate_perms: true
 					silent: true
 					id: "6D31C682944ED0C0"
@@ -1253,9 +1253,9 @@
 				}
 				{
 					type: "command"
-					title: "15 áureos (provisório)"
-					icon: "minecraft:gold_nugget"
-					command: "/scoreboard players add {p} aureos 15"
+					title: "15 áureos"
+					icon: "tmcampanha:aureo"
+					command: "/aureos dar @s 15"
 					elevate_perms: true
 					silent: true
 					id: "3184B54FB0F931F5"
@@ -1292,9 +1292,9 @@
 				}
 				{
 					type: "command"
-					title: "15 áureos (provisório)"
-					icon: "minecraft:gold_nugget"
-					command: "/scoreboard players add {p} aureos 15"
+					title: "15 áureos"
+					icon: "tmcampanha:aureo"
+					command: "/aureos dar @s 15"
 					elevate_perms: true
 					silent: true
 					id: "2EA76D3F8138BA3A"
@@ -1331,9 +1331,9 @@
 				}
 				{
 					type: "command"
-					title: "15 áureos (provisório)"
-					icon: "minecraft:gold_nugget"
-					command: "/scoreboard players add {p} aureos 15"
+					title: "15 áureos"
+					icon: "tmcampanha:aureo"
+					command: "/aureos dar @s 15"
 					elevate_perms: true
 					silent: true
 					id: "47A31C4EB74874D9"
@@ -1369,9 +1369,9 @@
 				}
 				{
 					type: "command"
-					title: "15 áureos (provisório)"
-					icon: "minecraft:gold_nugget"
-					command: "/scoreboard players add {p} aureos 15"
+					title: "15 áureos"
+					icon: "tmcampanha:aureo"
+					command: "/aureos dar @s 15"
 					elevate_perms: true
 					silent: true
 					id: "5DEE8AAA9F6DC4FD"
@@ -1407,9 +1407,9 @@
 				}
 				{
 					type: "command"
-					title: "15 áureos (provisório)"
-					icon: "minecraft:gold_nugget"
-					command: "/scoreboard players add {p} aureos 15"
+					title: "15 áureos"
+					icon: "tmcampanha:aureo"
+					command: "/aureos dar @s 15"
 					elevate_perms: true
 					silent: true
 					id: "40949D838B41F995"
@@ -1445,9 +1445,9 @@
 				}
 				{
 					type: "command"
-					title: "15 áureos (provisório)"
-					icon: "minecraft:gold_nugget"
-					command: "/scoreboard players add {p} aureos 15"
+					title: "15 áureos"
+					icon: "tmcampanha:aureo"
+					command: "/aureos dar @s 15"
 					elevate_perms: true
 					silent: true
 					id: "7843B37E009B459C"
@@ -1485,9 +1485,9 @@
 				}
 				{
 					type: "command"
-					title: "5 áureos (provisório)"
-					icon: "minecraft:gold_nugget"
-					command: "/scoreboard players add {p} aureos 5"
+					title: "5 áureos"
+					icon: "tmcampanha:aureo"
+					command: "/aureos dar @s 5"
 					elevate_perms: true
 					silent: true
 					id: "189840A73CC4CFE0"

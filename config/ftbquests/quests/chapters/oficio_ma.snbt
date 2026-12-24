@@ -137,9 +137,9 @@
 				}
 				{
 					type: "command"
-					title: "2 áureos (provisório)"
-					icon: "minecraft:gold_nugget"
-					command: "/scoreboard players add {p} aureos 2"
+					title: "2 áureos"
+					icon: "tmcampanha:aureo"
+					command: "/aureos dar @s 2"
 					elevate_perms: true
 					silent: true
 					id: "28B3F1119C2525A3"
@@ -180,9 +180,9 @@
 				}
 				{
 					type: "command"
-					title: "2 áureos (provisório)"
-					icon: "minecraft:gold_nugget"
-					command: "/scoreboard players add {p} aureos 2"
+					title: "2 áureos"
+					icon: "tmcampanha:aureo"
+					command: "/aureos dar @s 2"
 					elevate_perms: true
 					silent: true
 					id: "4B5B5B1A1BEE8759"
@@ -215,9 +215,9 @@
 				}
 				{
 					type: "command"
-					title: "2 áureos (provisório)"
-					icon: "minecraft:gold_nugget"
-					command: "/scoreboard players add {p} aureos 2"
+					title: "2 áureos"
+					icon: "tmcampanha:aureo"
+					command: "/aureos dar @s 2"
 					elevate_perms: true
 					silent: true
 					id: "7A07F3FA0B1E85CA"
@@ -252,9 +252,9 @@
 				}
 				{
 					type: "command"
-					title: "2 áureos (provisório)"
-					icon: "minecraft:gold_nugget"
-					command: "/scoreboard players add {p} aureos 2"
+					title: "2 áureos"
+					icon: "tmcampanha:aureo"
+					command: "/aureos dar @s 2"
 					elevate_perms: true
 					silent: true
 					id: "290B24D5C8F88D30"
@@ -295,9 +295,9 @@
 				}
 				{
 					type: "command"
-					title: "2 áureos (provisório)"
-					icon: "minecraft:gold_nugget"
-					command: "/scoreboard players add {p} aureos 2"
+					title: "2 áureos"
+					icon: "tmcampanha:aureo"
+					command: "/aureos dar @s 2"
 					elevate_perms: true
 					silent: true
 					id: "77F762A79AC787B0"
@@ -337,9 +337,9 @@
 				}
 				{
 					type: "command"
-					title: "5 áureos (provisório)"
-					icon: "minecraft:gold_nugget"
-					command: "/scoreboard players add {p} aureos 5"
+					title: "5 áureos"
+					icon: "tmcampanha:aureo"
+					command: "/aureos dar @s 5"
 					elevate_perms: true
 					silent: true
 					id: "38B36654AF219FA3"
@@ -371,9 +371,9 @@
 				}
 				{
 					type: "command"
-					title: "5 áureos (provisório)"
-					icon: "minecraft:gold_nugget"
-					command: "/scoreboard players add {p} aureos 5"
+					title: "5 áureos"
+					icon: "tmcampanha:aureo"
+					command: "/aureos dar @s 5"
 					elevate_perms: true
 					silent: true
 					id: "70408BD0BA13827A"
@@ -414,9 +414,9 @@
 				}
 				{
 					type: "command"
-					title: "5 áureos (provisório)"
-					icon: "minecraft:gold_nugget"
-					command: "/scoreboard players add {p} aureos 5"
+					title: "5 áureos"
+					icon: "tmcampanha:aureo"
+					command: "/aureos dar @s 5"
 					elevate_perms: true
 					silent: true
 					id: "3A2092FE034168A5"
@@ -464,9 +464,9 @@
 				}
 				{
 					type: "command"
-					title: "10 áureos (provisório)"
-					icon: "minecraft:gold_nugget"
-					command: "/scoreboard players add {p} aureos 10"
+					title: "10 áureos"
+					icon: "tmcampanha:aureo"
+					command: "/aureos dar @s 10"
 					elevate_perms: true
 					silent: true
 					id: "1D68B274F73F3333"
@@ -506,9 +506,9 @@
 				}
 				{
 					type: "command"
-					title: "10 áureos (provisório)"
-					icon: "minecraft:gold_nugget"
-					command: "/scoreboard players add {p} aureos 10"
+					title: "10 áureos"
+					icon: "tmcampanha:aureo"
+					command: "/aureos dar @s 10"
 					elevate_perms: true
 					silent: true
 					id: "66A6623D760046F0"
@@ -550,9 +550,9 @@
 				}
 				{
 					type: "command"
-					title: "25 áureos (provisório)"
-					icon: "minecraft:gold_nugget"
-					command: "/scoreboard players add {p} aureos 25"
+					title: "25 áureos"
+					icon: "tmcampanha:aureo"
+					command: "/aureos dar @s 25"
 					elevate_perms: true
 					silent: true
 					id: "5FC0BFCBC450D455"
@@ -595,9 +595,9 @@
 				}
 				{
 					type: "command"
-					title: "25 áureos (provisório)"
-					icon: "minecraft:gold_nugget"
-					command: "/scoreboard players add {p} aureos 25"
+					title: "25 áureos"
+					icon: "tmcampanha:aureo"
+					command: "/aureos dar @s 25"
 					elevate_perms: true
 					silent: true
 					id: "454B9C256A86CD32"

@@ -14,23 +14,23 @@ hash = "99ca645a06c091e81f90540deeb275ec4eda2ba3856035e2f8284b7640a9ef0f"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/arco1.snbt"
-hash = "26e96180ef76980ce18f259fd18b3fd46f467d4089ac3770d5a09b59534f93e8"
+hash = "ab0d30789996e5168bc82c5832a5b8dea950d1674f621b0f3ef2541aee55a417"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/arco2.snbt"
-hash = "1181d0d8981e0d2b0061cbd05b859c68c702c82df1a4aeb7ed7462b855b2c5ce"
+hash = "a879a57cb0ddb15ecee86f33759bb068dcf64adb6bd1b0c6b351563ff0a58f82"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/arco3.snbt"
-hash = "f993c635f75d0a46df51dd5c99f11270509fd4e62a66e61a4a70b6c81abb5447"
+hash = "baf65d664dbb3e7aca7e6aab0503d8f49638a84fffd0390abfff98dca382c780"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/arco4.snbt"
-hash = "6d77aaa7026cc07d95af65aa4482b182f97eec1385cc1b2eaba559c309d7de76"
+hash = "f151eba3414f7231b5e2ced673985742161bdfbc5512a49dbf288208617b8f6a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/arco5.snbt"
-hash = "f0b1383b607e6ddffad1be16cbacb286d1eabde1c0fbc54523326ea40d69a968"
+hash = "84fda834a5dbd77fbe46d1c918db26e4d1a307971c6f73fb4f360e3f2b9edf6a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/estados.snbt"
@@ -42,59 +42,59 @@ hash = "788023530de348c684236c092e3c56cc104a2114251a51bc0752e25512c2e970"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/oficio_ae.snbt"
-hash = "bce1c61035b2b045826ec7143d2921976c80f6e59692caa031adbb279f4d8fb1"
+hash = "a85ba07cdb7ae490cfae558992407eb259c1b5616f4800d43fa749ae2413a538"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/oficio_an.snbt"
-hash = "4739ea4f38c5832893150f5147f4059b080d7819916f7f2ddeeae8491b9ce270"
+hash = "273dc3247b865741fc6548bbce7d062b3815d5696405b238a6b4b5abdc0d8de0"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/oficio_ap.snbt"
-hash = "a8966d2adb398ba3b88bb0abb8d4e2f6b4896b52d005e2ec5b85349122cc5cde"
+hash = "d1f217f5301dceb9b7c572fcc946f6f4148078d8c3c14b1c7727bafff5f3b08a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/oficio_bt.snbt"
-hash = "e2f041f918bcfdea69fc95026d5b03fbd2017a3f7738693141eb68495503fdeb"
+hash = "e0e0d0995acdcfca33a4a1297206035cb8fce8df2d3742be7bbaddb6a6c71bb8"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/oficio_cb.snbt"
-hash = "1f576d69f0b63fe2db5ac78de8051f63024df846824053f2cc66b2c8194cb8f2"
+hash = "9006c76030a2d178c2dbb5d25c313212cdbe1827b92126310b6c60f248604efa"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/oficio_cf.snbt"
-hash = "824c1f576c54cf61a4bb69a9932753c929014691e8015992c8fa07a79d30aace"
+hash = "aa893e964fb5191652022902083ee27bcdde9a00c39ea63479414e28fce064be"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/oficio_cr.snbt"
-hash = "46bba76daed286c9ac137e26eeeffdc2cc65abd2dd1d60d5e95c4723962e22e6"
+hash = "8d2771bfeec43fa3be38680fdbd829195d557a776854a57a58c19636cbb10706"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/oficio_ex.snbt"
-hash = "79e413d3e2d459cd0c1941609fe844e406b82b3cd09cafcba74aef67c46413be"
+hash = "3059ebbc49ba4aa1af06721427d0144146c1c7ab4ec480c2b9c38f717a86c00f"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/oficio_if.snbt"
-hash = "039636625f7385254f9276f20eba9bcc4d26b08ff2f15d3bd5fab868af4ae7a2"
+hash = "a5d8a470c8be8cc518098bac4fba8ea03d5866b595c7a5e85d54625c0a0dca82"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/oficio_is.snbt"
-hash = "98aa7a480f56be241aabbf88bca4c6af9a8b1a8f9196772d2e4fb7482bdfad67"
+hash = "7a11d3506ad71bcd6e8d0bc41bcdbb5a7b853684e44253399f038ca1b80a1e64"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/oficio_ma.snbt"
-hash = "6e4bc027e420c09b8a047282f5a661d510928341cdcecd13069af791f1e2c0fe"
+hash = "9021c7b5b05e1a3d5fbd121fe082b68ea6c2511e9d10214131d13c07cdfb167d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/oficio_mk.snbt"
-hash = "5a48168abe83ee3d1e454e7539ef4338f68a97ed551208b88d46939689a61b25"
+hash = "2c2055e01db29352a2af7269e73b19ce1616951fb45cc41d6161327f8a1fa608"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/oficio_pw.snbt"
-hash = "cddacf830b07f2c2d859553fa6909372a946a440444a790b0e27c4e2a7f6bcc6"
+hash = "11159eb6794182e32b21125db857e62ce3dc9f1089c20f2576d7540967007986"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/oficio_tf.snbt"
-hash = "86d09a140ee7b946d574a6b07acc034bd974988485c267c86d86021f35bb11d1"
+hash = "ab42202907cf8c122d7f86cdaa52f97587a2b3a5c7c32ef61e726d6f9ec2dbd1"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -209,12 +209,16 @@ file = "kubejs/data/technomedieval/advancements/troll_ou_ciclope.json"
 hash = "fc5603ba533d320c26a425da7cf37df923a20052265da28f91070e9970fbb108"
 
 [[files]]
+file = "kubejs/data/technomedieval/lojas/mercador_vila.json"
+hash = "197b499d77ced950a5e28782d80b417b25e1cf518d27500784759a89c8d78b90"
+
+[[files]]
 file = "kubejs/server_scripts/campanha_base.js"
 hash = "ac4978b8bab2553188e1d977ac796520a3dc6683cf613964de5ea9b8af692838"
 
 [[files]]
 file = "kubejs/server_scripts/campanha_placar.js"
-hash = "05f5f07939700f942151897c1262d1dbe46085b576271aba070094285398ced9"
+hash = "e9f7fbfd094992574d189fb2a0b53869133a832780b1a1794a89d085dc1f8c5f"
 
 [[files]]
 file = "kubejs/server_scripts/coliseu/desafio.js"
@@ -765,6 +769,10 @@ metafile = true
 file = "mods/the-twilight-forest.pw.toml"
 hash = "d1f859de9867b7433305aef1631aa22a436a4c3924474a21c0a22ab5f2093c04"
 metafile = true
+
+[[files]]
+file = "mods/tmcampanha.jar"
+hash = "d323f06f7ea374818848a575f84c8540dea8b8e810673eefa18416169a0f1700"
 
 [[files]]
 file = "mods/towns-and-towers.pw.toml"
