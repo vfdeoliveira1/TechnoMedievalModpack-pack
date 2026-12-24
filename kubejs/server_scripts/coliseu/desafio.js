@@ -21,6 +21,7 @@ const COL_LUGARES = {
 const COL_PI = 3.141592653589793  // o Math.PI não existe no KubeJS
 const COL_BASE = ['nell', 'oswin', 'bram', 'jasper', 'aldric', 'guarda', 'tratador']
 const COL_Q20 = COL_QUESTS['a1/20']
+const COL_Origens = Java.loadClass('tm.campanha.Origens')
 const COL_Barra = Java.loadClass('net.minecraft.server.level.ServerBossEvent')
 const COL_Cor = Java.loadClass('net.minecraft.world.BossEvent$BossBarColor')
 const COL_Estilo = Java.loadClass('net.minecraft.world.BossEvent$BossBarOverlay')
@@ -625,7 +626,10 @@ function colFalar(p, nome) {
   if (nome == 'oswin' || nome == 'bram') { if (COL.fase == 'espera' || !colParticipa(p) || COL.caidos[String(p.uuid)]) colDialogo(p, nome, venceu ? 'depois' : 'antes') }
 }
 function colOrigem(p) {
-  let d = FTBQuests.getServerDataFromPlayer(p), r = null
+  // A tag é de cada jogador; a quest, do grupo inteiro.
+  let r = COL_Origens.de(p)
+  if (r) return String(r)
+  let d = FTBQuests.getServerDataFromPlayer(p)
   Object.keys(COL_QUESTS).forEach(k => { if (k.indexOf('origem/') > 0 && d.isCompleted(COL_QUESTS[k])) r = k.split('/')[2] })
   return r
 }

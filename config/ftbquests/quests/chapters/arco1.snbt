@@ -20,13 +20,14 @@
 				"Escolha uma &eorigem&r: o passado do seu personagem."
 				"Ela não muda a jogabilidade. Só explica por que você começa sem nada."
 				""
-				"&7Conclua esta e escolha &lUMA&r&7 das origens ao lado."
+				"&7A tela de escolha abre ao entrar no mundo. Para abrir de novo: &l/origem"
 			]
 			max_completable_dependents: 1
 			tasks: [
 				{
-					type: "checkmark"
+					type: "custom"
 					title: "Escolha a sua origem"
+					max_progress: 1L
 					id: "228B3A934149ADF2"
 				}
 			]
@@ -42,21 +43,10 @@
 			dependencies: ["52D48F75D8CDE5D8"]
 			tasks: [
 				{
-					type: "checkmark"
+					type: "custom"
 					title: "Esta é a minha origem"
+					max_progress: 1L
 					id: "1DAF9D66A50D2D21"
-				}
-			]
-			rewards: [
-				{
-					type: "command"
-					title: "Origem: Aprendiz de engenheiro"
-					icon: "minecraft:name_tag"
-					command: "/tag {p} add origem_engenheiro"
-					elevate_perms: true
-					silent: true
-					exclude_from_claim_all: false
-					id: "7FCBB83FE990DABB"
 				}
 			]
 		}
@@ -71,21 +61,10 @@
 			dependencies: ["52D48F75D8CDE5D8"]
 			tasks: [
 				{
-					type: "checkmark"
+					type: "custom"
 					title: "Esta é a minha origem"
+					max_progress: 1L
 					id: "1BDECA4D41483BA7"
-				}
-			]
-			rewards: [
-				{
-					type: "command"
-					title: "Origem: Aprendiz de mago"
-					icon: "minecraft:name_tag"
-					command: "/tag {p} add origem_mago"
-					elevate_perms: true
-					silent: true
-					exclude_from_claim_all: false
-					id: "19B9BFF8E543231D"
 				}
 			]
 		}
@@ -100,21 +79,10 @@
 			dependencies: ["52D48F75D8CDE5D8"]
 			tasks: [
 				{
-					type: "checkmark"
+					type: "custom"
 					title: "Esta é a minha origem"
+					max_progress: 1L
 					id: "3AFED83C8FAD4506"
-				}
-			]
-			rewards: [
-				{
-					type: "command"
-					title: "Origem: Filho de druidas"
-					icon: "minecraft:name_tag"
-					command: "/tag {p} add origem_druida"
-					elevate_perms: true
-					silent: true
-					exclude_from_claim_all: false
-					id: "5C5E99D2AC8B1DCD"
 				}
 			]
 		}
@@ -129,21 +97,10 @@
 			dependencies: ["52D48F75D8CDE5D8"]
 			tasks: [
 				{
-					type: "checkmark"
+					type: "custom"
 					title: "Esta é a minha origem"
+					max_progress: 1L
 					id: "5944BB3A30FE1609"
-				}
-			]
-			rewards: [
-				{
-					type: "command"
-					title: "Origem: Escudeiro"
-					icon: "minecraft:name_tag"
-					command: "/tag {p} add origem_escudeiro"
-					elevate_perms: true
-					silent: true
-					exclude_from_claim_all: false
-					id: "124626C5CE4DCE12"
 				}
 			]
 		}
@@ -158,21 +115,10 @@
 			dependencies: ["52D48F75D8CDE5D8"]
 			tasks: [
 				{
-					type: "checkmark"
+					type: "custom"
 					title: "Esta é a minha origem"
+					max_progress: 1L
 					id: "60D2F105FABF6481"
-				}
-			]
-			rewards: [
-				{
-					type: "command"
-					title: "Origem: Descendente de domadores"
-					icon: "minecraft:name_tag"
-					command: "/tag {p} add origem_domador"
-					elevate_perms: true
-					silent: true
-					exclude_from_claim_all: false
-					id: "2BC4B148E10C9428"
 				}
 			]
 		}
@@ -187,21 +133,10 @@
 			dependencies: ["52D48F75D8CDE5D8"]
 			tasks: [
 				{
-					type: "checkmark"
+					type: "custom"
 					title: "Esta é a minha origem"
+					max_progress: 1L
 					id: "5F306DF8C0281BD5"
-				}
-			]
-			rewards: [
-				{
-					type: "command"
-					title: "Origem: Caçador"
-					icon: "minecraft:name_tag"
-					command: "/tag {p} add origem_cacador"
-					elevate_perms: true
-					silent: true
-					exclude_from_claim_all: false
-					id: "56063B19C74E4626"
 				}
 			]
 		}

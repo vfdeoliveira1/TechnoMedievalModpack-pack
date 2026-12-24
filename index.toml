@@ -14,7 +14,7 @@ hash = "99ca645a06c091e81f90540deeb275ec4eda2ba3856035e2f8284b7640a9ef0f"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/arco1.snbt"
-hash = "ab0d30789996e5168bc82c5832a5b8dea950d1674f621b0f3ef2541aee55a417"
+hash = "5d41e6739e85f96fca78d0ee1bd85fd3c5b3e495cff0feba55b063aadf90bd7c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/arco2.snbt"
@@ -222,7 +222,7 @@ hash = "e9f7fbfd094992574d189fb2a0b53869133a832780b1a1794a89d085dc1f8c5f"
 
 [[files]]
 file = "kubejs/server_scripts/coliseu/desafio.js"
-hash = "ab664583e7175b7e7b4067023db5dda30918e8807917738cb648aba6d84669a3"
+hash = "a050a3135bbcbcc86cb6f5458d6d32146c9a4f243ed51da637033bee55f44bfd"
 
 [[files]]
 file = "kubejs/server_scripts/coliseu/falas.js"
@@ -772,7 +772,7 @@ metafile = true
 
 [[files]]
 file = "mods/tmcampanha.jar"
-hash = "44d594efcc3323776c632f5a2b11608f8724952715f2e94e36ae2315d06a6848"
+hash = "6f7102bcd76e7a7d3248cd2fdca94d1282afe8d380e3ed5863fa7b4ecaf93c71"
 
 [[files]]
 file = "mods/towns-and-towers.pw.toml"
